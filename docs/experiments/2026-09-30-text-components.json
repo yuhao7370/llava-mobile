@@ -1,0 +1,680 @@
+{
+  "schema_version": 1,
+  "date_local": "2026-09-30",
+  "scope": "Text component development; full native generation pending",
+  "records": [
+    {
+      "schema_version": 1,
+      "run_id": "20260930T002905370238Z-export-text-fc773a",
+      "kind": "export-text",
+      "code_version": {
+        "commit": "7d92f151071e500d1494289f4011c717ecc5b1d6",
+        "dirty": false
+      },
+      "supervisor_pid": 55760,
+      "supervisor_creation_time": 1790728145.1142461,
+      "created_at": "2026-09-30T00:29:05.936796+00:00",
+      "parameters": {
+        "prompt": "Describe the image in one short sentence.",
+        "max_new_tokens": 32,
+        "context_length": 768,
+        "check_export_adapter": false,
+        "precision": "fp16",
+        "vision_precision": "fp32",
+        "component": "layer-00",
+        "image_path": null
+      },
+      "policy": {
+        "cpu_threads": 6,
+        "reserve_memory_gib": 3.0,
+        "max_start_cpu_percent": 75.0,
+        "block_heavy_while_training": true,
+        "allow_gpu": true,
+        "gpu_memory_limit_gib": 5.5,
+        "gpu_reserve_gib": 1.0,
+        "estimated_memory_gib": {
+          "prepare": 0.5,
+          "preprocess": 1.5,
+          "reference": 16.0,
+          "reference-int8": 11.0,
+          "reference-nf4": 9.5,
+          "export": 28.0,
+          "export-vision": 7.5,
+          "export-text": 6.0
+        },
+        "timeout_seconds": {
+          "prepare": 180,
+          "preprocess": 120,
+          "reference": 900,
+          "reference-int8": 900,
+          "reference-nf4": 900,
+          "export": 3600,
+          "export-vision": 900,
+          "export-text": 600
+        }
+      },
+      "preflight": {
+        "available_memory_gib": 14.774044036865234,
+        "cpu_percent": 9.0,
+        "training_status": "completed",
+        "training_pid": 51272,
+        "training_global_step": 1083784,
+        "observation_error": null,
+        "gpu_available_memory_gib": 6.8974609375,
+        "gpu_total_memory_gib": 8.0,
+        "gpu_name": "NVIDIA GeForce RTX 3070"
+      },
+      "decision": {
+        "allowed": true,
+        "reasons": [],
+        "required_available_gib": 9.0
+      },
+      "status": "succeeded",
+      "worker_pid": 47576,
+      "result": {
+        "worker_status": "succeeded",
+        "limits": {
+          "pid": 49288,
+          "priority": 16384,
+          "affinity": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        "mode": "export-text",
+        "cache_hit": false,
+        "bundle_manifest": "E:\\Projects\\llava-mobile\\models\\bundles\\text-190ba87ba89bddd9\\manifest.json",
+        "build_id": "190ba87ba89bddd968ec76bd1f90a3f9c5287f94aab78df861b8a3d70395938d",
+        "validation_run": "20260930T002905370238Z-export-text-fc773a",
+        "runtime_verified": true,
+        "component": "layer-00",
+        "verified_sequence_lengths": [
+          4,
+          1,
+          1,
+          4,
+          1
+        ],
+        "verified_max_prefill": 32,
+        "initialized_cache_bytes": 12582912,
+        "max_relative_l2": 7.153456176814347e-05,
+        "elapsed_seconds": 31.796742900041863,
+        "artifact": {
+          "path": "E:\\Projects\\llava-mobile\\models\\bundles\\text-190ba87ba89bddd9\\layer-00.pte",
+          "bytes": 118378880,
+          "sha256": "6d884bf7a8265936e77b281c61bde2fca7a1b2ee55d612bfe55f87517ffd59cc",
+          "filename": "layer-00.pte"
+        }
+      },
+      "peak_worker_rss_mib": 1426.390625,
+      "peak_job_committed_mib": 6097.26171875,
+      "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20260930T002905370238Z-export-text-fc773a\\run.json",
+      "containment": {
+        "type": "windows_job_object",
+        "kill_on_close": true,
+        "process_tree_commit_limit_bytes": 12642283520
+      },
+      "worker_exit_code": 0,
+      "elapsed_seconds": 44.5,
+      "comparison": [
+        {
+          "max_absolute_error": 0.0009082555770874023,
+          "relative_l2": 7.153456176814347e-05
+        },
+        {
+          "max_absolute_error": 0.0004425048828125,
+          "relative_l2": 6.834625013276148e-05
+        },
+        {
+          "max_absolute_error": 0.00034165382385253906,
+          "relative_l2": 5.860722267313214e-05
+        },
+        {
+          "max_absolute_error": 0.0009082555770874023,
+          "relative_l2": 7.153456176814347e-05
+        },
+        {
+          "max_absolute_error": 0.0004425048828125,
+          "relative_l2": 6.834625013276148e-05
+        },
+        {
+          "max_absolute_error": 0.0010342001914978027,
+          "relative_l2": 4.9844422324330725e-05
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "run_id": "20260930T003301615252Z-export-text-715df2",
+      "kind": "export-text",
+      "code_version": {
+        "commit": "c05dfecf6a1a75dd45478af2612dcd886cc907dc",
+        "dirty": false
+      },
+      "supervisor_pid": 59976,
+      "supervisor_creation_time": 1790728357.5284195,
+      "created_at": "2026-09-30T00:33:02.155410+00:00",
+      "parameters": {
+        "prompt": "Describe the image in one short sentence.",
+        "max_new_tokens": 32,
+        "context_length": 768,
+        "check_export_adapter": false,
+        "precision": "fp16",
+        "vision_precision": "fp32",
+        "component": "layer-01",
+        "image_path": null
+      },
+      "policy": {
+        "cpu_threads": 6,
+        "reserve_memory_gib": 3.0,
+        "max_start_cpu_percent": 75.0,
+        "block_heavy_while_training": true,
+        "allow_gpu": true,
+        "gpu_memory_limit_gib": 5.5,
+        "gpu_reserve_gib": 1.0,
+        "estimated_memory_gib": {
+          "prepare": 0.5,
+          "preprocess": 1.5,
+          "reference": 16.0,
+          "reference-int8": 11.0,
+          "reference-nf4": 9.5,
+          "export": 28.0,
+          "export-vision": 7.5,
+          "export-text": 7.0
+        },
+        "timeout_seconds": {
+          "prepare": 180,
+          "preprocess": 120,
+          "reference": 900,
+          "reference-int8": 900,
+          "reference-nf4": 900,
+          "export": 3600,
+          "export-vision": 900,
+          "export-text": 600
+        }
+      },
+      "preflight": {
+        "available_memory_gib": 14.82204818725586,
+        "cpu_percent": 11.4,
+        "training_status": "completed",
+        "training_pid": 51272,
+        "training_global_step": 1083784,
+        "observation_error": null,
+        "gpu_available_memory_gib": 6.8896484375,
+        "gpu_total_memory_gib": 8.0,
+        "gpu_name": "NVIDIA GeForce RTX 3070"
+      },
+      "decision": {
+        "allowed": true,
+        "reasons": [],
+        "required_available_gib": 10.0
+      },
+      "status": "failed",
+      "worker_pid": 21924,
+      "result": null,
+      "peak_worker_rss_mib": 1427.52734375,
+      "peak_job_committed_mib": 6100.46484375,
+      "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20260930T003301615252Z-export-text-715df2\\run.json",
+      "containment": {
+        "type": "windows_job_object",
+        "kill_on_close": true,
+        "process_tree_commit_limit_bytes": 12693827584
+      },
+      "worker_exit_code": 1,
+      "error_code": "worker_failed",
+      "elapsed_seconds": 43.92200000002049,
+      "comparison": [
+        {
+          "max_absolute_error": 0.0013628602027893066,
+          "relative_l2": 0.0002770105993322392
+        },
+        {
+          "max_absolute_error": 0.0010458007454872131,
+          "relative_l2": 0.0002403681340990095
+        },
+        {
+          "max_absolute_error": 0.0007758140563964844,
+          "relative_l2": 0.0001938398048257807
+        },
+        {
+          "max_absolute_error": 0.0013628602027893066,
+          "relative_l2": 0.0002770105993322392
+        },
+        {
+          "max_absolute_error": 0.0010458007454872131,
+          "relative_l2": 0.0002403681340990095
+        },
+        {
+          "max_absolute_error": 0.004931926727294922,
+          "relative_l2": 0.00028558421545830866
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "run_id": "20260930T004142515249Z-export-text-d87772",
+      "kind": "export-text",
+      "code_version": {
+        "commit": "c05dfecf6a1a75dd45478af2612dcd886cc907dc",
+        "dirty": true
+      },
+      "supervisor_pid": 59196,
+      "supervisor_creation_time": 1790728902.2639737,
+      "created_at": "2026-09-30T00:41:43.074570+00:00",
+      "parameters": {
+        "prompt": "Describe the image in one short sentence.",
+        "max_new_tokens": 32,
+        "context_length": 768,
+        "check_export_adapter": false,
+        "precision": "fp16",
+        "vision_precision": "fp32",
+        "component": "layer-01",
+        "image_path": null
+      },
+      "policy": {
+        "cpu_threads": 6,
+        "reserve_memory_gib": 3.0,
+        "max_start_cpu_percent": 75.0,
+        "block_heavy_while_training": true,
+        "allow_gpu": true,
+        "gpu_memory_limit_gib": 5.5,
+        "gpu_reserve_gib": 1.0,
+        "estimated_memory_gib": {
+          "prepare": 0.5,
+          "preprocess": 1.5,
+          "reference": 16.0,
+          "reference-int8": 11.0,
+          "reference-nf4": 9.5,
+          "export": 28.0,
+          "export-vision": 7.5,
+          "export-text": 7.0
+        },
+        "timeout_seconds": {
+          "prepare": 180,
+          "preprocess": 120,
+          "reference": 900,
+          "reference-int8": 900,
+          "reference-nf4": 900,
+          "export": 3600,
+          "export-vision": 900,
+          "export-text": 600
+        }
+      },
+      "preflight": {
+        "available_memory_gib": 14.597713470458984,
+        "cpu_percent": 8.5,
+        "training_status": "completed",
+        "training_pid": 51272,
+        "training_global_step": 1083784,
+        "observation_error": null,
+        "gpu_available_memory_gib": 6.8974609375,
+        "gpu_total_memory_gib": 8.0,
+        "gpu_name": "NVIDIA GeForce RTX 3070"
+      },
+      "decision": {
+        "allowed": true,
+        "reasons": [],
+        "required_available_gib": 10.0
+      },
+      "status": "failed",
+      "worker_pid": 44408,
+      "result": null,
+      "peak_worker_rss_mib": 1427.45703125,
+      "peak_job_committed_mib": 6096.78125,
+      "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20260930T004142515249Z-export-text-d87772\\run.json",
+      "containment": {
+        "type": "windows_job_object",
+        "kill_on_close": true,
+        "process_tree_commit_limit_bytes": 12452950016
+      },
+      "worker_exit_code": 1,
+      "error_code": "worker_failed",
+      "elapsed_seconds": 44.265000000130385,
+      "comparison": [
+        {
+          "max_absolute_error": 0.0013628602027893066,
+          "relative_l2": 0.0002770106040756724
+        },
+        {
+          "max_absolute_error": 0.001045815646648407,
+          "relative_l2": 0.00024036834167852906
+        },
+        {
+          "max_absolute_error": 0.0007758140563964844,
+          "relative_l2": 0.00019383973915146398
+        },
+        {
+          "max_absolute_error": 0.0013628602027893066,
+          "relative_l2": 0.0002770106040756724
+        },
+        {
+          "max_absolute_error": 0.001045815646648407,
+          "relative_l2": 0.00024036834167852906
+        },
+        {
+          "max_absolute_error": 0.004931926727294922,
+          "relative_l2": 0.00028558420549819915
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "run_id": "20260930T005856533635Z-export-text-6032d5",
+      "kind": "export-text",
+      "code_version": {
+        "commit": "2b7118a6281e4e1c4d50be0817862bde051d56f4",
+        "dirty": false
+      },
+      "supervisor_pid": 56008,
+      "supervisor_creation_time": 1790729786.2262576,
+      "created_at": "2026-09-30T00:58:57.073053+00:00",
+      "parameters": {
+        "prompt": "Describe the image in one short sentence.",
+        "max_new_tokens": 32,
+        "context_length": 768,
+        "check_export_adapter": false,
+        "precision": "fp16",
+        "vision_precision": "fp32",
+        "component": "layer-03",
+        "text_bundle": null,
+        "image_path": null
+      },
+      "policy": {
+        "cpu_threads": 6,
+        "reserve_memory_gib": 3.0,
+        "max_start_cpu_percent": 75.0,
+        "block_heavy_while_training": true,
+        "allow_gpu": true,
+        "gpu_memory_limit_gib": 5.5,
+        "gpu_reserve_gib": 1.0,
+        "estimated_memory_gib": {
+          "prepare": 0.5,
+          "preprocess": 1.5,
+          "reference": 16.0,
+          "reference-int8": 11.0,
+          "reference-nf4": 9.5,
+          "export": 28.0,
+          "export-vision": 7.5,
+          "export-text": 7.0,
+          "infer-native": 9.5
+        },
+        "timeout_seconds": {
+          "prepare": 180,
+          "preprocess": 120,
+          "reference": 900,
+          "reference-int8": 900,
+          "reference-nf4": 900,
+          "export": 3600,
+          "export-vision": 900,
+          "export-text": 600,
+          "infer-native": 1800
+        }
+      },
+      "preflight": {
+        "available_memory_gib": 14.494789123535156,
+        "cpu_percent": 6.0,
+        "training_status": "completed",
+        "training_pid": 51272,
+        "training_global_step": 1083784,
+        "observation_error": null,
+        "gpu_available_memory_gib": 6.896484375,
+        "gpu_total_memory_gib": 8.0,
+        "gpu_name": "NVIDIA GeForce RTX 3070"
+      },
+      "decision": {
+        "allowed": true,
+        "reasons": [],
+        "required_available_gib": 10.0
+      },
+      "status": "failed",
+      "worker_pid": 8236,
+      "result": null,
+      "peak_worker_rss_mib": 1427.46484375,
+      "peak_job_committed_mib": 6111.5078125,
+      "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20260930T005856533635Z-export-text-6032d5\\run.json",
+      "containment": {
+        "type": "windows_job_object",
+        "kill_on_close": true,
+        "process_tree_commit_limit_bytes": 12342435840
+      },
+      "worker_exit_code": 1,
+      "error_code": "worker_failed",
+      "elapsed_seconds": 44.73400000017136,
+      "comparison": [
+        {
+          "max_absolute_error": 0.010949969291687012,
+          "relative_l2": 0.0013598978778281813,
+          "sqnr_db": 57.32987407908009,
+          "exact_match": false,
+          "pointwise_exceedances": 930
+        },
+        {
+          "max_absolute_error": 0.004678547382354736,
+          "relative_l2": 0.001045242481281716,
+          "sqnr_db": 59.61565895533294,
+          "exact_match": false,
+          "pointwise_exceedances": 70
+        },
+        {
+          "max_absolute_error": 0.0036355257034301758,
+          "relative_l2": 0.0009214979143370186,
+          "sqnr_db": 60.71011286799633,
+          "exact_match": false,
+          "pointwise_exceedances": 26
+        },
+        {
+          "max_absolute_error": 0.010949969291687012,
+          "relative_l2": 0.0013598978778281813,
+          "sqnr_db": 57.32987407908009,
+          "exact_match": false,
+          "pointwise_exceedances": 930
+        },
+        {
+          "max_absolute_error": 0.004678547382354736,
+          "relative_l2": 0.001045242481281716,
+          "sqnr_db": 59.61565895533294,
+          "exact_match": false,
+          "pointwise_exceedances": 70
+        },
+        {
+          "max_absolute_error": 0.007559061050415039,
+          "relative_l2": 0.0008341081997359695,
+          "sqnr_db": 61.57555218867549,
+          "exact_match": false,
+          "pointwise_exceedances": 1071
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "run_id": "20260930T010511250981Z-export-text-954793",
+      "kind": "export-text",
+      "code_version": {
+        "commit": "2b7118a6281e4e1c4d50be0817862bde051d56f4",
+        "dirty": true
+      },
+      "supervisor_pid": 50556,
+      "supervisor_creation_time": 1790730310.9927397,
+      "created_at": "2026-09-30T01:05:11.822568+00:00",
+      "parameters": {
+        "prompt": "Describe the image in one short sentence.",
+        "max_new_tokens": 32,
+        "context_length": 768,
+        "check_export_adapter": false,
+        "precision": "fp16",
+        "vision_precision": "fp32",
+        "component": "layer-03",
+        "text_bundle": null,
+        "image_path": null
+      },
+      "policy": {
+        "cpu_threads": 6,
+        "reserve_memory_gib": 3.0,
+        "max_start_cpu_percent": 75.0,
+        "block_heavy_while_training": true,
+        "allow_gpu": true,
+        "gpu_memory_limit_gib": 5.5,
+        "gpu_reserve_gib": 1.0,
+        "estimated_memory_gib": {
+          "prepare": 0.5,
+          "preprocess": 1.5,
+          "reference": 16.0,
+          "reference-int8": 11.0,
+          "reference-nf4": 9.5,
+          "export": 28.0,
+          "export-vision": 7.5,
+          "export-text": 7.0,
+          "infer-native": 9.5
+        },
+        "timeout_seconds": {
+          "prepare": 180,
+          "preprocess": 120,
+          "reference": 900,
+          "reference-int8": 900,
+          "reference-nf4": 900,
+          "export": 3600,
+          "export-vision": 900,
+          "export-text": 600,
+          "infer-native": 1800
+        }
+      },
+      "preflight": {
+        "available_memory_gib": 13.856403350830078,
+        "cpu_percent": 18.7,
+        "training_status": "completed",
+        "training_pid": 51272,
+        "training_global_step": 1083784,
+        "observation_error": null,
+        "gpu_available_memory_gib": 6.8974609375,
+        "gpu_total_memory_gib": 8.0,
+        "gpu_name": "NVIDIA GeForce RTX 3070"
+      },
+      "decision": {
+        "allowed": true,
+        "reasons": [],
+        "required_available_gib": 10.0
+      },
+      "status": "succeeded",
+      "worker_pid": 50168,
+      "result": {
+        "worker_status": "succeeded",
+        "limits": {
+          "pid": 65144,
+          "priority": 16384,
+          "affinity": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        "mode": "export-text",
+        "cache_hit": false,
+        "bundle_manifest": "E:\\Projects\\llava-mobile\\models\\bundles\\text-8eb8b9cad606b7b4\\manifest.json",
+        "build_id": "8eb8b9cad606b7b494ae4b1d98850ba5b4404941b186a8a182064745aa8c2749",
+        "validation_run": "20260930T010511250981Z-export-text-954793",
+        "runtime_verified": true,
+        "component": "layer-03",
+        "verified_sequence_lengths": [
+          4,
+          1,
+          1,
+          4,
+          1
+        ],
+        "verified_max_prefill": 32,
+        "initialized_cache_bytes": 12582912,
+        "validation_policy": {
+          "max_relative_l2": 0.001,
+          "min_sqnr_db": 60,
+          "pointwise_gate": false,
+          "finite_and_shape_required": true
+        },
+        "max_relative_l2": 9.23911632693079e-05,
+        "elapsed_seconds": 32.686922600027174,
+        "artifact": {
+          "path": "E:\\Projects\\llava-mobile\\models\\bundles\\text-8eb8b9cad606b7b4\\layer-03.pte",
+          "bytes": 118378624,
+          "sha256": "45a8e9b392b82ed4312a5540d57de98bc78728475a67acebfa4d6eadc5e353cf",
+          "filename": "layer-03.pte"
+        }
+      },
+      "peak_worker_rss_mib": 1402.5625,
+      "peak_job_committed_mib": 6086.96484375,
+      "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20260930T010511250981Z-export-text-954793\\run.json",
+      "containment": {
+        "type": "windows_job_object",
+        "kill_on_close": true,
+        "process_tree_commit_limit_bytes": 11656974336
+      },
+      "worker_exit_code": 0,
+      "elapsed_seconds": 45.60899999993853,
+      "comparison": [
+        {
+          "max_absolute_error": 1.3113021850585938e-06,
+          "relative_l2": 1.036167525084902e-07,
+          "sqnr_db": 139.6914004644375,
+          "exact_match": false,
+          "pointwise_exceedances": 0
+        },
+        {
+          "max_absolute_error": 4.76837158203125e-07,
+          "relative_l2": 7.86941980827566e-08,
+          "sqnr_db": 142.0811457171206,
+          "exact_match": false,
+          "pointwise_exceedances": 0
+        },
+        {
+          "max_absolute_error": 3.5762786865234375e-07,
+          "relative_l2": 7.969139929191428e-08,
+          "sqnr_db": 141.97177094764064,
+          "exact_match": false,
+          "pointwise_exceedances": 0
+        },
+        {
+          "max_absolute_error": 1.3113021850585938e-06,
+          "relative_l2": 1.036167525084902e-07,
+          "sqnr_db": 139.6914004644375,
+          "exact_match": false,
+          "pointwise_exceedances": 0
+        },
+        {
+          "max_absolute_error": 4.76837158203125e-07,
+          "relative_l2": 7.86941980827566e-08,
+          "sqnr_db": 142.0811457171206,
+          "exact_match": false,
+          "pointwise_exceedances": 0
+        },
+        {
+          "max_absolute_error": 0.001482546329498291,
+          "relative_l2": 9.23911632693079e-05,
+          "sqnr_db": 80.68739129570648,
+          "exact_match": false,
+          "pointwise_exceedances": 0
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "tests_passed": 71,
+    "seconds": 73.95,
+    "warnings": 12,
+    "native_late_context_test": "tiny model position 15 of 16 and restart"
+  },
+  "findings": [
+    "Windows wheel missing llama::update_cache.out; portable slice_scatter cache validated",
+    "XNNPACK casts per-channel-group scales to bfloat16; eager/export scale precision now aligned",
+    "Artifact comparison is native vs quantized eager, not a formal quantization-quality score"
+  ]
+}

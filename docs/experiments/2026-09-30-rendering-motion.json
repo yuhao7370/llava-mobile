@@ -1,0 +1,220 @@
+{
+  "version": "0.3.2",
+  "recordedAtUtc": "2026-09-30T13:05:28.8324543Z",
+  "sourceBase": "03df2542f51b2eef0bc4121fb9c65865910d0e66",
+  "testedWithUncommittedChanges": true,
+  "purpose": "Memoized history rendering and short interaction motion",
+  "sourceSha256": {
+    "apps/chat/src/App.tsx": "82b4c5b33edf49289129ef529d4a666ca5f286eb9eace2127c87aca26ac7ebd3",
+    "apps/chat/src/components/ChatView.tsx": "567d81456c0770c6475b9fcc4903f6dd20dc970f0d1a5ef372552a5a44bd18cc",
+    "apps/chat/src/components/MessageRow.tsx": "afe9b2e04646988e6d459b2857a5912279181d378e455f21066c964f4b91d687",
+    "apps/chat/src/components/Sidebar.tsx": "1b18a3fe8f386e023badd8faa76e251992af4b48e6fc2d26fb3c6bb4f5a00542",
+    "apps/chat/src/components/Composer.tsx": "fd0b891f8644f4d684561a51e410c97213c2484c78a48ad226340e2974b018d5",
+    "apps/chat/src/components/ui.tsx": "2328db9efd00f1bb62fe550ee386f366c8a78c8c3710610d15aeae70ab5cddd4",
+    "apps/chat/src/styles.css": "a0c37960598eb13cf56c438f7f02aa5cbfabc1c3ae385834ca0ef057d5628d66",
+    "apps/chat/tests/motion-rendering.spec.ts": "b745065c381e75d70186c6b64036c7068b8e8c329ac909e73740ddb95524b9a7",
+    "apps/chat/scripts/benchmark-rendering.mjs": "46e3afbfe149be96148990bc39f474ecb0e066d4480539da84c1aa725a39608c"
+  },
+  "tests": {
+    "unit": 9,
+    "browserE2E": 18,
+    "browserE2ESeconds": 26.6,
+    "typescriptAndVite": "passed",
+    "newRegressions": [
+      "completed Markdown nodes survive draft and streaming updates",
+      "modal animation, inert exit, quick reopen focus and Escape",
+      "reduced-motion preferences"
+    ]
+  },
+  "renderingBenchmark": {
+    "before": {
+      "timestamp": "2026-09-30T12:40:54.224Z",
+      "browser": "152.0.7977.83",
+      "node": "v24.19.0",
+      "scope": "Local Vite development build, isolated Chrome profile, 40 completed turns / 80 messages / 40 Markdown tables, 24 draft updates. Not a phone FPS benchmark.",
+      "medianUpdateMs": 104.29999995231628,
+      "p95UpdateMs": 180.30000019073486,
+      "scriptMs": 2683.423,
+      "taskMs": 2916.218,
+      "layoutMs": 85.672,
+      "samplesMs": [
+        204.20000004768372,
+        112.20000004768372,
+        104.29999995231628,
+        176.80000019073486,
+        177.09999990463257,
+        104.59999990463257,
+        97,
+        96.90000009536743,
+        97.20000004768372,
+        97.39999985694885,
+        98.40000009536743,
+        109.90000009536743,
+        174.5,
+        180.09999990463257,
+        104.09999990463257,
+        135.90000009536743,
+        94.20000004768372,
+        96.79999995231628,
+        96.20000004768372,
+        91.5,
+        96.39999985694885,
+        180.30000019073486,
+        166.59999990463257,
+        90.59999990463257
+      ]
+    },
+    "after": {
+      "timestamp": "2026-09-30T12:49:22.332Z",
+      "browser": "152.0.7977.83",
+      "node": "v24.19.0",
+      "scope": "Local Vite development build, isolated Chrome profile, 40 completed turns / 80 messages / 40 Markdown tables, 24 draft updates. Not a phone FPS benchmark.",
+      "medianUpdateMs": 13.900000095367432,
+      "p95UpdateMs": 14.200000047683716,
+      "scriptMs": 146.988,
+      "taskMs": 179.794,
+      "layoutMs": 3.982,
+      "samplesMs": [
+        11.399999856948853,
+        13.200000047683716,
+        13.700000047683716,
+        13.700000047683716,
+        14,
+        14.099999904632568,
+        13.400000095367432,
+        13.899999856948853,
+        14.200000047683716,
+        13.700000047683716,
+        14.099999904632568,
+        13.700000047683716,
+        14,
+        13.700000047683716,
+        13.900000095367432,
+        14.099999904632568,
+        13.799999952316284,
+        13.799999952316284,
+        14.100000143051147,
+        14,
+        14,
+        14.399999856948853,
+        14,
+        13.100000143051147
+      ]
+    }
+  },
+  "desktopUi": {
+    "status": "passed",
+    "binary": "E:/Projects/llava-mobile/dist/chat-ui/llava-chat.exe",
+    "binarySha256": "ef8e9e5d88c4cda93db0174bb50479f7e3c37029a9f1bc6b9b8999de9cf4caaf",
+    "origin": "http://tauri.localhost",
+    "identifier": "dev.llava.localchat",
+    "nativeInfo": {
+      "version": "0.3.2",
+      "platform": "windows",
+      "dataDirectory": "E:\\Projects\\llava-mobile\\.dev\\native-ui-check\\1790773323847\\data",
+      "mode": "ui-preview"
+    },
+    "checks": [
+      "embedded assets without Vite",
+      "native Rust command",
+      "image upload",
+      "send and cancel",
+      "reload persistence",
+      "Markdown export",
+      "theme",
+      "430px phone preview and keyboard"
+    ],
+    "timestamp": "2026-09-30T13:02:07.782Z",
+    "evidence": "E:\\Projects\\llava-mobile\\.dev\\native-ui-check\\1790773323847"
+  },
+  "android": {
+    "verifiedAtUtc": "2026-09-30T13:02:18.2720666Z",
+    "apk": "E:\\Projects\\llava-mobile\\dist\\android\\llava-chat-0.3.2-qa-arm64-release.apk",
+    "sha256": "ea35c473800221f407730b0b059db1ee1ba9b08809237250c4dcd0d1832d4872",
+    "sizeBytes": 7993605,
+    "applicationId": "dev.llava.localchat.qa",
+    "applicationLabel": "LLaVA QA",
+    "versionName": "0.3.2",
+    "versionCode": 3002,
+    "buildType": "release",
+    "debuggable": false,
+    "purpose": "ui-interaction-preview",
+    "mobileInference": false,
+    "abi": [
+      "arm64-v8a"
+    ],
+    "signatureVerified": true,
+    "certificate": {
+      "purpose": "Temporary local UI and interaction QA; not a production signing identity",
+      "applicationId": "dev.llava.localchat.qa",
+      "alias": "llava-qa",
+      "subject": "CN=LLaVA Local QA, OU=Temporary UI Testing, O=Local Development",
+      "sha256": "d36aefc866ed4641edb5415eef6a2a3597b71f521ba62b14691da78b469b7651",
+      "notBeforeUtc": "2026-09-30T06:59:18Z",
+      "notAfterUtc": "2026-12-29T06:59:18Z",
+      "keyAlgorithm": "RSA",
+      "keySize": 3072,
+      "passwordProtection": "Windows DPAPI CurrentUser; same Windows account and machine required"
+    },
+    "signatureDetails": [
+      "Verifies",
+      "Verified using v1 scheme (JAR signing): false",
+      "Verified using v2 scheme (APK Signature Scheme v2): true",
+      "Verified using v3 scheme (APK Signature Scheme v3): true",
+      "Verified using v3.1 scheme (APK Signature Scheme v3.1): false",
+      "Verified using v3.2 scheme (APK Signature Scheme v3.2): false",
+      "Verified using v4 scheme (APK Signature Scheme v4): false",
+      "Verified for SourceStamp: false",
+      "Number of signers: 1",
+      "V3.0 Signer: certificate DN: CN=LLaVA Local QA, OU=Temporary UI Testing, O=Local Development",
+      "V3.0 Signer: certificate SHA-256 digest: d36aefc866ed4641edb5415eef6a2a3597b71f521ba62b14691da78b469b7651",
+      "V3.0 Signer: certificate SHA-1 digest: 5d3d55fb8417f4f4ec25569f4480316c826aca92",
+      "V3.0 Signer: certificate MD5 digest: 37a4d98393bef6002e712b3718454abe",
+      "V3.0 Signer: key algorithm: RSA",
+      "V3.0 Signer: key size (bits): 3072",
+      "V3.0 Signer: public key SHA-256 digest: a0c99cf2bee9b8e291d49a0b67a7df9ead049cf6431408736979b92f682310b8",
+      "V3.0 Signer: public key SHA-1 digest: 4af92796ddb1fc0a087a16344d5bf18cc07886ad",
+      "V3.0 Signer: public key MD5 digest: f9373e48d0140e925b42da3736cbd7ac"
+    ],
+    "zipAlignment16KiB": true,
+    "elfAlignment16KiB": true,
+    "nativeLibraryComparedToBuild": true,
+    "nativeLibraries": [
+      {
+        "path": "lib/arm64-v8a/libllava_chat_lib.so",
+        "sha256": "5af531674f580064a43b6959400de63caf86ebcea374ea98f3382fe55f845c43",
+        "sizeBytes": 6312744,
+        "elfLoadAlignments": [
+          16384,
+          16384,
+          16384,
+          16384
+        ]
+      }
+    ],
+    "deviceValidation": "not performed by this verification script",
+    "build": {
+      "startedUtc": "2026-09-30T13:00:35.7720559Z",
+      "finishedUtc": "2026-09-30T13:02:18.3917191Z",
+      "rustProfile": "release",
+      "cargoJobs": 4,
+      "gradleWorkers": 2,
+      "gradleMaxHeapMiB": 2048,
+      "cargoLibrarySha256": "e26700b0517e5d5736c9ecef91eb456a5e2239b9af14a02ce45a87d2976eda16",
+      "packagedLibrarySha256": "5af531674f580064a43b6959400de63caf86ebcea374ea98f3382fe55f845c43",
+      "nativeLibraryMatchesCurrentBuild": true,
+      "deviceValidation": "not performed; no device required for this build"
+    }
+  },
+  "qaUpgradeCertificateMatchesPrevious": true,
+  "adb": {
+    "checkedAtUtc": "2026-09-30T13:01:28.8926139Z",
+    "connectedAuthorizedDevices": 0,
+    "otherListedDevices": 0
+  },
+  "limitations": [
+    "Single local Chrome development-build benchmark; not phone FPS, production latency, or a guarantee.",
+    "No connected Android device or emulator; actual Android motion/IME behavior unverified.",
+    "No real model inference rerun in this UI-only iteration; v0.3.0 model runs remain historical evidence."
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "createdAtUtc": "2026-10-01T08:14:23.530242+00:00",
+  "previousCommit": "c691a38",
+  "scope": "LLaVA 7B compact Android admission/runtime guard adjustment only",
+  "policy": {
+    "model": "llava-hf/llava-1.5-7b-hf",
+    "backend": "compact",
+    "startAvailableMiB": 2048,
+    "stopBelowAvailableMiB": 512,
+    "metric": "/proc/meminfo MemAvailable",
+    "checkpoints": "existing native operation boundaries; no kernel interruption or force-kill",
+    "onFailure": "unwind native modules/mappings/cache, then release active request lock",
+    "otherModesChanged": false
+  },
+  "checks": {
+    "tauriHostUnitTests": 3,
+    "androidReleaseBuild": true,
+    "frontendBuild": true,
+    "signatureAnd16KiBAlignment": true,
+    "sameModelCatalogsAndSigningIdentity": true,
+    "androidDevice": false,
+    "androidMemoryPressureInjection": false
+  },
+  "apk": {
+    "verifiedAtUtc": "2026-10-01T08:13:09.2862268Z",
+    "apk": "E:\\Projects\\llava-mobile\\dist\\android\\llava-chat-0.5.1-qa-arm64-release.apk",
+    "sha256": "2800617327ef2859d4d581ff8d108a3b97a528b22adc91e687e223420dacd73e",
+    "sizeBytes": 21735978,
+    "applicationId": "dev.llava.localchat.qa",
+    "applicationLabel": "LLaVA QA",
+    "versionName": "0.5.1",
+    "versionCode": 5001,
+    "buildType": "release",
+    "debuggable": false,
+    "purpose": "native-inference-integration",
+    "mobileInference": true,
+    "mobileInferenceDeviceVerified": false,
+    "models": [
+      {
+        "id": "llava-1.5-7b-0f3bb08bb85fa8c5",
+        "fingerprint": "e4626fba5dca31d623953d6068aa5e07033a3f319c2b56a99e8a40377758b5c1",
+        "modes": [
+          "resident",
+          "compact",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "qwen3.5-0.8b-mobile-v1",
+        "fingerprint": "099de7a076afa3b38c9d0a6520d51e87676de1dfad90c7fa2aa6120d49f2740c",
+        "modes": [
+          "resident",
+          "compact",
+          "hybrid"
+        ]
+      }
+    ],
+    "runtimeLibrariesComparedToBuild": true,
+    "abi": [
+      "arm64-v8a"
+    ],
+    "signatureVerified": true,
+    "certificate": {
+      "purpose": "Temporary local application and native inference QA; not a production signing identity",
+      "applicationId": "dev.llava.localchat.qa",
+      "alias": "llava-qa",
+      "subject": "CN=LLaVA Local QA, OU=Temporary UI Testing, O=Local Development",
+      "sha256": "d36aefc866ed4641edb5415eef6a2a3597b71f521ba62b14691da78b469b7651",
+      "notBeforeUtc": "2026-09-30T06:59:18Z",
+      "notAfterUtc": "2026-12-29T06:59:18Z",
+      "keyAlgorithm": "RSA",
+      "keySize": 3072,
+      "passwordProtection": "Windows DPAPI CurrentUser; same Windows account and machine required"
+    },
+    "signatureDetails": [
+      "Verifies",
+      "Verified using v1 scheme (JAR signing): false",
+      "Verified using v2 scheme (APK Signature Scheme v2): true",
+      "Verified using v3 scheme (APK Signature Scheme v3): true",
+      "Verified using v3.1 scheme (APK Signature Scheme v3.1): false",
+      "Verified using v3.2 scheme (APK Signature Scheme v3.2): false",
+      "Verified using v4 scheme (APK Signature Scheme v4): false",
+      "Verified for SourceStamp: false",
+      "Number of signers: 1",
+      "V3.0 Signer: certificate DN: CN=LLaVA Local QA, OU=Temporary UI Testing, O=Local Development",
+      "V3.0 Signer: certificate SHA-256 digest: d36aefc866ed4641edb5415eef6a2a3597b71f521ba62b14691da78b469b7651",
+      "V3.0 Signer: certificate SHA-1 digest: 5d3d55fb8417f4f4ec25569f4480316c826aca92",
+      "V3.0 Signer: certificate MD5 digest: 37a4d98393bef6002e712b3718454abe",
+      "V3.0 Signer: key algorithm: RSA",
+      "V3.0 Signer: key size (bits): 3072",
+      "V3.0 Signer: public key SHA-256 digest: a0c99cf2bee9b8e291d49a0b67a7df9ead049cf6431408736979b92f682310b8",
+      "V3.0 Signer: public key SHA-1 digest: 4af92796ddb1fc0a087a16344d5bf18cc07886ad",
+      "V3.0 Signer: public key MD5 digest: f9373e48d0140e925b42da3736cbd7ac"
+    ],
+    "zipAlignment16KiB": true,
+    "elfAlignment16KiB": true,
+    "nativeLibraryComparedToBuild": true,
+    "nativeLibraries": [
+      {
+        "path": "lib/arm64-v8a/libc++_shared.so",
+        "sha256": "cd61762848882a16c8244c964a6f396c0caa0b440588a210ce9cc4ab0e6d9f0c",
+        "sizeBytes": 1253544,
+        "elfLoadAlignments": [
+          16384,
+          16384,
+          16384,
+          16384
+        ],
+        "needed": [
+          "libc.so",
+          "libm.so",
+          "libdl.so"
+        ]
+      },
+      {
+        "path": "lib/arm64-v8a/libllava_chat_lib.so",
+        "sha256": "c7f39202a886b284278e71df2fd43e64fd99df98cd358fe24340c281283c0b12",
+        "sizeBytes": 10724136,
+        "elfLoadAlignments": [
+          16384,
+          16384,
+          16384,
+          16384
+        ],
+        "needed": [
+          "libllava_engine.so",
+          "libandroid.so",
+          "libdl.so",
+          "liblog.so",
+          "libm.so",
+          "libc.so"
+        ]
+      },
+      {
+        "path": "lib/arm64-v8a/libllava_engine.so",
+        "sha256": "4ddda648c4ff7d51f40ada79d8001496618ba11537f5d1c61ebad6dbb9fd5ad5",
+        "sizeBytes": 8037320,
+        "elfLoadAlignments": [
+          16384,
+          16384,
+          16384
+        ],
+        "needed": [
+          "libm.so",
+          "liblog.so",
+          "libc++_shared.so",
+          "libdl.so",
+          "libc.so"
+        ]
+      }
+    ],
+    "deviceValidation": "not performed by this verification script",
+    "build": {
+      "startedUtc": "2026-10-01T08:10:45.5209320Z",
+      "finishedUtc": "2026-10-01T08:13:09.4983266Z",
+      "rustProfile": "release",
+      "cargoJobs": 4,
+      "gradleWorkers": 2,
+      "gradleMaxHeapMiB": 2048,
+      "cargoLibrarySha256": "1ac6e7861168988108d4ca4e1d7e2dc280a6630c2365696e69f40d84b61a2415",
+      "packagedLibrarySha256": "c7f39202a886b284278e71df2fd43e64fd99df98cd358fe24340c281283c0b12",
+      "nativeLibraryMatchesCurrentBuild": true,
+      "deviceValidation": "not performed; no Android device available",
+      "executorchVersion": "1.5.1",
+      "executorchCommit": "3b60683923245cf472b7323426920e15623ba361"
+    }
+  },
+  "initialHostBuildIssue": {
+    "message": "RC.EXE missing from test shell PATH",
+    "resolution": "Set RC and PATH to already installed Windows SDK 10.0.26100.0 x64 for this test process only; retry passed."
+  },
+  "logs": [
+    ".dev/tauri-memory-guard-tests-initial.log",
+    ".dev/tauri-memory-guard-tests.log",
+    ".dev/android-0.5.1-build.log"
+  ],
+  "sourceSha256": {
+    "apps/chat/src-tauri/src/mobile.rs": "3c579eaaf570b425fc16b2403efef5c8585faec345d2209faacb188312343d14",
+    "apps/chat/src-tauri/tauri.conf.json": "41d1741f00ed3fcead095c2802d51f3f2a291622e2450183c0a0f44daa228e69"
+  },
+  "limits": [
+    "No model/memory optimization claim; thresholds only.",
+    "Host request validation tests do not validate Android low-memory behavior.",
+    "Android may reclaim the process before the next checkpoint."
+  ]
+}

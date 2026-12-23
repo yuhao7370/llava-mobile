@@ -1,0 +1,10 @@
+# Isolated reference environment; do not upgrade the working LLaVA environment.
+# Install torch/torchvision from https://download.pytorch.org/whl/cpu first.
+torch==2.14.0+cpu
+torchvision==0.29.0+cpu
+transformers==5.18.0
+accelerate
+safetensors
+pillow
+psutil
+filelock

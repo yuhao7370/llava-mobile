@@ -1,0 +1,11 @@
+{
+  "model_id": "llava-hf/llava-1.5-7b-hf",
+  "executorch_version": "1.5.1",
+  "downloaded_revision": "b234b804b114d9e37bb655e11cbbb5f5e971b7a9",
+  "official_example_revision": "a272c74b2481d8aff3aa6fc2c4bf891fe57334fb",
+  "checked_against": "Hugging Face model_info(files_metadata=True) and verified local manifest",
+  "all_three_weight_shards_identical": true,
+  "weight_redownload_required": false,
+  "metadata_and_full_inference_compatibility_tested": false,
+  "next_step": "Align config, processor and tokenizer with the chosen export recipe; reuse the existing weight files and validate real image-text generation before export."
+}

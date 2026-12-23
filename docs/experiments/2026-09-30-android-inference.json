@@ -1,0 +1,242 @@
+{
+  "schema": 1,
+  "date": "2026-09-30",
+  "scope": "Android integration and builds without device; preserve Windows inference",
+  "baseCommit": "8b04140bbf00d4f905fbe7f80a5da50d74729230",
+  "deviceValidation": {
+    "available": false,
+    "installation": false,
+    "android7bExecution": false,
+    "performance": false
+  },
+  "runtime": {
+    "version": "1.5.1",
+    "commit": "3b60683923245cf472b7323426920e15623ba361",
+    "hostDllSha256": "c7eff63de2026257da92823fc994f154b68519a15f12154e4b2e1f28ae62521d"
+  },
+  "model": {
+    "id": "llava-1.5-7b-0f3bb08bb85fa8c5",
+    "fingerprint": "77511bd4dff53f2907cc5fd40fbc634d60409e329f160d06658d267eef32f7ec",
+    "files": 45,
+    "totalBytes": 7484873039,
+    "textBuildId": "0f3bb08bb85fa8c52c8369d7b852b926cc8337e181fc45774856fdfb7126ff74",
+    "pack": "dist/models/llava-1.5-7b-0f3bb08bb85fa8c5",
+    "storage": "NTFS hardlinks to verified source; phone import creates private copies"
+  },
+  "checks": {
+    "rustCoreTests": 2,
+    "tauriRustTests": 3,
+    "kotlinJvmTests": 6,
+    "frontendUnitTests": 9,
+    "frontendE2eTests": 28,
+    "e2eSeconds": 46.4,
+    "goldenPrompts": 4,
+    "goldenImages": 8,
+    "imageTolerance": "exact bytes for PNG/EXIF fixtures; JPEG IDCT differences not measured",
+    "nativeFixture": "random-weight CLIP and 2-layer quantized Llama, 576 image tokens; numerical layers + vision, prefill, decode, reload, cancellation",
+    "nativeFixtureExpected": {
+      "tokens": [
+        29901,
+        29901,
+        29901,
+        29901
+      ],
+      "text": "::::",
+      "imageTokens": [
+        5326,
+        5326,
+        5326,
+        5326
+      ],
+      "imageText": "entesentesentesentes",
+      "layers": [
+        {
+          "length": 32,
+          "position": 0
+        },
+        {
+          "length": 1,
+          "position": 32
+        },
+        {
+          "length": 1,
+          "position": 33
+        },
+        {
+          "length": 4,
+          "position": 0
+        },
+        {
+          "length": 1,
+          "position": 4
+        }
+      ]
+    },
+    "windowsWebView": "passed; isolated data, production assets, QA demo mode; no 7B inference this turn"
+  },
+  "apk": {
+    "verifiedAtUtc": "2026-09-30T15:38:36.8685903Z",
+    "apk": "E:\\Projects\\llava-mobile\\dist\\android\\llava-chat-0.4.0-qa-arm64-release.apk",
+    "sha256": "da32a3e3b5608b515369d396a0ba239332e04f50172b12fa55734133b6890428",
+    "sizeBytes": 21653989,
+    "applicationId": "dev.llava.localchat.qa",
+    "applicationLabel": "LLaVA QA",
+    "versionName": "0.4.0",
+    "versionCode": 4000,
+    "buildType": "release",
+    "debuggable": false,
+    "purpose": "native-inference-integration",
+    "mobileInference": true,
+    "mobileInferenceDeviceVerified": false,
+    "modelFingerprint": "77511bd4dff53f2907cc5fd40fbc634d60409e329f160d06658d267eef32f7ec",
+    "runtimeLibrariesComparedToBuild": true,
+    "abi": [
+      "arm64-v8a"
+    ],
+    "signatureVerified": true,
+    "certificate": {
+      "purpose": "Temporary local application and native inference QA; not a production signing identity",
+      "applicationId": "dev.llava.localchat.qa",
+      "alias": "llava-qa",
+      "subject": "CN=LLaVA Local QA, OU=Temporary UI Testing, O=Local Development",
+      "sha256": "d36aefc866ed4641edb5415eef6a2a3597b71f521ba62b14691da78b469b7651",
+      "notBeforeUtc": "2026-09-30T06:59:18Z",
+      "notAfterUtc": "2026-12-29T06:59:18Z",
+      "keyAlgorithm": "RSA",
+      "keySize": 3072,
+      "passwordProtection": "Windows DPAPI CurrentUser; same Windows account and machine required"
+    },
+    "signatureDetails": [
+      "Verifies",
+      "Verified using v1 scheme (JAR signing): false",
+      "Verified using v2 scheme (APK Signature Scheme v2): true",
+      "Verified using v3 scheme (APK Signature Scheme v3): true",
+      "Verified using v3.1 scheme (APK Signature Scheme v3.1): false",
+      "Verified using v3.2 scheme (APK Signature Scheme v3.2): false",
+      "Verified using v4 scheme (APK Signature Scheme v4): false",
+      "Verified for SourceStamp: false",
+      "Number of signers: 1",
+      "V3.0 Signer: certificate DN: CN=LLaVA Local QA, OU=Temporary UI Testing, O=Local Development",
+      "V3.0 Signer: certificate SHA-256 digest: d36aefc866ed4641edb5415eef6a2a3597b71f521ba62b14691da78b469b7651",
+      "V3.0 Signer: certificate SHA-1 digest: 5d3d55fb8417f4f4ec25569f4480316c826aca92",
+      "V3.0 Signer: certificate MD5 digest: 37a4d98393bef6002e712b3718454abe",
+      "V3.0 Signer: key algorithm: RSA",
+      "V3.0 Signer: key size (bits): 3072",
+      "V3.0 Signer: public key SHA-256 digest: a0c99cf2bee9b8e291d49a0b67a7df9ead049cf6431408736979b92f682310b8",
+      "V3.0 Signer: public key SHA-1 digest: 4af92796ddb1fc0a087a16344d5bf18cc07886ad",
+      "V3.0 Signer: public key MD5 digest: f9373e48d0140e925b42da3736cbd7ac"
+    ],
+    "zipAlignment16KiB": true,
+    "elfAlignment16KiB": true,
+    "nativeLibraryComparedToBuild": true,
+    "nativeLibraries": [
+      {
+        "path": "lib/arm64-v8a/libc++_shared.so",
+        "sha256": "cd61762848882a16c8244c964a6f396c0caa0b440588a210ce9cc4ab0e6d9f0c",
+        "sizeBytes": 1253544,
+        "elfLoadAlignments": [
+          16384,
+          16384,
+          16384,
+          16384
+        ],
+        "needed": [
+          "libc.so",
+          "libm.so",
+          "libdl.so"
+        ]
+      },
+      {
+        "path": "lib/arm64-v8a/libllava_chat_lib.so",
+        "sha256": "8d552813f540587d02b0d5362800bf886d3132367c55e919ed2efdf7ba632014",
+        "sizeBytes": 10650488,
+        "elfLoadAlignments": [
+          16384,
+          16384,
+          16384,
+          16384
+        ],
+        "needed": [
+          "libllava_engine.so",
+          "libandroid.so",
+          "libdl.so",
+          "liblog.so",
+          "libm.so",
+          "libc.so"
+        ]
+      },
+      {
+        "path": "lib/arm64-v8a/libllava_engine.so",
+        "sha256": "5072c5acc0b163c2f5cf74d4671c3100b10af8c3ef826f5775a91a46a8514673",
+        "sizeBytes": 8024088,
+        "elfLoadAlignments": [
+          16384,
+          16384,
+          16384
+        ],
+        "needed": [
+          "libm.so",
+          "liblog.so",
+          "libc++_shared.so",
+          "libdl.so",
+          "libc.so"
+        ]
+      }
+    ],
+    "deviceValidation": "not performed by this verification script",
+    "build": {
+      "startedUtc": "2026-09-30T15:36:28.0525691Z",
+      "finishedUtc": "2026-09-30T15:38:37.0735603Z",
+      "rustProfile": "release",
+      "cargoJobs": 4,
+      "gradleWorkers": 2,
+      "gradleMaxHeapMiB": 2048,
+      "cargoLibrarySha256": "4c9d8a22d0c1bca16cb565a43e1567c4d3686cd42b7e5c295337c34d47a02e58",
+      "packagedLibrarySha256": "8d552813f540587d02b0d5362800bf886d3132367c55e919ed2efdf7ba632014",
+      "nativeLibraryMatchesCurrentBuild": true,
+      "deviceValidation": "not performed; no Android device available",
+      "executorchVersion": "1.5.1",
+      "executorchCommit": "3b60683923245cf472b7323426920e15623ba361"
+    }
+  },
+  "windows": {
+    "binary": "dist/chat-ui/llava-chat.exe",
+    "sha256": "94dd2d08e2958c8788e6de171100531d0277b249e283c9b9bd1049b7c4148a74",
+    "version": "0.4.0",
+    "profile": "debug Rust with production frontend"
+  },
+  "logs": [
+    ".dev/mobile-rust-golden.log",
+    ".dev/mobile-native-verify.log",
+    ".dev/mobile-native-rust-test.log",
+    ".dev/tauri-model-tests.log",
+    ".dev/android-model-unit.log",
+    ".dev/android-model-final-build.log",
+    ".dev/desktop-model-build.log",
+    ".dev/native-ui-check/1790782580516/原生窗口交互检查.md"
+  ],
+  "sourceSha256": {
+    "native/llava_engine/CMakeLists.txt": "f1e9b4ecef3c6b98f7071899b02c4151ba56cddd276051eae49f6f9c62a8d0a4",
+    "native/llava_engine/engine.cpp": "21080b99d414e88531bb0ca0ab98a8b2e8f7051630f6ebed54c14850ecb985bd",
+    "apps/chat/src-tauri/src/mobile.rs": "aefa89a791fea3f8a2d74d4b48ae3eabfe1b53ed599d42d7bdc0d44698a8c54b",
+    "apps/chat/src-tauri/src/inference.rs": "c5c32ae7a4085e673f5cc938eee142fdb53e2df096545312428787254b8088a1",
+    "apps/chat/src-tauri/src/lib.rs": "e54b9db8ad82444a6e5eccf727939542ce3adf8f327f4ad2ef984b2d831ee9c3",
+    "apps/chat/src-tauri/mobile-model.json": "efa3f3f7ff43570315a9b95b814e69c21dbab374e2e1679b08ac25c31b01aba2",
+    "scripts/Build-AndroidRuntime.ps1": "02a88e1272f1f60ad87bc5ed4fada924355ace71eb48fa6b9e2d51057b02675d",
+    "scripts/Build-AndroidQA.ps1": "6f6cb5202aa699e768e175ce6579a3cb2ed434260fa1d85ffd3218af76c9422c",
+    "scripts/Verify-AndroidQA.ps1": "652dccce4ae4120ab2b7d30af8937b5f518583751ab52b65e9d1a180153ce9e4",
+    "scripts/prepare_android_model.py": "8b7ba4d586329cdcebc23e140be2d604ae82fccb41b7f637875a50a5acc11588",
+    "scripts/prepare_mobile_native_test.py": "717b93bf6bb810e5046e3b6e549e30df8fec6e6eaf8bf3fa564f8b426599e08f",
+    "scripts/verify_mobile_preprocessing.py": "f5f244b68f9ce884fcbabbbaae1c1a94a37be0e6a216e7aa9282d7fc30944af7",
+    "crates/mobile-core/build.rs": "9ec84e853abf3ed54c0389121c47d28ebcd5048bfcfbd33a0d3dda32a6aee38d",
+    "crates/mobile-core/src/engine.rs": "54a4e14512d41ea8cc19fd6948685bbd4638c9b42b8d35b7ece052799bedb73a",
+    "crates/mobile-core/src/image_input.rs": "fe1c7fc27b0c7fe271b4acd67160bbfabfa4ed2bfdaa4284f6940ccd17f0314a",
+    "crates/mobile-core/src/lib.rs": "7da2ff00602251ad1fabd356036a8711686c83e57f30b942977266dbded0df9d",
+    "crates/mobile-core/src/prompt.rs": "a2391fb9c29aa7f8ba4149663a16ccb7ac38b6fc1618ac05eefc49c82b4759ad",
+    "crates/mobile-core/src/bin/native_verify.rs": "45c1d51666ddecb0db47cae6b343299b6f627628f9322263f1b379598fd6abc7",
+    "crates/mobile-core/src/bin/verify.rs": "0982b938d9219f640e6375eee8fed91dd3c964a652318c892efc15ad9e3c9746",
+    "apps/chat/src-tauri/gen/android/app/src/main/java/dev/llava/localchat/qa/ModelPlugin.kt": "b0a08bd2e1a41510938e38e898a76adf7bfc0cabc9e89e64e97b27cef73fe858",
+    "apps/chat/src-tauri/gen/android/app/src/main/java/dev/llava/localchat/qa/ModelStore.kt": "684e9892fd54b12163a0b3d46a7ce9c303309c7250cf485d27704b520e85c404",
+    "apps/chat/src-tauri/gen/android/app/src/test/java/dev/llava/localchat/qa/ModelStoreTest.kt": "e02e4382dc545c7339f1e4d681669635344d50ede96e82532c1ec3263c27028b"
+  }
+}

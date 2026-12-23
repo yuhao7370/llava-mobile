@@ -1,0 +1,14 @@
+# Windows CPU export/runtime environment; resolved versions are in windows.lock.txt.
+executorch==1.5.1
+torch==2.14.0
+torchvision==0.29.0
+torchao==0.18.0
+optimum-executorch @ git+https://github.com/huggingface/optimum-executorch.git@585799cf7039d376d2ac4848b5ef0b501f60679e
+cmake>=3.29,<4
+ninja
+pillow
+psutil
+matplotlib
+pytest
+safetensors
+accelerate

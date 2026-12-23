@@ -1,0 +1,200 @@
+{
+  "version": "0.3.1",
+  "recordedAtUtc": "2026-09-30T09:51:59.6468710Z",
+  "sourceBase": "f6cf9cfa2b5cfca200d5f43b9ec7fafda0d18db8",
+  "testedWithUncommittedChanges": true,
+  "purpose": "Full-screen mobile safe areas and keyboard-visible layout",
+  "sourceSha256": {
+    "apps/chat/src/useVisualViewport.ts": "d0038dc530763110ad65b8731cbb86a59db9d34a9d2964aa21b6fd43777bafa4",
+    "apps/chat/src/styles.css": "133caefce15d27bfcfccf124dc4507f5f8bfd02c799281a2de85caadafe7c775",
+    "apps/chat/src/styles-mobile.css": "af5ae1e7d874a756758e1306aad32d8a22151e86b34b72de5f49012c33f190dc",
+    "apps/chat/src/components/ChatView.tsx": "d4e15b204ba821e32679f7e84509328657fed0c81826eef16e67489cf2209b61",
+    "apps/chat/src/components/PhonePreview.tsx": "0b5222eccb636f539a44d67ff2cee37540ff15de1e4ef2342837a94879bf46d6",
+    "apps/chat/src/App.tsx": "83afe984f0a6f161bc9d3ecaae4ed976fdc083cb40c3c4b4f404f8834c5a4093",
+    "apps/chat/index.html": "6319510de5bcc5814ab55d6ff83d47fd91340947d19bbb9482e83011d09eccff",
+    "apps/chat/src-tauri/gen/android/app/src/main/java/dev/llava/localchat/qa/MainActivity.kt": "656a4b2621d50c8d63ed3712ec39b8a2e435160bc1c5279f2b4f9786e0442e64",
+    "apps/chat/src-tauri/gen/android/app/src/main/AndroidManifest.xml": "b2e05698e0d5025e340968edd621d3ee02518d810176e79118a60491d2b22b60",
+    "scripts/Build-Chat.ps1": "1617d3707dd5b9818deaf4e54ec5bc1cfa4c07f4a97973e0e680f3763d792987"
+  },
+  "tests": {
+    "frontendUnit": 9,
+    "browserE2E": 15,
+    "browserE2ESeconds": 21.6,
+    "newMobileRegressions": 4,
+    "typecheckAndProductionBuild": "passed",
+    "androidRelease": "passed",
+    "androidPackagedSoftInputMode": "0x10",
+    "qaUpgradeCertificateMatchesPrevious": true,
+    "desktopAfterAndroidConfigRegression": "failed with QA identifier before Build-Chat cleanup; passed with dev.llava.localchat afterward"
+  },
+  "layout": {
+    "timestamp": "2026-09-30T09:42:42.754Z",
+    "scope": "Desktop Chrome safe-area emulation and phone preview, not an Android device",
+    "records": [
+      {
+        "name": "portrait-safe-area",
+        "header": {
+          "x": 0,
+          "y": 44,
+          "width": 393,
+          "height": 52
+        },
+        "composer": {
+          "x": 12,
+          "y": 708,
+          "width": 369,
+          "height": 100
+        }
+      },
+      {
+        "name": "landscape-safe-area",
+        "header": {
+          "x": 52,
+          "y": 0,
+          "width": 564,
+          "height": 52
+        },
+        "composer": {
+          "x": 60,
+          "y": 276,
+          "width": 548,
+          "height": 54
+        }
+      },
+      {
+        "name": "short-preview-with-attachment",
+        "composer": {
+          "x": 451.5,
+          "y": 221,
+          "width": 377,
+          "height": 54
+        },
+        "keyboard": {
+          "x": 443.5,
+          "y": 281,
+          "width": 393,
+          "height": 232
+        }
+      }
+    ]
+  },
+  "desktopUi": {
+    "status": "passed",
+    "binary": "E:/Projects/llava-mobile/dist/chat-ui/llava-chat.exe",
+    "binarySha256": "71b21a22b3d7d8c6a3f40cbf42f9bdfab45287a2392f3159cb4c228bec51e86d",
+    "origin": "http://tauri.localhost",
+    "identifier": "dev.llava.localchat",
+    "nativeInfo": {
+      "version": "0.3.1",
+      "platform": "windows",
+      "dataDirectory": "E:\\Projects\\llava-mobile\\.dev\\native-ui-check\\1790761815558\\data",
+      "mode": "ui-preview"
+    },
+    "checks": [
+      "embedded assets without Vite",
+      "native Rust command",
+      "image upload",
+      "send and cancel",
+      "reload persistence",
+      "Markdown export",
+      "theme",
+      "430px phone preview and keyboard"
+    ],
+    "timestamp": "2026-09-30T09:50:18.326Z",
+    "evidence": "E:\\Projects\\llava-mobile\\.dev\\native-ui-check\\1790761815558"
+  },
+  "android": {
+    "verifiedAtUtc": "2026-09-30T09:45:18.8179937Z",
+    "apk": "E:\\Projects\\llava-mobile\\dist\\android\\llava-chat-0.3.1-qa-arm64-release.apk",
+    "sha256": "53f95845427a69cb8201bf63a7bc5cacea329e415d616eca6fa53b754bc7cbf7",
+    "sizeBytes": 7993605,
+    "applicationId": "dev.llava.localchat.qa",
+    "applicationLabel": "LLaVA QA",
+    "versionName": "0.3.1",
+    "versionCode": 3001,
+    "buildType": "release",
+    "debuggable": false,
+    "purpose": "ui-interaction-preview",
+    "mobileInference": false,
+    "abi": [
+      "arm64-v8a"
+    ],
+    "signatureVerified": true,
+    "certificate": {
+      "purpose": "Temporary local UI and interaction QA; not a production signing identity",
+      "applicationId": "dev.llava.localchat.qa",
+      "alias": "llava-qa",
+      "subject": "CN=LLaVA Local QA, OU=Temporary UI Testing, O=Local Development",
+      "sha256": "d36aefc866ed4641edb5415eef6a2a3597b71f521ba62b14691da78b469b7651",
+      "notBeforeUtc": "2026-09-30T06:59:18Z",
+      "notAfterUtc": "2026-12-29T06:59:18Z",
+      "keyAlgorithm": "RSA",
+      "keySize": 3072,
+      "passwordProtection": "Windows DPAPI CurrentUser; same Windows account and machine required"
+    },
+    "signatureDetails": [
+      "Verifies",
+      "Verified using v1 scheme (JAR signing): false",
+      "Verified using v2 scheme (APK Signature Scheme v2): true",
+      "Verified using v3 scheme (APK Signature Scheme v3): true",
+      "Verified using v3.1 scheme (APK Signature Scheme v3.1): false",
+      "Verified using v3.2 scheme (APK Signature Scheme v3.2): false",
+      "Verified using v4 scheme (APK Signature Scheme v4): false",
+      "Verified for SourceStamp: false",
+      "Number of signers: 1",
+      "V3.0 Signer: certificate DN: CN=LLaVA Local QA, OU=Temporary UI Testing, O=Local Development",
+      "V3.0 Signer: certificate SHA-256 digest: d36aefc866ed4641edb5415eef6a2a3597b71f521ba62b14691da78b469b7651",
+      "V3.0 Signer: certificate SHA-1 digest: 5d3d55fb8417f4f4ec25569f4480316c826aca92",
+      "V3.0 Signer: certificate MD5 digest: 37a4d98393bef6002e712b3718454abe",
+      "V3.0 Signer: key algorithm: RSA",
+      "V3.0 Signer: key size (bits): 3072",
+      "V3.0 Signer: public key SHA-256 digest: a0c99cf2bee9b8e291d49a0b67a7df9ead049cf6431408736979b92f682310b8",
+      "V3.0 Signer: public key SHA-1 digest: 4af92796ddb1fc0a087a16344d5bf18cc07886ad",
+      "V3.0 Signer: public key MD5 digest: f9373e48d0140e925b42da3736cbd7ac"
+    ],
+    "zipAlignment16KiB": true,
+    "elfAlignment16KiB": true,
+    "nativeLibraryComparedToBuild": true,
+    "nativeLibraries": [
+      {
+        "path": "lib/arm64-v8a/libllava_chat_lib.so",
+        "sha256": "b9b169882d5f115c35235402462d6df2cb69aa0dccd33b141336e08a8df3470e",
+        "sizeBytes": 6311688,
+        "elfLoadAlignments": [
+          16384,
+          16384,
+          16384,
+          16384
+        ]
+      }
+    ],
+    "deviceValidation": "not performed by this verification script",
+    "build": {
+      "startedUtc": "2026-09-30T09:43:31.7139017Z",
+      "finishedUtc": "2026-09-30T09:45:18.90818Z",
+      "rustProfile": "release",
+      "cargoJobs": 4,
+      "gradleWorkers": 2,
+      "gradleMaxHeapMiB": 2048,
+      "cargoLibrarySha256": "ccd8415aa870cb5937b698f9da6249109f7ebef44528c3e444af5a7a8ea27451",
+      "packagedLibrarySha256": "b9b169882d5f115c35235402462d6df2cb69aa0dccd33b141336e08a8df3470e",
+      "nativeLibraryMatchesCurrentBuild": true,
+      "deviceValidation": "not performed; no device required for this build"
+    }
+  },
+  "adb": {
+    "checkedAtUtc": "2026-09-30T09:44:46.4906507Z",
+    "connectedAuthorizedDevices": 0,
+    "otherListedDevices": 0
+  },
+  "review": {
+    "finding": "Pinch zoom branch froze pixel height during real window resize",
+    "resolution": "Use innerHeight/top=0 during zoom; red-to-green rotation regression",
+    "remainingImportantFindings": 0
+  },
+  "limitations": [
+    "No connected Android device or emulator: OEM WebView, real IME animation and floating keyboard unverified.",
+    "CSS safe-area and VisualViewport tests run in desktop Chrome; native activity verified by source review and release build.",
+    "No 7B model run in this layout-only verification; v0.3.0 model evidence remains historical."
+  ]
+}

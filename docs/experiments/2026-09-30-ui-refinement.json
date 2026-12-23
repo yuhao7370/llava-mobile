@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "scope": "User-requested UI simplification using local Claude Code",
+  "base_commit": "686e41a",
+  "claude_code_version": "2.1.220",
+  "requested_model": "claude-opus-5[1m]",
+  "assistant_reported_models": [
+    "claude-opus-5-glm"
+  ],
+  "underlying_model_identity_independently_verified": false,
+  "cli_status": "success",
+  "cli_turns": 51,
+  "cli_duration_ms": 957978,
+  "tools_allowed": [
+    "Read",
+    "Glob",
+    "Grep",
+    "Edit",
+    "Write"
+  ],
+  "claude_edited_files": [
+    "E:/Projects/llava-mobile/apps/chat/src/App.tsx",
+    "E:/Projects/llava-mobile/apps/chat/src/components/ChatView.tsx",
+    "E:/Projects/llava-mobile/apps/chat/src/components/Composer.tsx",
+    "E:/Projects/llava-mobile/apps/chat/src/components/PhonePreview.tsx",
+    "E:/Projects/llava-mobile/apps/chat/src/components/Sidebar.tsx",
+    "E:/Projects/llava-mobile/apps/chat/src/components/ui.tsx",
+    "E:/Projects/llava-mobile/apps/chat/src/demo.ts",
+    "E:/Projects/llava-mobile/apps/chat/src/styles-mobile.css",
+    "E:/Projects/llava-mobile/apps/chat/src/styles.css"
+  ],
+  "parent_changes": [
+    "verification selectors now use stable accessibility roles",
+    "export assertion compares displayed reply tail instead of old tutorial copy",
+    "desktop Enter preference qualifier retained",
+    "mobile settings touch target retained at 44px",
+    "desktop icon aligned with the new UI mark",
+    "window and HTML titles simplified to LLaVA",
+    "screenshots fast-forward CSS transitions for stable theme capture",
+    "native cancel check begins while pending rather than waiting for shortened fixture wording"
+  ],
+  "protected_files_unchanged": [
+    "apps/chat/src/chat.ts",
+    "apps/chat/src/storage.ts",
+    "apps/chat/src/images.ts",
+    "apps/chat/src-tauri/src/main.rs",
+    "apps/chat/package.json",
+    "apps/chat/src-tauri/Cargo.toml"
+  ],
+  "validation": {
+    "unit_tests": 7,
+    "e2e_tests": 8,
+    "typescript_vite_build": "passed",
+    "e2e_seconds": 14.3,
+    "native_webview2": "passed",
+    "minimum_window_keyboard_check": {
+      "viewport": [
+        1280,
+        560
+      ],
+      "phone_width": 360,
+      "composer_bottom": 278,
+      "keyboard_top": 281,
+      "send_target": [
+        44,
+        44
+      ],
+      "passed": true
+    }
+  },
+  "real_model_connected": false,
+  "native": {
+    "status": "passed",
+    "binary": "E:\\Projects\\llava-mobile\\dist\\chat-ui\\llava-chat.exe",
+    "binarySha256": "9cb5e04bde0599eb683f0df7ad6ee7d67920a443e05f0b9b6ff7cb70fb03cbe9",
+    "origin": "http://tauri.localhost",
+    "nativeInfo": {
+      "version": "0.2.0",
+      "platform": "windows",
+      "dataDirectory": "E:\\Projects\\llava-mobile\\.dev\\native-ui-check\\1790749894035\\data",
+      "mode": "ui-preview"
+    },
+    "checks": [
+      "embedded assets without Vite",
+      "native Rust command",
+      "image upload",
+      "send and cancel",
+      "reload persistence",
+      "Markdown export",
+      "theme",
+      "430px phone preview and keyboard"
+    ],
+    "timestamp": "2026-09-30T06:31:36.798Z",
+    "evidence": "E:\\Projects\\llava-mobile\\.dev\\native-ui-check\\1790749894035"
+  },
+  "binary": {
+    "path": "E:\\Projects\\llava-mobile\\dist\\chat-ui\\llava-chat.exe",
+    "bytes": 12043264,
+    "sha256": "9cb5e04bde0599eb683f0df7ad6ee7d67920a443e05f0b9b6ff7cb70fb03cbe9",
+    "profile": "debug GUI"
+  },
+  "screenshots": [
+    "docs\\ui-screenshots\\dark-settings.png",
+    "docs\\ui-screenshots\\desktop-chat.png",
+    "docs\\ui-screenshots\\desktop-dark.png",
+    "docs\\ui-screenshots\\desktop-home.png",
+    "docs\\ui-screenshots\\mobile-chat.png",
+    "docs\\ui-screenshots\\mobile-dark.png",
+    "docs\\ui-screenshots\\mobile-drawer.png",
+    "docs\\ui-screenshots\\native-desktop.png",
+    "docs\\ui-screenshots\\native-phone-keyboard.png",
+    "docs\\ui-screenshots\\native-settings.png",
+    "docs\\ui-screenshots\\phone-home.png",
+    "docs\\ui-screenshots\\phone-keyboard.png",
+    "docs\\ui-screenshots\\phone-preview.png"
+  ]
+}

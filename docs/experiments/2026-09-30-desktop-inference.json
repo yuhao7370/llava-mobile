@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-09-30T07:54:44.2370661Z",
+  "scope": "Windows desktop real CPU inference; Android UI-only QA release",
+  "codeBaseCommit": "98af2cdd745bcdca27e07e2e438507d21ad87483",
+  "testedWithUncommittedChanges": true,
+  "sourceSha256": {
+    "apps/chat/src-tauri/src/inference.rs": "ff1b5d6a17d5e4350bcbe4ef30764c98972644c9f66466c9092f11649767759d",
+    "apps/chat/src-tauri/src/lib.rs": "5e3867271858cb4a2305dc06d1525617be6fa4f28bd11f3a5092628fb6728f25",
+    "apps/chat/src-tauri/Cargo.toml": "f56fbf397afc3afa1dae650738a03abea13c011b941a8773a9ef7a6b1b66ed20",
+    "apps/chat/src-tauri/tauri.conf.json": "5226508b2660909d838bf89d3d98d6171b1db4f63af6b06e4534ce651045e097",
+    "apps/chat/src-tauri/tauri.android.conf.json": "f139f0be9a0a353b3a2aec7a5d3dff2ff4951f4a23fbaf3e06e29eb8716bc3e0",
+    "apps/chat/src/inference.ts": "14a313b7a53302643f9f0efdbc995d007239b292adaea0b274ed93a467ed20a0",
+    "apps/chat/src/App.tsx": "0074a801a1a78d1a96b7ada6f10c935c2f4afc217ac99f652ffedf572d95e20d",
+    "apps/chat/src/chat.ts": "6c984582320a4c6953d11eee2207e805496cf354e54d2fe091df2fe483f80906",
+    "apps/chat/src/components/ChatView.tsx": "33019e028f96527fd51e0f8755d923a7452a7a2d61b920d6a0db91836457f6c0",
+    "apps/chat/src/components/Composer.tsx": "b13ff60d79a0c09ff96f65e40596d6c5ae86b0d2d664a529f2b91ee521c20857",
+    "src/llava_mobile/desktop_bridge.py": "56ab8a0f239af69627b96ee4377120be5fa45f3553b02b92d6e45f20d7ac8d11",
+    "src/llava_mobile/events.py": "d3e976c45f1bd7f80713c53a4fba684522094280206fc7d2b8bff57857c9d4a4",
+    "src/llava_mobile/chat_prompt.py": "35c2370799749ee313d0cbf18d868d4983ae3c50e7703fdf640bc8f41eec8e89",
+    "src/llava_mobile/jobs.py": "7f793028aaca6f07e9ae5a1b4a3d53f4355e5067a10e08bd9e7bd2cc58466a77",
+    "src/llava_mobile/native_runtime.py": "52480099e78bca036046b95c0ca67af4c62198eaa71c25e65e23f8110becd1e0",
+    "src/llava_mobile/inference.py": "dd911a23de500f3a1ea1f6dae17a1152106419caa0bd682b76031f6ebe544140",
+    "scripts/Build-AndroidQA.ps1": "9927893b9d089859d6d9000756730ccb66a5d0e2632b39cfb7c9ef8c5ab1ccf5",
+    "scripts/Verify-AndroidQA.ps1": "afdad26ed47a11ac30b95bac7431048accff873184e5102811363f50484dc564"
+  },
+  "desktopBuildProfile": "debug with embedded production frontend assets",
+  "tests": {
+    "pythonFull": {
+      "passed": 90,
+      "warnings": 12,
+      "seconds": 79.15
+    },
+    "pythonFinalBridgeSubset": {
+      "passed": 17,
+      "seconds": 7.26
+    },
+    "rust": {
+      "passed": 3
+    },
+    "frontendUnit": {
+      "passed": 9
+    },
+    "browserE2E": {
+      "passed": 11,
+      "seconds": 17.7
+    },
+    "typescriptAndVite": "passed"
+  },
+  "desktopUi": {
+    "status": "passed",
+    "binary": "E:/Projects/llava-mobile/dist/chat-ui/llava-chat.exe",
+    "binarySha256": "e438f5dc78c7d63b91d190fedf48b8b4fa79bec523d3cd3c1800661819440afe",
+    "origin": "http://tauri.localhost",
+    "nativeInfo": {
+      "version": "0.3.0",
+      "platform": "windows",
+      "dataDirectory": "E:\\Projects\\llava-mobile\\.dev\\native-ui-check\\1790754099551\\data",
+      "mode": "ui-preview"
+    },
+    "checks": [
+      "embedded assets without Vite",
+      "native Rust command",
+      "image upload",
+      "send and cancel",
+      "reload persistence",
+      "Markdown export",
+      "theme",
+      "430px phone preview and keyboard"
+    ],
+    "timestamp": "2026-09-30T07:41:42.472Z",
+    "evidence": "E:\\Projects\\llava-mobile\\.dev\\native-ui-check\\1790754099551"
+  },
+  "desktopModel": {
+    "status": "passed",
+    "binary": "E:/Projects/llava-mobile/dist/chat-ui/llava-chat.exe",
+    "binarySha256": "e438f5dc78c7d63b91d190fedf48b8b4fa79bec523d3cd3c1800661819440afe",
+    "evidence": "E:\\Projects\\llava-mobile\\.dev\\native-model-check\\1790754387565",
+    "timestamp": "2026-09-30T07:46:27.605Z",
+    "cases": [
+      {
+        "name": "cancel-during-load",
+        "requestId": "1ab1d8b6-b5b7-469b-ace8-b75d9f4a5af3",
+        "runId": "20260930T074629370188Z-infer-native-5b16e5",
+        "cancellationMs": 153,
+        "status": "aborted"
+      },
+      {
+        "name": "text-only",
+        "requestId": "d2c7dc7a-f732-4fa7-a292-b772b8d931e6",
+        "runId": "20260930T074653762380Z-infer-native-a8bf3f",
+        "answer": "2+2 is equal to 4.",
+        "metrics": {
+          "input_tokens": 51,
+          "generated_tokens_including_eos": 11,
+          "cold_ttft_ms": 40203.89729994349,
+          "decode_tokens_per_second": 0.9432734139956325,
+          "history_turns_used": 0,
+          "finish_reason": "eos"
+        },
+        "elapsedSeconds": 53.75,
+        "peakJobMiB": 8245.421875,
+        "phases": [
+          "preparing",
+          "checking_model",
+          "loading_model",
+          "prefill",
+          "generating"
+        ],
+        "textSnapshots": 11
+      },
+      {
+        "name": "image-caption",
+        "requestId": "045af19b-2fa4-4ca9-be94-c187961d24b8",
+        "runId": "20260930T074748973397Z-infer-native-60ca7d",
+        "answer": "A pier overlooking a lake with mountains in the background.",
+        "metrics": {
+          "input_tokens": 626,
+          "generated_tokens_including_eos": 13,
+          "cold_ttft_ms": 107611.41299991868,
+          "decode_tokens_per_second": 0.9227943492472389,
+          "history_turns_used": 0,
+          "finish_reason": "eos"
+        },
+        "elapsedSeconds": 123.35900000017136,
+        "peakJobMiB": 8247.84765625,
+        "phases": [
+          "preparing",
+          "checking_model",
+          "loading_vision",
+          "analyzing_image",
+          "loading_model",
+          "prefill",
+          "generating"
+        ],
+        "textSnapshots": 13
+      },
+      {
+        "name": "image-followup",
+        "requestId": "cf2ba2a8-558a-4e38-a31e-dc3fe29eeca5",
+        "runId": "20260930T074953573063Z-infer-native-028b8f",
+        "answer": "Wood",
+        "metrics": {
+          "input_tokens": 659,
+          "generated_tokens_including_eos": 2,
+          "cold_ttft_ms": 111223.58689992689,
+          "decode_tokens_per_second": 0.9367683252849417,
+          "history_turns_used": 1,
+          "finish_reason": "eos"
+        },
+        "elapsedSeconds": 115.06299999984913,
+        "peakJobMiB": 8251.5,
+        "phases": [
+          "preparing",
+          "checking_model",
+          "loading_vision",
+          "analyzing_image",
+          "loading_model",
+          "prefill",
+          "generating"
+        ],
+        "textSnapshots": 2
+      }
+    ],
+    "runtime": {
+      "mode": "native",
+      "available": true,
+      "busy": false,
+      "model": "LLaVA 1.5 7B",
+      "engine": "ExecuTorch · CPU",
+      "message": "使用本机模型。每次生成会加载模型，停止后释放。"
+    },
+    "renderedStreamingTexts": [
+      {
+        "text": "2",
+        "at": 1790754456538
+      },
+      {
+        "text": "2+",
+        "at": 1790754457556
+      },
+      {
+        "text": "2+2",
+        "at": 1790754458603
+      },
+      {
+        "text": "2+2 is",
+        "at": 1790754459633
+      },
+      {
+        "text": "2+2 is equal",
+        "at": 1790754460665
+      },
+      {
+        "text": "2+2 is equal to",
+        "at": 1790754461707
+      },
+      {
+        "text": "2+2 is equal to 4",
+        "at": 1790754463921
+      },
+      {
+        "text": "2+2 is equal to 4.",
+        "at": 1790754464957
+      },
+      {
+        "text": "A",
+        "at": 1790754578027
+      },
+      {
+        "text": "A pier",
+        "at": 1790754579072
+      },
+      {
+        "text": "A pier over",
+        "at": 1790754580237
+      },
+      {
+        "text": "A pier overlooking",
+        "at": 1790754581401
+      },
+      {
+        "text": "A pier overlooking a",
+        "at": 1790754582430
+      },
+      {
+        "text": "A pier overlooking a lake",
+        "at": 1790754583483
+      },
+      {
+        "text": "A pier overlooking a lake with",
+        "at": 1790754584518
+      },
+      {
+        "text": "A pier overlooking a lake with mountains",
+        "at": 1790754585686
+      },
+      {
+        "text": "A pier overlooking a lake with mountains in",
+        "at": 1790754586712
+      },
+      {
+        "text": "A pier overlooking a lake with mountains in the",
+        "at": 1790754587755
+      },
+      {
+        "text": "A pier overlooking a lake with mountains in the background",
+        "at": 1790754588805
+      },
+      {
+        "text": "A pier overlooking a lake with mountains in the background.",
+        "at": 1790754589982
+      },
+      {
+        "text": "Wood",
+        "at": 1790754706290
+      }
+    ]
+  },
+  "desktopLifecycle": {
+    "status": "passed",
+    "binary": "E:/Projects/llava-mobile/dist/chat-ui/llava-chat.exe",
+    "binarySha256": "e438f5dc78c7d63b91d190fedf48b8b4fa79bec523d3cd3c1800661819440afe",
+    "evidence": "E:\\Projects\\llava-mobile\\.dev\\native-model-check\\1790754742601",
+    "timestamp": "2026-09-30T07:52:22.638Z",
+    "cases": [
+      {
+        "name": "context-overflow",
+        "requestId": "9eda8d59-023b-4ee0-9c12-d237d3e16e32",
+        "runId": "20260930T075224330385Z-infer-native-b7b8bf",
+        "status": "failed",
+        "friendlyErrorVisible": true
+      },
+      {
+        "name": "reload",
+        "requestId": "c12c8f58-bd3d-4a56-8925-b070b58d6c4c",
+        "runId": "20260930T075238043775Z-infer-native-bbdd05",
+        "cleanupMs": 192,
+        "status": "aborted",
+        "errorCode": "cancelled",
+        "supervisorAndWorkerExited": true
+      },
+      {
+        "name": "new-chat",
+        "requestId": "84fb95cf-1e0a-48b8-87a2-868f41768057",
+        "runId": "20260930T075241041242Z-infer-native-e65ae7",
+        "cleanupMs": 149,
+        "status": "aborted",
+        "errorCode": "cancelled",
+        "supervisorAndWorkerExited": true
+      },
+      {
+        "name": "parent-exit",
+        "requestId": "df905412-46ed-4442-8f90-46d8c4977a79",
+        "runId": "20260930T075243159607Z-infer-native-9869ab",
+        "cleanupMs": 217,
+        "status": "aborted",
+        "errorCode": "cancelled",
+        "supervisorAndWorkerExited": true
+      }
+    ],
+    "runtime": {
+      "mode": "native",
+      "available": true,
+      "busy": false,
+      "model": "LLaVA 1.5 7B",
+      "engine": "ExecuTorch · CPU",
+      "message": "使用本机模型。每次生成会加载模型，停止后释放。"
+    }
+  },
+  "android": {
+    "verifiedAtUtc": "2026-09-30T07:42:36.8980409Z",
+    "apk": "E:\\Projects\\llava-mobile\\dist\\android\\llava-chat-0.3.0-qa-arm64-release.apk",
+    "sha256": "bfbefbb637c39e8ccdcdc27e0e8b35da69e5ebde88e65ba75d8de56a665767c5",
+    "sizeBytes": 7993605,
+    "applicationId": "dev.llava.localchat.qa",
+    "applicationLabel": "LLaVA QA",
+    "versionName": "0.3.0",
+    "versionCode": 3000,
+    "buildType": "release",
+    "debuggable": false,
+    "purpose": "ui-interaction-preview",
+    "mobileInference": false,
+    "abi": [
+      "arm64-v8a"
+    ],
+    "signatureVerified": true,
+    "certificate": {
+      "purpose": "Temporary local UI and interaction QA; not a production signing identity",
+      "applicationId": "dev.llava.localchat.qa",
+      "alias": "llava-qa",
+      "subject": "CN=LLaVA Local QA, OU=Temporary UI Testing, O=Local Development",
+      "sha256": "d36aefc866ed4641edb5415eef6a2a3597b71f521ba62b14691da78b469b7651",
+      "notBeforeUtc": "2026-09-30T06:59:18Z",
+      "notAfterUtc": "2026-12-29T06:59:18Z",
+      "keyAlgorithm": "RSA",
+      "keySize": 3072,
+      "passwordProtection": "Windows DPAPI CurrentUser; same Windows account and machine required"
+    },
+    "signatureDetails": [
+      "Verifies",
+      "Verified using v1 scheme (JAR signing): false",
+      "Verified using v2 scheme (APK Signature Scheme v2): true",
+      "Verified using v3 scheme (APK Signature Scheme v3): true",
+      "Verified using v3.1 scheme (APK Signature Scheme v3.1): false",
+      "Verified using v3.2 scheme (APK Signature Scheme v3.2): false",
+      "Verified using v4 scheme (APK Signature Scheme v4): false",
+      "Verified for SourceStamp: false",
+      "Number of signers: 1",
+      "V3.0 Signer: certificate DN: CN=LLaVA Local QA, OU=Temporary UI Testing, O=Local Development",
+      "V3.0 Signer: certificate SHA-256 digest: d36aefc866ed4641edb5415eef6a2a3597b71f521ba62b14691da78b469b7651",
+      "V3.0 Signer: certificate SHA-1 digest: 5d3d55fb8417f4f4ec25569f4480316c826aca92",
+      "V3.0 Signer: certificate MD5 digest: 37a4d98393bef6002e712b3718454abe",
+      "V3.0 Signer: key algorithm: RSA",
+      "V3.0 Signer: key size (bits): 3072",
+      "V3.0 Signer: public key SHA-256 digest: a0c99cf2bee9b8e291d49a0b67a7df9ead049cf6431408736979b92f682310b8",
+      "V3.0 Signer: public key SHA-1 digest: 4af92796ddb1fc0a087a16344d5bf18cc07886ad",
+      "V3.0 Signer: public key MD5 digest: f9373e48d0140e925b42da3736cbd7ac"
+    ],
+    "zipAlignment16KiB": true,
+    "elfAlignment16KiB": true,
+    "nativeLibraryComparedToBuild": true,
+    "nativeLibraries": [
+      {
+        "path": "lib/arm64-v8a/libllava_chat_lib.so",
+        "sha256": "38b8e391e75bcfae14811787afcc08fa63f98533184a1002c49f7292a5a66597",
+        "sizeBytes": 6310952,
+        "elfLoadAlignments": [
+          16384,
+          16384,
+          16384,
+          16384
+        ]
+      }
+    ],
+    "deviceValidation": "not performed by this verification script",
+    "build": {
+      "startedUtc": "2026-09-30T07:41:44.7392457Z",
+      "finishedUtc": "2026-09-30T07:42:36.9863971Z",
+      "rustProfile": "release",
+      "cargoJobs": 4,
+      "gradleWorkers": 2,
+      "gradleMaxHeapMiB": 2048,
+      "cargoLibrarySha256": "b0daa35be517dca3a5c9c5c8ddeab527f7d2f56e30d533d3dc93ca79143c50f4",
+      "packagedLibrarySha256": "38b8e391e75bcfae14811787afcc08fa63f98533184a1002c49f7292a5a66597",
+      "nativeLibraryMatchesCurrentBuild": true,
+      "deviceValidation": "not performed; no device required for this build"
+    }
+  },
+  "adb": {
+    "checkedAtUtc": "2026-09-30T07:43:11.1811149Z",
+    "devicesListed": 0,
+    "connectedAuthorizedDevices": 0,
+    "output": [
+      "List of devices attached",
+      ""
+    ],
+    "deviceRuntimeTest": "not performed"
+  },
+  "firstHarnessAttempt": {
+    "runId": "20260930T074321910708Z-infer-native-33b383",
+    "status": "failed",
+    "reason": "Request observation timed out; harness closed its window; supervisor released its owned Job. OSError recorded. Not counted as a successful model run or performance sample."
+  },
+  "limitations": [
+    "Only Windows desktop inference implemented; Python supervision is required.",
+    "Each request reloads the model; no persistent model cache.",
+    "One public image and simple questions; not an accuracy benchmark.",
+    "No Android device or emulator execution; APK only validated by build and static signature/manifest/ABI/alignment checks.",
+    "No claim that resource limits eliminate all interference with other applications."
+  ]
+}

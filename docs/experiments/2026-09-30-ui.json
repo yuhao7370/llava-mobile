@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "scope": "Windows Tauri UI and desktop Android layout preview only; model not connected",
+  "app_version": "0.2.0",
+  "framework": "Tauri 2.12.0 + React/TypeScript",
+  "frontend": {
+    "unit_tests": 7,
+    "e2e_tests": 8,
+    "e2e_seconds": 14.8,
+    "typecheck_and_build": "passed",
+    "browser": "installed Chrome"
+  },
+  "native": {
+    "status": "passed",
+    "binary": "E:\\Projects\\llava-mobile\\dist\\chat-ui\\llava-chat.exe",
+    "binarySha256": "4ac8390ae7d51a45e24b17213811dc98bcdedd92573575c35907196ef5dcdb62",
+    "origin": "http://tauri.localhost",
+    "nativeInfo": {
+      "version": "0.2.0",
+      "platform": "windows",
+      "dataDirectory": "E:\\Projects\\llava-mobile\\.dev\\native-ui-check\\1790745949128\\data",
+      "mode": "ui-preview"
+    },
+    "checks": [
+      "embedded assets without Vite",
+      "native Rust command",
+      "image upload",
+      "send and cancel",
+      "reload persistence",
+      "Markdown export",
+      "theme",
+      "430px phone preview and keyboard"
+    ],
+    "timestamp": "2026-09-30T05:25:52.702Z",
+    "evidence": "E:\\Projects\\llava-mobile\\.dev\\native-ui-check\\1790745949128"
+  },
+  "binary": {
+    "path": "E:\\Projects\\llava-mobile\\dist\\chat-ui\\llava-chat.exe",
+    "bytes": 12045312,
+    "sha256": "4ac8390ae7d51a45e24b17213811dc98bcdedd92573575c35907196ef5dcdb62",
+    "profile": "debug",
+    "windows_subsystem": "GUI (2)"
+  },
+  "phone_preview_widths_css_px": [
+    360,
+    393,
+    430
+  ],
+  "android_device_verified": false,
+  "heavy_model_started": false,
+  "review_fixes": [
+    "streaming persistence checkpoint prevents losing the sent question on reload",
+    "modal step focus and original trigger restoration",
+    "export resolves latest conversation rather than the opening-time snapshot"
+  ],
+  "screenshots": [
+    "docs\\ui-screenshots\\dark-settings.png",
+    "docs\\ui-screenshots\\desktop-chat.png",
+    "docs\\ui-screenshots\\desktop-dark.png",
+    "docs\\ui-screenshots\\desktop-home.png",
+    "docs\\ui-screenshots\\mobile-chat.png",
+    "docs\\ui-screenshots\\mobile-dark.png",
+    "docs\\ui-screenshots\\mobile-drawer.png",
+    "docs\\ui-screenshots\\native-desktop.png",
+    "docs\\ui-screenshots\\native-phone-keyboard.png",
+    "docs\\ui-screenshots\\native-settings.png",
+    "docs\\ui-screenshots\\phone-home.png",
+    "docs\\ui-screenshots\\phone-keyboard.png",
+    "docs\\ui-screenshots\\phone-preview.png"
+  ],
+  "warnings": [
+    "Rust reports informational MSVC linker library creation output as a warning",
+    "Playwright FORCE_COLOR/NO_COLOR environment warning"
+  ],
+  "limitations": [
+    "fixed demo responses, no analysis of user attachments",
+    "desktop phone preview is not Android emulator or actual IME validation",
+    "browser/dev/package origins retain separate histories",
+    "Markdown export contains text and image names only"
+  ]
+}

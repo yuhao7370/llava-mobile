@@ -1,0 +1,554 @@
+{
+  "schema_version": 1,
+  "date_local": "2026-09-30",
+  "scope": "Vision component only; one input image",
+  "status": "FP32 component verified; INT8 candidates rejected",
+  "runs": [
+    {
+      "schema_version": 1,
+      "run_id": "20260929T232136453373Z-export-vision-63dd8c",
+      "kind": "export-vision",
+      "code_version": {
+        "commit": "00dfb10e6f537d9b70c7d7d7227fbe174688c52f",
+        "dirty": false
+      },
+      "supervisor_pid": 24536,
+      "supervisor_creation_time": 1790724096.186591,
+      "created_at": "2026-09-29T23:21:37.044971+00:00",
+      "parameters": {
+        "prompt": "Describe the image in one short sentence.",
+        "max_new_tokens": 32,
+        "context_length": 768,
+        "check_export_adapter": false,
+        "precision": "fp16",
+        "image_path": "E:\\Projects\\llava-mobile\\.cache\\runtime\\fixtures\\view.jpg"
+      },
+      "policy": {
+        "cpu_threads": 6,
+        "reserve_memory_gib": 3.0,
+        "max_start_cpu_percent": 75.0,
+        "block_heavy_while_training": true,
+        "allow_gpu": true,
+        "gpu_memory_limit_gib": 5.5,
+        "gpu_reserve_gib": 1.0,
+        "estimated_memory_gib": {
+          "prepare": 0.5,
+          "preprocess": 1.5,
+          "reference": 16.0,
+          "reference-int8": 11.0,
+          "reference-nf4": 9.5,
+          "export": 28.0,
+          "export-vision": 6.0
+        },
+        "timeout_seconds": {
+          "prepare": 180,
+          "preprocess": 120,
+          "reference": 900,
+          "reference-int8": 900,
+          "reference-nf4": 900,
+          "export": 3600,
+          "export-vision": 900
+        }
+      },
+      "preflight": {
+        "available_memory_gib": 12.29150390625,
+        "cpu_percent": 8.6,
+        "training_status": "completed",
+        "training_pid": 51272,
+        "training_global_step": 1083784,
+        "observation_error": null,
+        "gpu_available_memory_gib": 6.8974609375,
+        "gpu_total_memory_gib": 8.0,
+        "gpu_name": "NVIDIA GeForce RTX 3070"
+      },
+      "decision": {
+        "allowed": true,
+        "reasons": [],
+        "required_available_gib": 9.0
+      },
+      "status": "failed",
+      "worker_pid": 25020,
+      "result": null,
+      "peak_worker_rss_mib": 4304.5625,
+      "peak_job_committed_mib": 5596.69921875,
+      "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20260929T232136453373Z-export-vision-63dd8c\\run.json",
+      "containment": {
+        "type": "windows_job_object",
+        "kill_on_close": true,
+        "process_tree_commit_limit_bytes": 9976676352
+      },
+      "worker_exit_code": 1,
+      "error_code": "worker_failed",
+      "elapsed_seconds": 202.98499999986961,
+      "produced_artifacts": [
+        {
+          "path": "E:\\Projects\\llava-mobile\\runs\\20260929T232136453373Z-export-vision-63dd8c\\llava-vision-int8.pte",
+          "bytes": 317148032,
+          "accepted_for_deployment": false
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "run_id": "20260929T232802702527Z-export-vision-98d443",
+      "kind": "export-vision",
+      "code_version": {
+        "commit": "00dfb10e6f537d9b70c7d7d7227fbe174688c52f",
+        "dirty": true
+      },
+      "supervisor_pid": 22892,
+      "supervisor_creation_time": 1790724482.4294472,
+      "created_at": "2026-09-29T23:28:03.299689+00:00",
+      "parameters": {
+        "diagnostic": "compare-existing-pte-with-pytorch"
+      },
+      "policy": {
+        "cpu_threads": 6,
+        "reserve_memory_gib": 3.0,
+        "max_start_cpu_percent": 75.0,
+        "block_heavy_while_training": true,
+        "allow_gpu": true,
+        "gpu_memory_limit_gib": 5.5,
+        "gpu_reserve_gib": 1.0,
+        "estimated_memory_gib": {
+          "prepare": 0.5,
+          "preprocess": 1.5,
+          "reference": 16.0,
+          "reference-int8": 11.0,
+          "reference-nf4": 9.5,
+          "export": 28.0,
+          "export-vision": 6.0
+        },
+        "timeout_seconds": {
+          "prepare": 180,
+          "preprocess": 120,
+          "reference": 900,
+          "reference-int8": 900,
+          "reference-nf4": 900,
+          "export": 3600,
+          "export-vision": 900
+        }
+      },
+      "preflight": {
+        "available_memory_gib": 11.642326354980469,
+        "cpu_percent": 9.0,
+        "training_status": "completed",
+        "training_pid": 51272,
+        "training_global_step": 1083784,
+        "observation_error": null,
+        "gpu_available_memory_gib": 6.9052734375,
+        "gpu_total_memory_gib": 8.0,
+        "gpu_name": "NVIDIA GeForce RTX 3070"
+      },
+      "decision": {
+        "allowed": true,
+        "reasons": [],
+        "required_available_gib": 9.0
+      },
+      "status": "succeeded",
+      "worker_pid": 63360,
+      "result": {
+        "mode": "vision-comparison-diagnostic",
+        "native_vs_quantized": {
+          "max_abs": 5.045855522155762,
+          "rmse": 0.27767422795295715,
+          "relative_l2": 0.6938848495483398,
+          "cosine": 0.7608031034469604,
+          "reference_max": 6.256861209869385,
+          "actual_max": 5.8531928062438965,
+          "finite": true
+        },
+        "native_vs_fp32": {
+          "max_abs": 38.64748001098633,
+          "rmse": 0.8167581558227539,
+          "relative_l2": 0.9019186496734619,
+          "cosine": 0.43205901980400085,
+          "reference_max": 39.25298309326172,
+          "actual_max": 5.8531928062438965,
+          "finite": true
+        },
+        "quantized_vs_fp32": {
+          "max_abs": 38.84931564331055,
+          "rmse": 0.8206281661987305,
+          "relative_l2": 0.9061970710754395,
+          "cosine": 0.42328280210494995,
+          "reference_max": 39.25298309326172,
+          "actual_max": 6.256861209869385,
+          "finite": true
+        }
+      },
+      "peak_worker_rss_mib": 4357.10546875,
+      "peak_job_committed_mib": 5595.359375,
+      "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20260929T232802702527Z-export-vision-98d443\\run.json",
+      "containment": {
+        "type": "windows_job_object",
+        "kill_on_close": true,
+        "process_tree_commit_limit_bytes": 9279627264
+      },
+      "worker_exit_code": 0,
+      "elapsed_seconds": 42.15600000019185
+    },
+    {
+      "schema_version": 1,
+      "run_id": "20260929T233753610440Z-export-vision-c3e803",
+      "kind": "export-vision",
+      "code_version": {
+        "commit": "1267c82e98b7afb3580f5c466ca5b1da7262b9ce",
+        "dirty": false
+      },
+      "supervisor_pid": 8188,
+      "supervisor_creation_time": 1790725073.356753,
+      "created_at": "2026-09-29T23:37:54.252152+00:00",
+      "parameters": {
+        "prompt": "Describe the image in one short sentence.",
+        "max_new_tokens": 32,
+        "context_length": 768,
+        "check_export_adapter": false,
+        "precision": "fp16",
+        "image_path": "E:\\Projects\\llava-mobile\\.cache\\runtime\\fixtures\\view.jpg"
+      },
+      "policy": {
+        "cpu_threads": 6,
+        "reserve_memory_gib": 3.0,
+        "max_start_cpu_percent": 75.0,
+        "block_heavy_while_training": true,
+        "allow_gpu": true,
+        "gpu_memory_limit_gib": 5.5,
+        "gpu_reserve_gib": 1.0,
+        "estimated_memory_gib": {
+          "prepare": 0.5,
+          "preprocess": 1.5,
+          "reference": 16.0,
+          "reference-int8": 11.0,
+          "reference-nf4": 9.5,
+          "export": 28.0,
+          "export-vision": 6.0
+        },
+        "timeout_seconds": {
+          "prepare": 180,
+          "preprocess": 120,
+          "reference": 900,
+          "reference-int8": 900,
+          "reference-nf4": 900,
+          "export": 3600,
+          "export-vision": 900
+        }
+      },
+      "preflight": {
+        "available_memory_gib": 13.70669174194336,
+        "cpu_percent": 2.2,
+        "training_status": "completed",
+        "training_pid": 51272,
+        "training_global_step": 1083784,
+        "observation_error": null,
+        "gpu_available_memory_gib": 6.9130859375,
+        "gpu_total_memory_gib": 8.0,
+        "gpu_name": "NVIDIA GeForce RTX 3070"
+      },
+      "decision": {
+        "allowed": true,
+        "reasons": [],
+        "required_available_gib": 9.0
+      },
+      "status": "failed",
+      "worker_pid": 64832,
+      "result": null,
+      "peak_worker_rss_mib": 1928.71875,
+      "peak_job_committed_mib": 5305.62109375,
+      "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20260929T233753610440Z-export-vision-c3e803\\run.json",
+      "containment": {
+        "type": "windows_job_object",
+        "kill_on_close": true,
+        "process_tree_commit_limit_bytes": 11496222720
+      },
+      "worker_exit_code": 1,
+      "error_code": "worker_failed",
+      "elapsed_seconds": 280.75,
+      "comparison": {
+        "output_shape": [
+          1,
+          576,
+          4096
+        ],
+        "runtime_max_absolute_error": 11.579547882080078,
+        "runtime_rmse": 0.19715459644794464,
+        "fp32_reference_cosine_similarity": 0.9327979683876038,
+        "fp32_reference_rmse": 0.33844220638275146,
+        "fp32_reference_relative_l2": 0.37367141246795654,
+        "native_comparison_tolerance": {
+          "atol": 0.0001,
+          "rtol": 0.001
+        }
+      },
+      "produced_artifacts": [
+        {
+          "path": "E:\\Projects\\llava-mobile\\runs\\20260929T233753610440Z-export-vision-c3e803\\llava-vision-int8.pte",
+          "bytes": 319889024,
+          "accepted_for_deployment": false
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "run_id": "20260929T234650258676Z-export-vision-2075b6",
+      "kind": "export-vision",
+      "code_version": {
+        "commit": "92a73be25994d69c361c474548ff0e03a2017da8",
+        "dirty": false
+      },
+      "supervisor_pid": 49568,
+      "supervisor_creation_time": 1790725609.9960723,
+      "created_at": "2026-09-29T23:46:50.854301+00:00",
+      "parameters": {
+        "prompt": "Describe the image in one short sentence.",
+        "max_new_tokens": 32,
+        "context_length": 768,
+        "check_export_adapter": false,
+        "precision": "fp16",
+        "vision_precision": "fp32",
+        "image_path": "E:\\Projects\\llava-mobile\\.cache\\runtime\\fixtures\\view.jpg"
+      },
+      "policy": {
+        "cpu_threads": 6,
+        "reserve_memory_gib": 3.0,
+        "max_start_cpu_percent": 75.0,
+        "block_heavy_while_training": true,
+        "allow_gpu": true,
+        "gpu_memory_limit_gib": 5.5,
+        "gpu_reserve_gib": 1.0,
+        "estimated_memory_gib": {
+          "prepare": 0.5,
+          "preprocess": 1.5,
+          "reference": 16.0,
+          "reference-int8": 11.0,
+          "reference-nf4": 9.5,
+          "export": 28.0,
+          "export-vision": 6.0
+        },
+        "timeout_seconds": {
+          "prepare": 180,
+          "preprocess": 120,
+          "reference": 900,
+          "reference-int8": 900,
+          "reference-nf4": 900,
+          "export": 3600,
+          "export-vision": 900
+        }
+      },
+      "preflight": {
+        "available_memory_gib": 13.594425201416016,
+        "cpu_percent": 6.4,
+        "training_status": "completed",
+        "training_pid": 51272,
+        "training_global_step": 1083784,
+        "observation_error": null,
+        "gpu_available_memory_gib": 6.89453125,
+        "gpu_total_memory_gib": 8.0,
+        "gpu_name": "NVIDIA GeForce RTX 3070"
+      },
+      "decision": {
+        "allowed": true,
+        "reasons": [],
+        "required_available_gib": 9.0
+      },
+      "status": "failed",
+      "worker_pid": 61596,
+      "result": null,
+      "peak_worker_rss_mib": 5067.625,
+      "peak_job_committed_mib": 6811.6796875,
+      "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20260929T234650258676Z-export-vision-2075b6\\run.json",
+      "containment": {
+        "type": "windows_job_object",
+        "kill_on_close": true,
+        "process_tree_commit_limit_bytes": 11375677440
+      },
+      "worker_exit_code": 1,
+      "error_code": "worker_failed",
+      "elapsed_seconds": 97.11000000010245,
+      "comparison": {
+        "output_shape": [
+          1,
+          576,
+          4096
+        ],
+        "runtime_max_absolute_error": 0.0012979507446289062,
+        "runtime_rmse": 1.8513708710088395e-05,
+        "fp32_reference_cosine_similarity": 1.0002402067184448,
+        "fp32_reference_rmse": 1.8513708710088395e-05,
+        "fp32_reference_relative_l2": 2.044216489593964e-05,
+        "native_comparison_tolerance": {
+          "atol": 0.0001,
+          "rtol": 0.001
+        }
+      }
+    },
+    {
+      "schema_version": 1,
+      "run_id": "20260929T235337307565Z-export-vision-9fbb0e",
+      "kind": "export-vision",
+      "code_version": {
+        "commit": "2b28756735ea64cf331fb341f4e84fe48b7c3a39",
+        "dirty": false
+      },
+      "supervisor_pid": 10140,
+      "supervisor_creation_time": 1790726017.0425172,
+      "created_at": "2026-09-29T23:53:37.892803+00:00",
+      "parameters": {
+        "prompt": "Describe the image in one short sentence.",
+        "max_new_tokens": 32,
+        "context_length": 768,
+        "check_export_adapter": false,
+        "precision": "fp16",
+        "vision_precision": "fp32",
+        "image_path": "E:\\Projects\\llava-mobile\\.cache\\runtime\\fixtures\\view.jpg"
+      },
+      "policy": {
+        "cpu_threads": 6,
+        "reserve_memory_gib": 3.0,
+        "max_start_cpu_percent": 75.0,
+        "block_heavy_while_training": true,
+        "allow_gpu": true,
+        "gpu_memory_limit_gib": 5.5,
+        "gpu_reserve_gib": 1.0,
+        "estimated_memory_gib": {
+          "prepare": 0.5,
+          "preprocess": 1.5,
+          "reference": 16.0,
+          "reference-int8": 11.0,
+          "reference-nf4": 9.5,
+          "export": 28.0,
+          "export-vision": 7.5
+        },
+        "timeout_seconds": {
+          "prepare": 180,
+          "preprocess": 120,
+          "reference": 900,
+          "reference-int8": 900,
+          "reference-nf4": 900,
+          "export": 3600,
+          "export-vision": 900
+        }
+      },
+      "preflight": {
+        "available_memory_gib": 12.432506561279297,
+        "cpu_percent": 14.8,
+        "training_status": "completed",
+        "training_pid": 51272,
+        "training_global_step": 1083784,
+        "observation_error": null,
+        "gpu_available_memory_gib": 6.896484375,
+        "gpu_total_memory_gib": 8.0,
+        "gpu_name": "NVIDIA GeForce RTX 3070"
+      },
+      "decision": {
+        "allowed": true,
+        "reasons": [],
+        "required_available_gib": 10.5
+      },
+      "status": "succeeded",
+      "worker_pid": 52880,
+      "result": {
+        "worker_status": "succeeded",
+        "limits": {
+          "pid": 21380,
+          "priority": 16384,
+          "affinity": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        "mode": "export-vision",
+        "component": "vision_tower_and_multimodal_projector",
+        "complete_llava_model": false,
+        "text_decoder_loaded": false,
+        "model_id": "llava-hf/llava-1.5-7b-hf",
+        "recipe_revision": "a272c74b2481d8aff3aa6fc2c4bf891fe57334fb",
+        "backend": "xnnpack",
+        "parameter_count_before_export": 324487168,
+        "preprocessing": "exif-rgb-center-crop-bicubic-336-v1",
+        "input_shape": [
+          1,
+          3,
+          336,
+          336
+        ],
+        "input_dtype": "float32",
+        "precision": "fp32",
+        "quantization": "none (FP32 control)",
+        "calibration_images": 0,
+        "evaluation_images": 1,
+        "calibration_scope": "no static calibration; one-image validation is not a general quality evaluation",
+        "image_sha256": "d092764cc9f21b9bc535ff5284b5add4d8256148bab1bc2f5b5ab3fd32759a36",
+        "runtime_verified": true,
+        "output_shape": [
+          1,
+          576,
+          4096
+        ],
+        "runtime_max_absolute_error": 0.0012979507446289062,
+        "runtime_rmse": 1.851370779025741e-05,
+        "runtime_relative_l2": 2.0445840328165347e-05,
+        "fp32_reference_cosine_similarity": 0.9999999997921709,
+        "fp32_reference_rmse": 1.851370779025741e-05,
+        "fp32_reference_relative_l2": 2.0445840328165347e-05,
+        "native_comparison_tolerance": {
+          "atol": 0.002,
+          "rtol": 0.001,
+          "max_relative_l2": 0.001
+        },
+        "elapsed_seconds": 90.99319409998134,
+        "artifact": {
+          "path": "E:\\Projects\\llava-mobile\\runs\\20260929T235337307565Z-export-vision-9fbb0e\\llava-vision-fp32.pte",
+          "bytes": 1256249216,
+          "sha256": "ca6e952533fb32f33a07d9b5ce67e652b7f80e9e9ece2011750f0fac8d1eb089"
+        }
+      },
+      "peak_worker_rss_mib": 5092.59765625,
+      "peak_job_committed_mib": 6893.8203125,
+      "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20260929T235337307565Z-export-vision-9fbb0e\\run.json",
+      "containment": {
+        "type": "windows_job_object",
+        "kill_on_close": true,
+        "process_tree_commit_limit_bytes": 10128076800
+      },
+      "worker_exit_code": 0,
+      "elapsed_seconds": 104.21900000004098,
+      "comparison": {
+        "output_shape": [
+          1,
+          576,
+          4096
+        ],
+        "runtime_max_absolute_error": 0.0012979507446289062,
+        "runtime_rmse": 1.851370779025741e-05,
+        "runtime_relative_l2": 2.0445840328165347e-05,
+        "fp32_reference_cosine_similarity": 0.9999999997921709,
+        "fp32_reference_rmse": 1.851370779025741e-05,
+        "fp32_reference_relative_l2": 2.0445840328165347e-05,
+        "native_comparison_tolerance": {
+          "atol": 0.002,
+          "rtol": 0.001,
+          "max_relative_l2": 0.001
+        }
+      }
+    }
+  ],
+  "validation": {
+    "unit_tests_passed": 55,
+    "unit_test_seconds": 47.11,
+    "upstream_warnings": 1,
+    "whole_llava_runtime_verified": false,
+    "mobile_device_verified": false
+  },
+  "metric_note": "Historical comparison records used float32 reductions; final FP32 result uses double precision statistics. Prior cosine >1 is a numerical measurement bug, not a physical similarity.",
+  "accepted_component_manifest": "models/manifests/llava-vision-fp32.json"
+}

@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">"LLaVA QA"</string>
+    <string name="main_activity_title">"LLaVA QA"</string>
+    <string name="qa_description">Interface and interaction preview. Mobile model inference is not included.</string>
+</resources>

@@ -1,0 +1,1363 @@
+{
+  "schema": 1,
+  "created_at": "2026-10-01T04:44:24.272037+00:00",
+  "base_commit": "34535eda0ba618ce9ce7dd8aa9122a1e84f91cb4",
+  "experiment": "same LLaVA PTE weights, resident vs one-layer streaming with in-process arena snapshots",
+  "runs": {
+    "tiny_resident": {
+      "schema_version": 1,
+      "run_id": "20261001T043101730190Z-infer-native-e018c7",
+      "kind": "infer-native",
+      "code_version": {
+        "commit": "34535eda0ba618ce9ce7dd8aa9122a1e84f91cb4",
+        "dirty": true
+      },
+      "supervisor_pid": 6408,
+      "supervisor_creation_time": 1790829059.2116225,
+      "created_at": "2026-10-01T04:31:01.967311+00:00",
+      "parameters": {
+        "experiment": "layer-streaming",
+        "mode": "resident",
+        "fixture": "tiny",
+        "image": true,
+        "tokens": 6,
+        "training_policy_reason": "User confirmed training completed; offline old dashboard exception does not override newly observed active training"
+      },
+      "policy": {
+        "cpu_threads": 6,
+        "reserve_memory_gib": 3.0,
+        "max_start_cpu_percent": 75.0,
+        "block_heavy_while_training": false,
+        "allow_gpu": false,
+        "gpu_memory_limit_gib": 5.5,
+        "gpu_reserve_gib": 1.0,
+        "estimated_memory_gib": {
+          "prepare": 0.5,
+          "preprocess": 1.5,
+          "reference": 16.0,
+          "reference-int8": 11.0,
+          "reference-nf4": 9.5,
+          "export": 28.0,
+          "export-vision": 7.5,
+          "export-text": 7.0,
+          "infer-native": 2.5
+        },
+        "timeout_seconds": {
+          "prepare": 180,
+          "preprocess": 120,
+          "reference": 900,
+          "reference-int8": 900,
+          "reference-nf4": 900,
+          "export": 3600,
+          "export-vision": 900,
+          "export-text": 600,
+          "infer-native": 1800
+        }
+      },
+      "preflight": {
+        "available_memory_gib": 16.377735137939453,
+        "cpu_percent": 2.5,
+        "training_status": "unknown",
+        "training_pid": null,
+        "training_global_step": null,
+        "observation_error": "URLError",
+        "gpu_available_memory_gib": 6.837890625,
+        "gpu_total_memory_gib": 8.0,
+        "gpu_name": "NVIDIA GeForce RTX 3070"
+      },
+      "decision": {
+        "allowed": true,
+        "reasons": [],
+        "required_available_gib": 5.5
+      },
+      "status": "succeeded",
+      "worker_pid": 49904,
+      "result": {
+        "worker_status": "succeeded",
+        "limits": {
+          "pid": 63748,
+          "priority": 16384,
+          "affinity": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        "mode": "resident",
+        "fixture": "tiny",
+        "identity": "tiny random LLaVA fixture; not 7B",
+        "prompt": "Describe the image in one short sentence.",
+        "rendered_prompt": "A chat between a curious human and an artificial intelligence assistant. The assistant gives helpful, detailed, and polite answers to the human's questions. USER: <image>\nDescribe the image in one short sentence. ASSISTANT:",
+        "image": true,
+        "input_tokens": 626,
+        "generated_token_ids": [
+          5326,
+          5326,
+          5326,
+          5326,
+          5326,
+          5326
+        ],
+        "answer": "entesentesentesentesentesentes",
+        "cold_ttft_ms": 6374.149500159547,
+        "vision_and_prepare_ms": 6257.423100061715,
+        "total_ms": 6391.640800051391,
+        "decode_tokens_per_second": 285.8563989478754,
+        "native_loads": 5,
+        "native_load_ms": 24.847899796441197,
+        "state_copy_ms": 0.0,
+        "sum_planned_state_bytes": 7274624,
+        "state_bytes_by_layer": {
+          "layer-00": 3637312,
+          "layer-01": 3637312
+        },
+        "peak_live_modules": 4,
+        "scheduled_pte_file_bytes": 35624320,
+        "token_times_seconds": [
+          6.375086300075054,
+          6.378642700146884,
+          6.381332400022075,
+          6.384956400142983,
+          6.388376200105995,
+          6.391553500201553
+        ],
+        "memory_samples": [
+          {
+            "phase": "loaded",
+            "rss_mib": 386.81640625,
+            "private_mib": 554.03125,
+            "state_mib": 0.0,
+            "live_modules": 4
+          },
+          {
+            "phase": "prefill-0",
+            "rss_mib": 388.70703125,
+            "private_mib": 554.03125,
+            "state_mib": 0.0,
+            "live_modules": 4
+          },
+          {
+            "phase": "prefill-1",
+            "rss_mib": 389.33984375,
+            "private_mib": 554.03125,
+            "state_mib": 0.0,
+            "live_modules": 4
+          },
+          {
+            "phase": "decode-0",
+            "rss_mib": 389.42578125,
+            "private_mib": 554.03125,
+            "state_mib": 0.0,
+            "live_modules": 4
+          },
+          {
+            "phase": "decode-1",
+            "rss_mib": 389.42578125,
+            "private_mib": 554.03125,
+            "state_mib": 0.0,
+            "live_modules": 4
+          },
+          {
+            "phase": "decode-2",
+            "rss_mib": 389.42578125,
+            "private_mib": 554.03125,
+            "state_mib": 0.0,
+            "live_modules": 4
+          },
+          {
+            "phase": "decode-3",
+            "rss_mib": 389.42578125,
+            "private_mib": 554.03125,
+            "state_mib": 0.0,
+            "live_modules": 4
+          },
+          {
+            "phase": "decode-4",
+            "rss_mib": 389.43359375,
+            "private_mib": 554.03125,
+            "state_mib": 0.0,
+            "live_modules": 4
+          },
+          {
+            "phase": "finished",
+            "rss_mib": 389.43359375,
+            "private_mib": 554.03125,
+            "state_mib": 0.0,
+            "live_modules": 4
+          }
+        ],
+        "cache_conditions": "OS page cache not flushed or constrained. File bytes scheduled are NOT measured flash I/O.",
+        "native_threads": 4,
+        "model_weights_changed": false,
+        "state_snapshot_scope": "same-process, same verified PTE and runtime; whole planned arenas, not portable checkpoints"
+      },
+      "peak_worker_rss_mib": 402.8046875,
+      "peak_job_committed_mib": 556.2578125,
+      "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20261001T043101730190Z-infer-native-e018c7\\run.json",
+      "containment": {
+        "type": "windows_job_object",
+        "kill_on_close": true,
+        "process_tree_commit_limit_bytes": 14364233728
+      },
+      "worker_exit_code": 0,
+      "elapsed_seconds": 12.016000000061467
+    },
+    "tiny_stream": {
+      "schema_version": 1,
+      "run_id": "20261001T043116329992Z-infer-native-cd6747",
+      "kind": "infer-native",
+      "code_version": {
+        "commit": "34535eda0ba618ce9ce7dd8aa9122a1e84f91cb4",
+        "dirty": true
+      },
+      "supervisor_pid": 16400,
+      "supervisor_creation_time": 1790829073.8033674,
+      "created_at": "2026-10-01T04:31:16.574902+00:00",
+      "parameters": {
+        "experiment": "layer-streaming",
+        "mode": "stream",
+        "fixture": "tiny",
+        "image": true,
+        "tokens": 6,
+        "training_policy_reason": "User confirmed training completed; offline old dashboard exception does not override newly observed active training"
+      },
+      "policy": {
+        "cpu_threads": 6,
+        "reserve_memory_gib": 3.0,
+        "max_start_cpu_percent": 75.0,
+        "block_heavy_while_training": false,
+        "allow_gpu": false,
+        "gpu_memory_limit_gib": 5.5,
+        "gpu_reserve_gib": 1.0,
+        "estimated_memory_gib": {
+          "prepare": 0.5,
+          "preprocess": 1.5,
+          "reference": 16.0,
+          "reference-int8": 11.0,
+          "reference-nf4": 9.5,
+          "export": 28.0,
+          "export-vision": 7.5,
+          "export-text": 7.0,
+          "infer-native": 2.5
+        },
+        "timeout_seconds": {
+          "prepare": 180,
+          "preprocess": 120,
+          "reference": 900,
+          "reference-int8": 900,
+          "reference-nf4": 900,
+          "export": 3600,
+          "export-vision": 900,
+          "export-text": 600,
+          "infer-native": 1800
+        }
+      },
+      "preflight": {
+        "available_memory_gib": 16.3321533203125,
+        "cpu_percent": 5.7,
+        "training_status": "unknown",
+        "training_pid": null,
+        "training_global_step": null,
+        "observation_error": "URLError",
+        "gpu_available_memory_gib": 6.837890625,
+        "gpu_total_memory_gib": 8.0,
+        "gpu_name": "NVIDIA GeForce RTX 3070"
+      },
+      "decision": {
+        "allowed": true,
+        "reasons": [],
+        "required_available_gib": 5.5
+      },
+      "status": "succeeded",
+      "worker_pid": 15464,
+      "result": {
+        "worker_status": "succeeded",
+        "limits": {
+          "pid": 36496,
+          "priority": 16384,
+          "affinity": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        "mode": "stream",
+        "fixture": "tiny",
+        "identity": "tiny random LLaVA fixture; not 7B",
+        "prompt": "Describe the image in one short sentence.",
+        "rendered_prompt": "A chat between a curious human and an artificial intelligence assistant. The assistant gives helpful, detailed, and polite answers to the human's questions. USER: <image>\nDescribe the image in one short sentence. ASSISTANT:",
+        "image": true,
+        "input_tokens": 626,
+        "generated_token_ids": [
+          5326,
+          5326,
+          5326,
+          5326,
+          5326,
+          5326
+        ],
+        "answer": "entesentesentesentesentesentes",
+        "cold_ttft_ms": 5442.653000121936,
+        "vision_and_prepare_ms": 5321.413000114262,
+        "total_ms": 5564.182500122115,
+        "decode_tokens_per_second": 41.14227409799796,
+        "native_loads": 25,
+        "native_load_ms": 109.03099901042879,
+        "state_copy_ms": 6.149299908429384,
+        "sum_planned_state_bytes": 7274624,
+        "state_bytes_by_layer": {
+          "layer-00": 3637312,
+          "layer-01": 3637312
+        },
+        "peak_live_modules": 1,
+        "scheduled_pte_file_bytes": 212837760,
+        "token_times_seconds": [
+          5.443126300117001,
+          5.469078799942508,
+          5.494662499986589,
+          5.517368700122461,
+          5.544062400003895,
+          5.564094000030309
+        ],
+        "memory_samples": [
+          {
+            "phase": "loaded",
+            "rss_mib": 363.5390625,
+            "private_mib": 530.5625,
+            "state_mib": 0.0,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-0",
+            "rss_mib": 367.34375,
+            "private_mib": 534.046875,
+            "state_mib": 3.46881103515625,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-1",
+            "rss_mib": 370.8203125,
+            "private_mib": 537.5234375,
+            "state_mib": 6.9376220703125,
+            "live_modules": 0
+          },
+          {
+            "phase": "decode-0",
+            "rss_mib": 370.91796875,
+            "private_mib": 537.5234375,
+            "state_mib": 6.9376220703125,
+            "live_modules": 0
+          },
+          {
+            "phase": "decode-1",
+            "rss_mib": 370.921875,
+            "private_mib": 537.5234375,
+            "state_mib": 6.9376220703125,
+            "live_modules": 0
+          },
+          {
+            "phase": "decode-2",
+            "rss_mib": 370.921875,
+            "private_mib": 537.5234375,
+            "state_mib": 6.9376220703125,
+            "live_modules": 0
+          },
+          {
+            "phase": "decode-3",
+            "rss_mib": 370.921875,
+            "private_mib": 537.5234375,
+            "state_mib": 6.9376220703125,
+            "live_modules": 0
+          },
+          {
+            "phase": "decode-4",
+            "rss_mib": 370.921875,
+            "private_mib": 537.5234375,
+            "state_mib": 6.9376220703125,
+            "live_modules": 0
+          },
+          {
+            "phase": "finished",
+            "rss_mib": 370.921875,
+            "private_mib": 537.5234375,
+            "state_mib": 6.9376220703125,
+            "live_modules": 0
+          }
+        ],
+        "cache_conditions": "OS page cache not flushed or constrained. File bytes scheduled are NOT measured flash I/O.",
+        "native_threads": 4,
+        "model_weights_changed": false,
+        "state_snapshot_scope": "same-process, same verified PTE and runtime; whole planned arenas, not portable checkpoints"
+      },
+      "peak_worker_rss_mib": 386.30078125,
+      "peak_job_committed_mib": 555.6015625,
+      "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20261001T043116329992Z-infer-native-cd6747\\run.json",
+      "containment": {
+        "type": "windows_job_object",
+        "kill_on_close": true,
+        "process_tree_commit_limit_bytes": 14315290624
+      },
+      "worker_exit_code": 0,
+      "elapsed_seconds": 10.984000000171363
+    },
+    "llava_resident": {
+      "schema_version": 1,
+      "run_id": "20261001T043314453842Z-infer-native-e89114",
+      "kind": "infer-native",
+      "code_version": {
+        "commit": "34535eda0ba618ce9ce7dd8aa9122a1e84f91cb4",
+        "dirty": true
+      },
+      "supervisor_pid": 44312,
+      "supervisor_creation_time": 1790829191.927026,
+      "created_at": "2026-10-01T04:33:14.704274+00:00",
+      "parameters": {
+        "experiment": "layer-streaming",
+        "mode": "resident",
+        "fixture": "llava",
+        "image": true,
+        "tokens": 6,
+        "training_policy_reason": "User confirmed training completed; offline old dashboard exception does not override newly observed active training"
+      },
+      "policy": {
+        "cpu_threads": 6,
+        "reserve_memory_gib": 3.0,
+        "max_start_cpu_percent": 75.0,
+        "block_heavy_while_training": false,
+        "allow_gpu": false,
+        "gpu_memory_limit_gib": 5.5,
+        "gpu_reserve_gib": 1.0,
+        "estimated_memory_gib": {
+          "prepare": 0.5,
+          "preprocess": 1.5,
+          "reference": 16.0,
+          "reference-int8": 11.0,
+          "reference-nf4": 9.5,
+          "export": 28.0,
+          "export-vision": 7.5,
+          "export-text": 7.0,
+          "infer-native": 9.5
+        },
+        "timeout_seconds": {
+          "prepare": 180,
+          "preprocess": 120,
+          "reference": 900,
+          "reference-int8": 900,
+          "reference-nf4": 900,
+          "export": 3600,
+          "export-vision": 900,
+          "export-text": 600,
+          "infer-native": 1800
+        }
+      },
+      "preflight": {
+        "available_memory_gib": 16.17052459716797,
+        "cpu_percent": 17.6,
+        "training_status": "unknown",
+        "training_pid": null,
+        "training_global_step": null,
+        "observation_error": "URLError",
+        "gpu_available_memory_gib": 6.6904296875,
+        "gpu_total_memory_gib": 8.0,
+        "gpu_name": "NVIDIA GeForce RTX 3070"
+      },
+      "decision": {
+        "allowed": true,
+        "reasons": [],
+        "required_available_gib": 12.5
+      },
+      "status": "succeeded",
+      "worker_pid": 34916,
+      "result": {
+        "worker_status": "succeeded",
+        "limits": {
+          "pid": 34856,
+          "priority": 16384,
+          "affinity": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        "mode": "resident",
+        "fixture": "llava",
+        "identity": "0f3bb08bb85fa8c52c8369d7b852b926cc8337e181fc45774856fdfb7126ff74",
+        "prompt": "Describe the image in one short sentence.",
+        "rendered_prompt": "A chat between a curious human and an artificial intelligence assistant. The assistant gives helpful, detailed, and polite answers to the human's questions. USER: <image>\nDescribe the image in one short sentence. ASSISTANT:",
+        "image": true,
+        "input_tokens": 626,
+        "generated_token_ids": [
+          319,
+          9307,
+          975,
+          23261,
+          263,
+          19437
+        ],
+        "answer": "A pier overlooking a lake",
+        "cold_ttft_ms": 96797.16850002296,
+        "vision_and_prepare_ms": 25100.821500178427,
+        "total_ms": 101696.47169997916,
+        "decode_tokens_per_second": 1.0205532901178083,
+        "native_loads": 35,
+        "native_load_ms": 13531.556299421936,
+        "state_copy_ms": 0.0,
+        "sum_planned_state_bytes": 2721056768,
+        "state_bytes_by_layer": {
+          "layer-00": 85033024,
+          "layer-01": 85033024,
+          "layer-02": 85033024,
+          "layer-03": 85033024,
+          "layer-04": 85033024,
+          "layer-05": 85033024,
+          "layer-06": 85033024,
+          "layer-07": 85033024,
+          "layer-08": 85033024,
+          "layer-09": 85033024,
+          "layer-10": 85033024,
+          "layer-11": 85033024,
+          "layer-12": 85033024,
+          "layer-13": 85033024,
+          "layer-14": 85033024,
+          "layer-15": 85033024,
+          "layer-16": 85033024,
+          "layer-17": 85033024,
+          "layer-18": 85033024,
+          "layer-19": 85033024,
+          "layer-20": 85033024,
+          "layer-21": 85033024,
+          "layer-22": 85033024,
+          "layer-23": 85033024,
+          "layer-24": 85033024,
+          "layer-25": 85033024,
+          "layer-26": 85033024,
+          "layer-27": 85033024,
+          "layer-28": 85033024,
+          "layer-29": 85033024,
+          "layer-30": 85033024,
+          "layer-31": 85033024
+        },
+        "peak_live_modules": 34,
+        "scheduled_pte_file_bytes": 7482520704,
+        "token_times_seconds": [
+          96.79770250013098,
+          97.80270710005425,
+          98.77163950004615,
+          99.73790429998189,
+          100.71052019996569,
+          101.6963679001201
+        ],
+        "memory_samples": [
+          {
+            "phase": "loaded",
+            "rss_mib": 7989.88671875,
+            "private_mib": 8171.0234375,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-0",
+            "rss_mib": 8017.59765625,
+            "private_mib": 8195.9609375,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-1",
+            "rss_mib": 8018.71484375,
+            "private_mib": 8195.9609375,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-2",
+            "rss_mib": 8019.83203125,
+            "private_mib": 8195.9609375,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-3",
+            "rss_mib": 8020.94921875,
+            "private_mib": 8195.9609375,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-4",
+            "rss_mib": 8022.06640625,
+            "private_mib": 8195.9609375,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-5",
+            "rss_mib": 8023.18359375,
+            "private_mib": 8195.9609375,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-6",
+            "rss_mib": 8024.30078125,
+            "private_mib": 8195.9609375,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-7",
+            "rss_mib": 8025.41796875,
+            "private_mib": 8195.9609375,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-8",
+            "rss_mib": 8026.53515625,
+            "private_mib": 8195.9609375,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-9",
+            "rss_mib": 8027.65234375,
+            "private_mib": 8195.9609375,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-10",
+            "rss_mib": 8028.76953125,
+            "private_mib": 8195.9609375,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-11",
+            "rss_mib": 8029.828125,
+            "private_mib": 8195.85546875,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-12",
+            "rss_mib": 8030.9453125,
+            "private_mib": 8195.85546875,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-13",
+            "rss_mib": 8032.0625,
+            "private_mib": 8195.85546875,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-14",
+            "rss_mib": 8033.1796875,
+            "private_mib": 8195.85546875,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-15",
+            "rss_mib": 8034.296875,
+            "private_mib": 8195.85546875,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-16",
+            "rss_mib": 8035.4140625,
+            "private_mib": 8195.85546875,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-17",
+            "rss_mib": 8036.53125,
+            "private_mib": 8195.85546875,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-18",
+            "rss_mib": 8037.6484375,
+            "private_mib": 8195.85546875,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-19",
+            "rss_mib": 8038.765625,
+            "private_mib": 8195.85546875,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-20",
+            "rss_mib": 8039.8828125,
+            "private_mib": 8195.85546875,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-21",
+            "rss_mib": 8040.99609375,
+            "private_mib": 8195.85546875,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-22",
+            "rss_mib": 8042.11328125,
+            "private_mib": 8195.85546875,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-23",
+            "rss_mib": 8043.23046875,
+            "private_mib": 8195.85546875,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-24",
+            "rss_mib": 8044.34765625,
+            "private_mib": 8195.85546875,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-25",
+            "rss_mib": 8045.4609375,
+            "private_mib": 8195.85546875,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-26",
+            "rss_mib": 8046.578125,
+            "private_mib": 8195.85546875,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-27",
+            "rss_mib": 8047.6953125,
+            "private_mib": 8195.85546875,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-28",
+            "rss_mib": 8048.8125,
+            "private_mib": 8195.85546875,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-29",
+            "rss_mib": 8049.9296875,
+            "private_mib": 8195.85546875,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-30",
+            "rss_mib": 8051.046875,
+            "private_mib": 8195.85546875,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "prefill-31",
+            "rss_mib": 8052.1640625,
+            "private_mib": 8195.85546875,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "decode-0",
+            "rss_mib": 8052.50390625,
+            "private_mib": 8195.85546875,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "decode-1",
+            "rss_mib": 8052.5390625,
+            "private_mib": 8195.85546875,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "decode-2",
+            "rss_mib": 8052.55859375,
+            "private_mib": 8195.85546875,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "decode-3",
+            "rss_mib": 8052.578125,
+            "private_mib": 8195.85546875,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "decode-4",
+            "rss_mib": 8052.578125,
+            "private_mib": 8195.85546875,
+            "state_mib": 0.0,
+            "live_modules": 34
+          },
+          {
+            "phase": "finished",
+            "rss_mib": 8052.578125,
+            "private_mib": 8195.85546875,
+            "state_mib": 0.0,
+            "live_modules": 34
+          }
+        ],
+        "cache_conditions": "OS page cache not flushed or constrained. File bytes scheduled are NOT measured flash I/O.",
+        "native_threads": 4,
+        "model_weights_changed": false,
+        "state_snapshot_scope": "same-process, same verified PTE and runtime; whole planned arenas, not portable checkpoints"
+      },
+      "peak_worker_rss_mib": 8097.33984375,
+      "peak_job_committed_mib": 8219.9296875,
+      "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20261001T043314453842Z-infer-native-e89114\\run.json",
+      "containment": {
+        "type": "windows_job_object",
+        "kill_on_close": true,
+        "process_tree_commit_limit_bytes": 14141743104
+      },
+      "worker_exit_code": 0,
+      "elapsed_seconds": 107.73400000017136
+    },
+    "llava_stream": {
+      "schema_version": 1,
+      "run_id": "20261001T043504797244Z-infer-native-52bf32",
+      "kind": "infer-native",
+      "code_version": {
+        "commit": "34535eda0ba618ce9ce7dd8aa9122a1e84f91cb4",
+        "dirty": true
+      },
+      "supervisor_pid": 56156,
+      "supervisor_creation_time": 1790829302.2399614,
+      "created_at": "2026-10-01T04:35:05.045532+00:00",
+      "parameters": {
+        "experiment": "layer-streaming",
+        "mode": "stream",
+        "fixture": "llava",
+        "image": true,
+        "tokens": 6,
+        "training_policy_reason": "User confirmed training completed; offline old dashboard exception does not override newly observed active training"
+      },
+      "policy": {
+        "cpu_threads": 6,
+        "reserve_memory_gib": 3.0,
+        "max_start_cpu_percent": 75.0,
+        "block_heavy_while_training": false,
+        "allow_gpu": false,
+        "gpu_memory_limit_gib": 5.5,
+        "gpu_reserve_gib": 1.0,
+        "estimated_memory_gib": {
+          "prepare": 0.5,
+          "preprocess": 1.5,
+          "reference": 16.0,
+          "reference-int8": 11.0,
+          "reference-nf4": 9.5,
+          "export": 28.0,
+          "export-vision": 7.5,
+          "export-text": 7.0,
+          "infer-native": 5.0
+        },
+        "timeout_seconds": {
+          "prepare": 180,
+          "preprocess": 120,
+          "reference": 900,
+          "reference-int8": 900,
+          "reference-nf4": 900,
+          "export": 3600,
+          "export-vision": 900,
+          "export-text": 600,
+          "infer-native": 1800
+        }
+      },
+      "preflight": {
+        "available_memory_gib": 16.411727905273438,
+        "cpu_percent": 15.5,
+        "training_status": "unknown",
+        "training_pid": null,
+        "training_global_step": null,
+        "observation_error": "URLError",
+        "gpu_available_memory_gib": 6.84375,
+        "gpu_total_memory_gib": 8.0,
+        "gpu_name": "NVIDIA GeForce RTX 3070"
+      },
+      "decision": {
+        "allowed": true,
+        "reasons": [],
+        "required_available_gib": 8.0
+      },
+      "status": "succeeded",
+      "worker_pid": 57400,
+      "result": {
+        "worker_status": "succeeded",
+        "limits": {
+          "pid": 63000,
+          "priority": 16384,
+          "affinity": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        "mode": "stream",
+        "fixture": "llava",
+        "identity": "0f3bb08bb85fa8c52c8369d7b852b926cc8337e181fc45774856fdfb7126ff74",
+        "prompt": "Describe the image in one short sentence.",
+        "rendered_prompt": "A chat between a curious human and an artificial intelligence assistant. The assistant gives helpful, detailed, and polite answers to the human's questions. USER: <image>\nDescribe the image in one short sentence. ASSISTANT:",
+        "image": true,
+        "input_tokens": 626,
+        "generated_token_ids": [
+          319,
+          9307,
+          975,
+          23261,
+          263,
+          19437
+        ],
+        "answer": "A pier overlooking a lake",
+        "cold_ttft_ms": 96581.90060011111,
+        "vision_and_prepare_ms": 24048.298300011083,
+        "total_ms": 167635.58589993045,
+        "decode_tokens_per_second": 0.07036932678300802,
+        "native_loads": 205,
+        "native_load_ms": 74147.48969930224,
+        "state_copy_ms": 2716.5133995004,
+        "sum_planned_state_bytes": 2721056768,
+        "state_bytes_by_layer": {
+          "layer-00": 85033024,
+          "layer-01": 85033024,
+          "layer-02": 85033024,
+          "layer-03": 85033024,
+          "layer-04": 85033024,
+          "layer-05": 85033024,
+          "layer-06": 85033024,
+          "layer-07": 85033024,
+          "layer-08": 85033024,
+          "layer-09": 85033024,
+          "layer-10": 85033024,
+          "layer-11": 85033024,
+          "layer-12": 85033024,
+          "layer-13": 85033024,
+          "layer-14": 85033024,
+          "layer-15": 85033024,
+          "layer-16": 85033024,
+          "layer-17": 85033024,
+          "layer-18": 85033024,
+          "layer-19": 85033024,
+          "layer-20": 85033024,
+          "layer-21": 85033024,
+          "layer-22": 85033024,
+          "layer-23": 85033024,
+          "layer-24": 85033024,
+          "layer-25": 85033024,
+          "layer-26": 85033024,
+          "layer-27": 85033024,
+          "layer-28": 85033024,
+          "layer-29": 85033024,
+          "layer-30": 85033024,
+          "layer-31": 85033024
+        },
+        "peak_live_modules": 1,
+        "scheduled_pte_file_bytes": 38613878144,
+        "token_times_seconds": [
+          96.58258290006779,
+          110.69816979998723,
+          124.80114070000127,
+          139.0261252000928,
+          153.41923510003835,
+          167.63549040001817
+        ],
+        "memory_samples": [
+          {
+            "phase": "loaded",
+            "rss_mib": 372.91796875,
+            "private_mib": 540.51953125,
+            "state_mib": 0.0,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-0",
+            "rss_mib": 455.5078125,
+            "private_mib": 622.56640625,
+            "state_mib": 81.09381103515625,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-1",
+            "rss_mib": 536.60546875,
+            "private_mib": 703.8203125,
+            "state_mib": 162.1876220703125,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-2",
+            "rss_mib": 617.703125,
+            "private_mib": 785.08203125,
+            "state_mib": 243.28143310546875,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-3",
+            "rss_mib": 698.80078125,
+            "private_mib": 866.3359375,
+            "state_mib": 324.375244140625,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-4",
+            "rss_mib": 779.8984375,
+            "private_mib": 947.59375,
+            "state_mib": 405.46905517578125,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-5",
+            "rss_mib": 860.99609375,
+            "private_mib": 1028.8515625,
+            "state_mib": 486.5628662109375,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-6",
+            "rss_mib": 942.09375,
+            "private_mib": 1110.1015625,
+            "state_mib": 567.6566772460938,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-7",
+            "rss_mib": 1023.19140625,
+            "private_mib": 1191.3671875,
+            "state_mib": 648.75048828125,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-8",
+            "rss_mib": 1104.2890625,
+            "private_mib": 1272.62109375,
+            "state_mib": 729.8442993164062,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-9",
+            "rss_mib": 1185.38671875,
+            "private_mib": 1353.87890625,
+            "state_mib": 810.9381103515625,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-10",
+            "rss_mib": 1266.484375,
+            "private_mib": 1435.1328125,
+            "state_mib": 892.0319213867188,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-11",
+            "rss_mib": 1347.58203125,
+            "private_mib": 1516.390625,
+            "state_mib": 973.125732421875,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-12",
+            "rss_mib": 1428.6796875,
+            "private_mib": 1597.6484375,
+            "state_mib": 1054.2195434570312,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-13",
+            "rss_mib": 1509.77734375,
+            "private_mib": 1678.90234375,
+            "state_mib": 1135.3133544921875,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-14",
+            "rss_mib": 1590.87890625,
+            "private_mib": 1760.16796875,
+            "state_mib": 1216.4071655273438,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-15",
+            "rss_mib": 1671.9140625,
+            "private_mib": 1841.30859375,
+            "state_mib": 1297.5009765625,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-16",
+            "rss_mib": 1753.01171875,
+            "private_mib": 1922.5703125,
+            "state_mib": 1378.5947875976562,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-17",
+            "rss_mib": 1834.109375,
+            "private_mib": 2003.82421875,
+            "state_mib": 1459.6885986328125,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-18",
+            "rss_mib": 1915.20703125,
+            "private_mib": 2085.08203125,
+            "state_mib": 1540.7824096679688,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-19",
+            "rss_mib": 1996.3046875,
+            "private_mib": 2166.33984375,
+            "state_mib": 1621.876220703125,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-20",
+            "rss_mib": 2077.40234375,
+            "private_mib": 2247.59375,
+            "state_mib": 1702.9700317382812,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-21",
+            "rss_mib": 2158.5,
+            "private_mib": 2328.8515625,
+            "state_mib": 1784.0638427734375,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-22",
+            "rss_mib": 2239.59765625,
+            "private_mib": 2410.109375,
+            "state_mib": 1865.1576538085938,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-23",
+            "rss_mib": 2320.6953125,
+            "private_mib": 2491.3671875,
+            "state_mib": 1946.25146484375,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-24",
+            "rss_mib": 2401.79296875,
+            "private_mib": 2572.625,
+            "state_mib": 2027.3452758789062,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-25",
+            "rss_mib": 2482.890625,
+            "private_mib": 2653.87890625,
+            "state_mib": 2108.4390869140625,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-26",
+            "rss_mib": 2563.98828125,
+            "private_mib": 2735.140625,
+            "state_mib": 2189.5328979492188,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-27",
+            "rss_mib": 2645.0859375,
+            "private_mib": 2816.390625,
+            "state_mib": 2270.626708984375,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-28",
+            "rss_mib": 2726.18359375,
+            "private_mib": 2897.6484375,
+            "state_mib": 2351.7205200195312,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-29",
+            "rss_mib": 2807.28125,
+            "private_mib": 2978.90625,
+            "state_mib": 2432.8143310546875,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-30",
+            "rss_mib": 2888.37890625,
+            "private_mib": 3060.1640625,
+            "state_mib": 2513.9081420898438,
+            "live_modules": 0
+          },
+          {
+            "phase": "prefill-31",
+            "rss_mib": 2969.4765625,
+            "private_mib": 3141.421875,
+            "state_mib": 2595.001953125,
+            "live_modules": 0
+          },
+          {
+            "phase": "decode-0",
+            "rss_mib": 2969.5546875,
+            "private_mib": 3141.421875,
+            "state_mib": 2595.001953125,
+            "live_modules": 0
+          },
+          {
+            "phase": "decode-1",
+            "rss_mib": 2969.5390625,
+            "private_mib": 3141.38671875,
+            "state_mib": 2595.001953125,
+            "live_modules": 0
+          },
+          {
+            "phase": "decode-2",
+            "rss_mib": 2969.5,
+            "private_mib": 3141.31640625,
+            "state_mib": 2595.001953125,
+            "live_modules": 0
+          },
+          {
+            "phase": "decode-3",
+            "rss_mib": 2969.5,
+            "private_mib": 3141.31640625,
+            "state_mib": 2595.001953125,
+            "live_modules": 0
+          },
+          {
+            "phase": "decode-4",
+            "rss_mib": 2969.5,
+            "private_mib": 3141.31640625,
+            "state_mib": 2595.001953125,
+            "live_modules": 0
+          },
+          {
+            "phase": "finished",
+            "rss_mib": 2969.5,
+            "private_mib": 3141.31640625,
+            "state_mib": 2595.001953125,
+            "live_modules": 0
+          }
+        ],
+        "cache_conditions": "OS page cache not flushed or constrained. File bytes scheduled are NOT measured flash I/O.",
+        "native_threads": 4,
+        "model_weights_changed": false,
+        "state_snapshot_scope": "same-process, same verified PTE and runtime; whole planned arenas, not portable checkpoints"
+      },
+      "peak_worker_rss_mib": 3484.1328125,
+      "peak_job_committed_mib": 3566.98828125,
+      "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20261001T043504797244Z-infer-native-52bf32\\run.json",
+      "containment": {
+        "type": "windows_job_object",
+        "kill_on_close": true,
+        "process_tree_commit_limit_bytes": 14400733184
+      },
+      "worker_exit_code": 0,
+      "elapsed_seconds": 173.125
+    }
+  },
+  "comparison": {
+    "max_first_logits_error": 0.0,
+    "first_logits_bitwise_equal": true,
+    "generated_ids_equal": true,
+    "rss_reduction_percent": 56.97188360953804,
+    "commit_reduction_percent": 56.60561079160691
+  },
+  "source_sha256": {
+    "native/llava_engine/engine.cpp": "863ea64207e092d44e0cf6affc9f49faee8022f3820a301ad63247c5516ba340",
+    "scripts/benchmark_layer_streaming.py": "d3667ac4af4290ea7191cc08b3e01d54bebb3956b9e51e2c43d6ea2e4c6c2fe5"
+  },
+  "runtime": {
+    "executorch_commit": "3b60683923245cf472b7323426920e15623ba361",
+    "host_dll_sha256": "2a6104d16bda044bc2fd67ebcc31155448a7ca0455bf0353ecf35647257795cc",
+    "android_so_sha256": "f0801153bca793493bc7bad4463d37113a4e05d9ea197cb8b7cb8609f84e0dbc"
+  },
+  "validation": {
+    "snapshot_reload_prefill_decode_restart": true,
+    "invalid_snapshot_size_rejected": true,
+    "existing_rust_native_fixture_passed": true,
+    "android_compile_passed": true,
+    "new_apk_built": false,
+    "android_device_tested": false
+  },
+  "limits": [
+    "one image and six generated tokens, not formal accuracy",
+    "OS page cache uncontrolled; scheduled file bytes are not physical disk I/O",
+    "C ABI opaque snapshots bind to the same PTE and runtime",
+    "state includes scratch buffers; KV-only optimization not implemented",
+    "experimental host harness; application policy and APK unchanged"
+  ],
+  "sources": [
+    {
+      "title": "LLM in a Flash",
+      "url": "https://arxiv.org/html/2312.11514v3"
+    },
+    {
+      "title": "PowerInfer-2",
+      "url": "https://arxiv.org/html/2406.06282v3"
+    },
+    {
+      "title": "FlexGen",
+      "url": "https://arxiv.org/abs/2303.06865"
+    },
+    {
+      "title": "Accelerate big model inference",
+      "url": "https://huggingface.co/docs/accelerate/main/concept_guides/big_model_inference"
+    },
+    {
+      "title": "llama.cpp mmap",
+      "url": "https://github.com/ggml-org/llama.cpp/blob/master/src/llama-mmap.cpp"
+    },
+    {
+      "title": "AWQ",
+      "url": "https://github.com/mit-han-lab/llm-awq"
+    },
+    {
+      "title": "KIVI",
+      "url": "https://github.com/jy-yuan/KIVI"
+    }
+  ],
+  "logs": [
+    ".dev/runtime-streaming-host-build.log",
+    ".dev/runtime-streaming-android-build.log",
+    ".dev/streaming-cabi-regression.log"
+  ],
+  "apk_unchanged_sha256": "da32a3e3b5608b515369d396a0ba239332e04f50172b12fa55734133b6890428"
+}

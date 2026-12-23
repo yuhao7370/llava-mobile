@@ -1,0 +1,412 @@
+{
+  "schema": 1,
+  "createdAtUtc": "2026-10-01T09:49:55.490881+00:00",
+  "previousCommit": "ec15683",
+  "apk": {
+    "verifiedAtUtc": "2026-10-01T09:45:17.2578022Z",
+    "apk": "E:\\Projects\\llava-mobile\\dist\\android\\llava-chat-0.6.0-qa-arm64-release.apk",
+    "sha256": "a4b06bef8fc4d14adfa7d53002a455407ab23f16f866e3d25f4425ec9f980cf5",
+    "sizeBytes": 21785130,
+    "applicationId": "dev.llava.localchat.qa",
+    "applicationLabel": "LLaVA QA",
+    "versionName": "0.6.0",
+    "versionCode": 6000,
+    "buildType": "release",
+    "debuggable": false,
+    "purpose": "native-inference-integration",
+    "mobileInference": true,
+    "mobileInferenceDeviceVerified": false,
+    "models": [
+      {
+        "id": "llava-1.5-7b-0f3bb08bb85fa8c5",
+        "fingerprint": "e4626fba5dca31d623953d6068aa5e07033a3f319c2b56a99e8a40377758b5c1",
+        "modes": [
+          "resident",
+          "compact",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "qwen3.5-0.8b-mobile-v1",
+        "fingerprint": "099de7a076afa3b38c9d0a6520d51e87676de1dfad90c7fa2aa6120d49f2740c",
+        "modes": [
+          "resident",
+          "compact",
+          "hybrid"
+        ]
+      }
+    ],
+    "runtimeLibrariesComparedToBuild": true,
+    "abi": [
+      "arm64-v8a"
+    ],
+    "signatureVerified": true,
+    "certificate": {
+      "purpose": "Temporary local application and native inference QA; not a production signing identity",
+      "applicationId": "dev.llava.localchat.qa",
+      "alias": "llava-qa",
+      "subject": "CN=LLaVA Local QA, OU=Temporary UI Testing, O=Local Development",
+      "sha256": "d36aefc866ed4641edb5415eef6a2a3597b71f521ba62b14691da78b469b7651",
+      "notBeforeUtc": "2026-09-30T06:59:18Z",
+      "notAfterUtc": "2026-12-29T06:59:18Z",
+      "keyAlgorithm": "RSA",
+      "keySize": 3072,
+      "passwordProtection": "Windows DPAPI CurrentUser; same Windows account and machine required"
+    },
+    "signatureDetails": [
+      "Verifies",
+      "Verified using v1 scheme (JAR signing): false",
+      "Verified using v2 scheme (APK Signature Scheme v2): true",
+      "Verified using v3 scheme (APK Signature Scheme v3): true",
+      "Verified using v3.1 scheme (APK Signature Scheme v3.1): false",
+      "Verified using v3.2 scheme (APK Signature Scheme v3.2): false",
+      "Verified using v4 scheme (APK Signature Scheme v4): false",
+      "Verified for SourceStamp: false",
+      "Number of signers: 1",
+      "V3.0 Signer: certificate DN: CN=LLaVA Local QA, OU=Temporary UI Testing, O=Local Development",
+      "V3.0 Signer: certificate SHA-256 digest: d36aefc866ed4641edb5415eef6a2a3597b71f521ba62b14691da78b469b7651",
+      "V3.0 Signer: certificate SHA-1 digest: 5d3d55fb8417f4f4ec25569f4480316c826aca92",
+      "V3.0 Signer: certificate MD5 digest: 37a4d98393bef6002e712b3718454abe",
+      "V3.0 Signer: key algorithm: RSA",
+      "V3.0 Signer: key size (bits): 3072",
+      "V3.0 Signer: public key SHA-256 digest: a0c99cf2bee9b8e291d49a0b67a7df9ead049cf6431408736979b92f682310b8",
+      "V3.0 Signer: public key SHA-1 digest: 4af92796ddb1fc0a087a16344d5bf18cc07886ad",
+      "V3.0 Signer: public key MD5 digest: f9373e48d0140e925b42da3736cbd7ac"
+    ],
+    "zipAlignment16KiB": true,
+    "elfAlignment16KiB": true,
+    "nativeLibraryComparedToBuild": true,
+    "nativeLibraries": [
+      {
+        "path": "lib/arm64-v8a/libc++_shared.so",
+        "sha256": "cd61762848882a16c8244c964a6f396c0caa0b440588a210ce9cc4ab0e6d9f0c",
+        "sizeBytes": 1253544,
+        "elfLoadAlignments": [
+          16384,
+          16384,
+          16384,
+          16384
+        ],
+        "needed": [
+          "libc.so",
+          "libm.so",
+          "libdl.so"
+        ]
+      },
+      {
+        "path": "lib/arm64-v8a/libllava_chat_lib.so",
+        "sha256": "c1ace20629b5b9a4191d5dfd9d40c751905aee71c892f67b8fa0e494ab20ca75",
+        "sizeBytes": 10777368,
+        "elfLoadAlignments": [
+          16384,
+          16384,
+          16384,
+          16384
+        ],
+        "needed": [
+          "libllava_engine.so",
+          "libandroid.so",
+          "libdl.so",
+          "liblog.so",
+          "libm.so",
+          "libc.so"
+        ]
+      },
+      {
+        "path": "lib/arm64-v8a/libllava_engine.so",
+        "sha256": "4ddda648c4ff7d51f40ada79d8001496618ba11537f5d1c61ebad6dbb9fd5ad5",
+        "sizeBytes": 8037320,
+        "elfLoadAlignments": [
+          16384,
+          16384,
+          16384
+        ],
+        "needed": [
+          "libm.so",
+          "liblog.so",
+          "libc++_shared.so",
+          "libdl.so",
+          "libc.so"
+        ]
+      }
+    ],
+    "deviceValidation": "not performed by this verification script",
+    "build": {
+      "startedUtc": "2026-10-01T09:44:00.5061722Z",
+      "finishedUtc": "2026-10-01T09:45:17.4702422Z",
+      "rustProfile": "release",
+      "cargoJobs": 4,
+      "gradleWorkers": 2,
+      "gradleMaxHeapMiB": 2048,
+      "cargoLibrarySha256": "d5e7dbc3348aa55766215968e5bea18c85a51319e027673f17dd65cd372be7fc",
+      "packagedLibrarySha256": "c1ace20629b5b9a4191d5dfd9d40c751905aee71c892f67b8fa0e494ab20ca75",
+      "nativeLibraryMatchesCurrentBuild": true,
+      "deviceValidation": "not performed; no Android device available",
+      "executorchVersion": "1.5.1",
+      "executorchCommit": "3b60683923245cf472b7323426920e15623ba361"
+    }
+  },
+  "qwenCompactMemoryPolicy": {
+    "startAvailableMiB": 1536,
+    "stopBelowAvailableMiB": 512,
+    "previousStartMiB": 3072,
+    "previousStopMiB": 1024
+  },
+  "telemetry": {
+    "platform": "Android",
+    "currentMemory": "/proc/self/status VmRSS",
+    "peakMemory": "/proc/self/status VmHWM (process lifetime)",
+    "availableMemory": "/proc/meminfo MemAvailable",
+    "scope": "main process RSS, not application PSS or independent WebView renderer",
+    "pollAfterResponseMs": 500,
+    "nativeLogLimit": 64,
+    "chartLimit": 60,
+    "suspendedWhenPanelClosedOrDocumentHidden": true,
+    "perLayerEventsOnChatIpc": false,
+    "diagnosticsInChatIndexedDb": false,
+    "nativeEvents": [
+      "loading",
+      "loaded",
+      "restoring",
+      "computing",
+      "computed",
+      "retained",
+      "unloaded",
+      "context",
+      "progress",
+      "token"
+    ]
+  },
+  "checks": {
+    "tauriHostUnitTests": 6,
+    "frontendUnitTests": 9,
+    "browserE2E": 32,
+    "monitorE2EFinal": 3,
+    "shortViewport": [
+      360,
+      560
+    ],
+    "llavaTinyNativeTraceModes": [
+      "resident",
+      "compact",
+      "hybrid"
+    ],
+    "nativeLoadsReleasesBalanced": true,
+    "nativeRetainedHandlesReused": true,
+    "completedExecutionCounts": true,
+    "qwenFullMultimodalRegression": true,
+    "releaseSignatureAndAlignment": true,
+    "androidDevice": false,
+    "androidMemorySampling": false
+  },
+  "qwenHostRegression": {
+    "run_id": "20261001T093550083958Z-reference-595abe",
+    "status": "succeeded",
+    "code_version": {
+      "commit": "ec156831fc8c3c4be72c0a9861a5829dde5b30bf",
+      "dirty": true
+    },
+    "parameters": {
+      "stage": "mobile-rust",
+      "backend": "compact",
+      "model": "qwen"
+    },
+    "policy": {
+      "cpu_threads": 6,
+      "reserve_memory_gib": 3.0,
+      "max_start_cpu_percent": 75.0,
+      "block_heavy_while_training": false,
+      "allow_gpu": false,
+      "gpu_memory_limit_gib": 5.5,
+      "gpu_reserve_gib": 1.0,
+      "estimated_memory_gib": {
+        "prepare": 0.5,
+        "preprocess": 1.5,
+        "reference": 5.0,
+        "reference-int8": 11.0,
+        "reference-nf4": 9.5,
+        "export": 28.0,
+        "export-vision": 7.5,
+        "export-text": 7.0,
+        "infer-native": 9.5
+      },
+      "timeout_seconds": {
+        "prepare": 180,
+        "preprocess": 120,
+        "reference": 900,
+        "reference-int8": 900,
+        "reference-nf4": 900,
+        "export": 3600,
+        "export-vision": 900,
+        "export-text": 600,
+        "infer-native": 1800
+      }
+    },
+    "report_path": "E:\\Projects\\llava-mobile\\runs\\20261001T093550083958Z-reference-595abe\\run.json",
+    "peak_worker_rss_mib": 833.2421875,
+    "peak_job_committed_mib": 564.44140625,
+    "elapsed_seconds": 105.79699999978766,
+    "containment": {
+      "type": "windows_job_object",
+      "kill_on_close": true,
+      "process_tree_commit_limit_bytes": 14366560256
+    },
+    "nativeResults": [
+      {
+        "case": "math",
+        "result": {
+          "metrics": {
+            "backend": "compact",
+            "coldTtftMs": 6150.2756,
+            "decodeTokensPerSecond": 0.6093713761445975,
+            "finishReason": "eos",
+            "generatedTokenIds": [
+              20,
+              248046
+            ],
+            "generatedTokens": 2,
+            "historyTurnsUsed": 0,
+            "inputTokens": 34,
+            "modelFingerprint": "099de7a076afa3b38c9d0a6520d51e87676de1dfad90c7fa2aa6120d49f2740c",
+            "modelId": "Qwen/Qwen3.5-0.8B",
+            "prefillMs": 5672.4147,
+            "runtime": "executorch-1.5.1/3b60683923245cf472b7323426920e15623ba361",
+            "totalMs": 7791.0318,
+            "visionMs": 9.999999999999999e-05
+          },
+          "text": "5",
+          "type": "complete"
+        }
+      },
+      {
+        "case": "pier",
+        "result": {
+          "metrics": {
+            "backend": "compact",
+            "coldTtftMs": 20069.4202,
+            "decodeTokensPerSecond": 0.6197497721982945,
+            "finishReason": "length",
+            "generatedTokenIds": [
+              104749,
+              96543,
+              97022,
+              101108,
+              96887,
+              96467,
+              100574,
+              3709,
+              100049,
+              117201,
+              141147,
+              101304
+            ],
+            "generatedTokens": 12,
+            "historyTurnsUsed": 0,
+            "inputTokens": 139,
+            "modelFingerprint": "099de7a076afa3b38c9d0a6520d51e87676de1dfad90c7fa2aa6120d49f2740c",
+            "modelId": "Qwen/Qwen3.5-0.8B",
+            "prefillMs": 17984.1945,
+            "runtime": "executorch-1.5.1/3b60683923245cf472b7323426920e15623ba361",
+            "totalMs": 37818.236,
+            "visionMs": 1610.3551
+          },
+          "text": "这是一张宁静的湖景照片，一条长长的木制栈",
+          "type": "complete"
+        }
+      },
+      {
+        "case": "red",
+        "result": {
+          "metrics": {
+            "backend": "compact",
+            "coldTtftMs": 19640.695499999998,
+            "decodeTokensPerSecond": 0.6265164046428876,
+            "finishReason": "eos",
+            "generatedTokenIds": [
+              101698,
+              248046
+            ],
+            "generatedTokens": 2,
+            "historyTurnsUsed": 0,
+            "inputTokens": 136,
+            "modelFingerprint": "099de7a076afa3b38c9d0a6520d51e87676de1dfad90c7fa2aa6120d49f2740c",
+            "modelId": "Qwen/Qwen3.5-0.8B",
+            "prefillMs": 17601.825399999998,
+            "runtime": "executorch-1.5.1/3b60683923245cf472b7323426920e15623ba361",
+            "totalMs": 21236.541400000002,
+            "visionMs": 1574.0929
+          },
+          "text": "红色",
+          "type": "complete"
+        }
+      },
+      {
+        "case": "blue",
+        "result": {
+          "metrics": {
+            "backend": "compact",
+            "coldTtftMs": 23631.0082,
+            "decodeTokensPerSecond": 0.5513226229725111,
+            "finishReason": "eos",
+            "generatedTokenIds": [
+              104145,
+              248046
+            ],
+            "generatedTokens": 2,
+            "historyTurnsUsed": 0,
+            "inputTokens": 136,
+            "modelFingerprint": "099de7a076afa3b38c9d0a6520d51e87676de1dfad90c7fa2aa6120d49f2740c",
+            "modelId": "Qwen/Qwen3.5-0.8B",
+            "prefillMs": 21583.6319,
+            "runtime": "executorch-1.5.1/3b60683923245cf472b7323426920e15623ba361",
+            "totalMs": 25444.5455,
+            "visionMs": 1584.9892
+          },
+          "text": "蓝色",
+          "type": "complete"
+        }
+      },
+      {
+        "backend": "compact",
+        "cancelAndRestart": true,
+        "cases": 4,
+        "passed": true,
+        "preprocessing": true
+      }
+    ]
+  },
+  "uiScreenshot": {
+    "path": "docs/ui-screenshots/runtime-monitor-0.6.png",
+    "source": "Playwright Android IPC mock; layout only, not device measurements"
+  },
+  "logs": [
+    ".dev/telemetry-unit-final.log",
+    ".dev/telemetry-native-build-final.log",
+    ".dev/android-0.6-build-final.log"
+  ],
+  "reference": {
+    "title": "The Linux Kernel: The /proc Filesystem",
+    "url": "https://docs.kernel.org/filesystems/proc.html",
+    "accessDate": "2026-10-01"
+  },
+  "limits": [
+    "No Android device available.",
+    "RSS is asynchronously accounted; 500ms sampling is not an exact instantaneous peak profiler.",
+    "Loaded handle does not mean all mapped pages reside in RAM.",
+    "Visual PTE reports as one component; no invented internal vision layer progress.",
+    "Desktop Python backend does not expose this panel.",
+    "Native checkpoints cannot interrupt a running kernel."
+  ],
+  "sourceSha256": {
+    "crates/mobile-core/src/engine.rs": "b040ef4f7b51a961f0f00f5728f92060c302b32b392a55b920b52073e667dc32",
+    "crates/mobile-core/src/bin/native_verify.rs": "22ec61d30cdf3c02d3225d992f756be0dbbd3b2448943ef92813a207c0b5f5bf",
+    "apps/chat/src-tauri/src/telemetry.rs": "aee17e88ced933d1227a30f504b8967f541c30d704724c96847984f625a6ca4a",
+    "apps/chat/src-tauri/src/mobile.rs": "52654ba499011b6aa47cf0ce64e8681593fadf24e7a752d7a3c68cba45ce92f0",
+    "apps/chat/src-tauri/src/inference.rs": "70a0753480057ce9a978c3093fafb60a4acfe90d7398fbdcbb90023a1592ebea",
+    "apps/chat/src-tauri/src/lib.rs": "dc96b8f6404a8040237ebb59b9184b56f5527019129703c0098d052580af2037",
+    "apps/chat/src/inference.ts": "cdbe95ad1131e3284b117b0b9144d3def4cb9e0ac60d7141a5c1bafd270e2254",
+    "apps/chat/src/components/RuntimeMonitor.tsx": "c1b175d5c63c99dff5192af6cef5ea9450515054b6f55b47b4cf39a89c29e70f",
+    "apps/chat/src/App.tsx": "f14afce2577341321197c1f8984d3335440382f39602d8a06acb299026a4aa8b",
+    "apps/chat/tests/runtime-monitor.spec.ts": "af2996b051231fae2ad4fe3ad941078ab1f2fd64affb1915e9ff44e8c6017d43"
+  }
+}

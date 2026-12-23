@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "LLaVA QA",
+  "identifier": "dev.llava.localchat.qa",
+  "bundle": {
+    "targets": "all",
+    "android": {
+      "minSdkVersion": 24,
+      "debugApplicationIdSuffix": ".debug"
+    }
+  }
+}

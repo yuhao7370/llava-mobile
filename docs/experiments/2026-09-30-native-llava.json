@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "scope": "Windows ExecuTorch CPU multimodal smoke tests, with Python preprocessing and orchestration",
+  "image_source": "https://llava-vl.github.io/static/images/view.jpg",
+  "text_build_id": "0f3bb08bb85fa8c52c8369d7b852b926cc8337e181fc45774856fdfb7126ff74",
+  "text_artifact_bytes": 6226271488,
+  "vision_artifact_bytes": 1256249216,
+  "combined_pte_bytes": 7482520704,
+  "quality_check": {
+    "method": "Assistant visual inspection of the saved 336x336 canonical image",
+    "observed_content": [
+      "wooden pier",
+      "lake",
+      "forest",
+      "distant mountains"
+    ],
+    "caption_matches_visible_main_subjects": true,
+    "limitations": "One image; no formal accuracy, image ablation, mobile validation or comparison to a full unquantized baseline",
+    "material_answer_matches_visible_wooden_planks": true,
+    "independent_process_runs": 2,
+    "unique_images": 1,
+    "distinct_questions": 2,
+    "same_process_session_reset_tested": false
+  },
+  "tests": {
+    "passed": 82,
+    "warnings": 12,
+    "seconds": 77.02
+  },
+  "runs": [
+    {
+      "schema_version": 1,
+      "run_id": "20260930T023312878320Z-infer-native-2937a5",
+      "kind": "infer-native",
+      "code_version": {
+        "commit": "d4af82e4350049646c404b10c55dc7400627f90c",
+        "dirty": true
+      },
+      "supervisor_pid": 62600,
+      "supervisor_creation_time": 1790735592.6100664,
+      "created_at": "2026-09-30T02:33:13.447856+00:00",
+      "parameters": {
+        "prompt": "Describe the image in one short sentence.",
+        "max_new_tokens": 40,
+        "context_length": 768,
+        "check_export_adapter": false,
+        "precision": "fp16",
+        "vision_precision": "fp32",
+        "component": "all",
+        "text_bundle": null,
+        "float_down_projection": false,
+        "float_attention_output": false,
+        "image_path": "E:\\Projects\\llava-mobile\\.cache\\runtime\\fixtures\\view.jpg"
+      },
+      "policy": {
+        "cpu_threads": 6,
+        "reserve_memory_gib": 3.0,
+        "max_start_cpu_percent": 75.0,
+        "block_heavy_while_training": true,
+        "allow_gpu": true,
+        "gpu_memory_limit_gib": 5.5,
+        "gpu_reserve_gib": 1.0,
+        "estimated_memory_gib": {
+          "prepare": 0.5,
+          "preprocess": 1.5,
+          "reference": 16.0,
+          "reference-int8": 11.0,
+          "reference-nf4": 9.5,
+          "export": 28.0,
+          "export-vision": 7.5,
+          "export-text": 7.0,
+          "infer-native": 9.5
+        },
+        "timeout_seconds": {
+          "prepare": 180,
+          "preprocess": 120,
+          "reference": 900,
+          "reference-int8": 900,
+          "reference-nf4": 900,
+          "export": 3600,
+          "export-vision": 900,
+          "export-text": 600,
+          "infer-native": 1800
+        }
+      },
+      "preflight": {
+        "available_memory_gib": 14.03021240234375,
+        "cpu_percent": 8.3,
+        "training_status": "completed",
+        "training_pid": 51272,
+        "training_global_step": 1083784,
+        "observation_error": null,
+        "gpu_available_memory_gib": 6.8974609375,
+        "gpu_total_memory_gib": 8.0,
+        "gpu_name": "NVIDIA GeForce RTX 3070"
+      },
+      "decision": {
+        "allowed": true,
+        "reasons": [],
+        "required_available_gib": 12.5
+      },
+      "status": "succeeded",
+      "worker_pid": 33008,
+      "result": {
+        "worker_status": "succeeded",
+        "limits": {
+          "pid": 24200,
+          "priority": 16384,
+          "affinity": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        "mode": "infer-native",
+        "backend": "executorch_xnnpack_cpu",
+        "model_id": "llava-hf/llava-1.5-7b-hf",
+        "recipe_revision": "a272c74b2481d8aff3aa6fc2c4bf891fe57334fb",
+        "text_build_id": "0f3bb08bb85fa8c52c8369d7b852b926cc8337e181fc45774856fdfb7126ff74",
+        "vision_sha256": "ca6e952533fb32f33a07d9b5ce67e652b7f80e9e9ece2011750f0fac8d1eb089",
+        "vision_precision": "float32",
+        "text_quantization": "8da4w/bf16 with explicit FP32 projection overrides",
+        "precision_overrides": {
+          "layer-16": "8da4w-group128-bf16-scales; feed_forward.w2 FP32",
+          "layer-18": "8da4w-group128-bf16-scales; feed_forward.w2 FP32",
+          "layer-19": "8da4w-group128-bf16-scales; feed_forward.w2 FP32",
+          "layer-21": "8da4w-group128-bf16-scales; feed_forward.w2 FP32; attention.wo FP32",
+          "layer-22": "8da4w-group128-bf16-scales; feed_forward.w2 FP32",
+          "layer-25": "8da4w-group128-bf16-scales; feed_forward.w2 FP32; attention.wo FP32",
+          "layer-26": "8da4w-group128-bf16-scales; feed_forward.w2 FP32",
+          "layer-27": "8da4w-group128-bf16-scales; feed_forward.w2 FP32",
+          "layer-28": "8da4w-group128-bf16-scales; feed_forward.w2 FP32",
+          "layer-29": "8da4w-group128-bf16-scales; feed_forward.w2 FP32",
+          "layer-31": "8da4w-group128-bf16-scales; feed_forward.w2 FP32"
+        },
+        "answer": "A pier overlooking a lake with mountains in the background.",
+        "generated_token_ids": [
+          319,
+          9307,
+          975,
+          23261,
+          263,
+          19437,
+          411,
+          19223,
+          297,
+          278,
+          3239,
+          29889,
+          2
+        ],
+        "input_tokens": 626,
+        "generated_tokens_including_eos": 13,
+        "cold_ttft_ms": 106928.347799927,
+        "cold_ttft_scope": "native run entry through first token: torch/runtime imports, preprocessing, hashes, loads, vision and text prefill; excludes supervisor, preflight and process startup",
+        "vision_load_ms": 916.7830001097172,
+        "vision_execute_ms": 2177.242500009015,
+        "text_load_and_verify_ms": 25045.46930012293,
+        "text_prefill_ms": 66275.91590001248,
+        "text_generation_ms": 78626.6422001645,
+        "decode_tokens_per_second": 0.9723006690922947,
+        "image_sha256": "d092764cc9f21b9bc535ff5284b5add4d8256148bab1bc2f5b5ab3fd32759a36",
+        "component_manifest": "E:\\Projects\\llava-mobile\\models\\bundles\\text-mixed-0f3bb08bb85fa8c5\\manifest.json",
+        "mobile_device_verified": false
+      },
+      "peak_worker_rss_mib": 8125.01171875,
+      "peak_job_committed_mib": 8248.26171875,
+      "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20260930T023312878320Z-infer-native-2937a5\\run.json",
+      "containment": {
+        "type": "windows_job_object",
+        "kill_on_close": true,
+        "process_tree_commit_limit_bytes": 11843600384
+      },
+      "worker_exit_code": 0,
+      "elapsed_seconds": 122.20299999997951
+    },
+    {
+      "schema_version": 1,
+      "run_id": "20260930T023622758535Z-infer-native-752d0d",
+      "kind": "infer-native",
+      "code_version": {
+        "commit": "d4af82e4350049646c404b10c55dc7400627f90c",
+        "dirty": true
+      },
+      "supervisor_pid": 22984,
+      "supervisor_creation_time": 1790735782.4849749,
+      "created_at": "2026-09-30T02:36:23.351704+00:00",
+      "parameters": {
+        "prompt": "What material is the pier made of? Answer briefly.",
+        "max_new_tokens": 40,
+        "context_length": 768,
+        "check_export_adapter": false,
+        "precision": "fp16",
+        "vision_precision": "fp32",
+        "component": "all",
+        "text_bundle": null,
+        "float_down_projection": false,
+        "float_attention_output": false,
+        "image_path": "E:\\Projects\\llava-mobile\\.cache\\runtime\\fixtures\\view.jpg"
+      },
+      "policy": {
+        "cpu_threads": 6,
+        "reserve_memory_gib": 3.0,
+        "max_start_cpu_percent": 75.0,
+        "block_heavy_while_training": true,
+        "allow_gpu": true,
+        "gpu_memory_limit_gib": 5.5,
+        "gpu_reserve_gib": 1.0,
+        "estimated_memory_gib": {
+          "prepare": 0.5,
+          "preprocess": 1.5,
+          "reference": 16.0,
+          "reference-int8": 11.0,
+          "reference-nf4": 9.5,
+          "export": 28.0,
+          "export-vision": 7.5,
+          "export-text": 7.0,
+          "infer-native": 9.5
+        },
+        "timeout_seconds": {
+          "prepare": 180,
+          "preprocess": 120,
+          "reference": 900,
+          "reference-int8": 900,
+          "reference-nf4": 900,
+          "export": 3600,
+          "export-vision": 900,
+          "export-text": 600,
+          "infer-native": 1800
+        }
+      },
+      "preflight": {
+        "available_memory_gib": 14.095390319824219,
+        "cpu_percent": 11.6,
+        "training_status": "completed",
+        "training_pid": 51272,
+        "training_global_step": 1083784,
+        "observation_error": null,
+        "gpu_available_memory_gib": 6.8974609375,
+        "gpu_total_memory_gib": 8.0,
+        "gpu_name": "NVIDIA GeForce RTX 3070"
+      },
+      "decision": {
+        "allowed": true,
+        "reasons": [],
+        "required_available_gib": 12.5
+      },
+      "status": "succeeded",
+      "worker_pid": 9992,
+      "result": {
+        "worker_status": "succeeded",
+        "limits": {
+          "pid": 27620,
+          "priority": 16384,
+          "affinity": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        "mode": "infer-native",
+        "backend": "executorch_xnnpack_cpu",
+        "model_id": "llava-hf/llava-1.5-7b-hf",
+        "recipe_revision": "a272c74b2481d8aff3aa6fc2c4bf891fe57334fb",
+        "text_build_id": "0f3bb08bb85fa8c52c8369d7b852b926cc8337e181fc45774856fdfb7126ff74",
+        "vision_sha256": "ca6e952533fb32f33a07d9b5ce67e652b7f80e9e9ece2011750f0fac8d1eb089",
+        "vision_precision": "float32",
+        "text_quantization": "8da4w/bf16 with explicit FP32 projection overrides",
+        "precision_overrides": {
+          "layer-16": "8da4w-group128-bf16-scales; feed_forward.w2 FP32",
+          "layer-18": "8da4w-group128-bf16-scales; feed_forward.w2 FP32",
+          "layer-19": "8da4w-group128-bf16-scales; feed_forward.w2 FP32",
+          "layer-21": "8da4w-group128-bf16-scales; feed_forward.w2 FP32; attention.wo FP32",
+          "layer-22": "8da4w-group128-bf16-scales; feed_forward.w2 FP32",
+          "layer-25": "8da4w-group128-bf16-scales; feed_forward.w2 FP32; attention.wo FP32",
+          "layer-26": "8da4w-group128-bf16-scales; feed_forward.w2 FP32",
+          "layer-27": "8da4w-group128-bf16-scales; feed_forward.w2 FP32",
+          "layer-28": "8da4w-group128-bf16-scales; feed_forward.w2 FP32",
+          "layer-29": "8da4w-group128-bf16-scales; feed_forward.w2 FP32",
+          "layer-31": "8da4w-group128-bf16-scales; feed_forward.w2 FP32"
+        },
+        "answer": "Wood",
+        "generated_token_ids": [
+          10180,
+          2
+        ],
+        "input_tokens": 628,
+        "generated_tokens_including_eos": 2,
+        "cold_ttft_ms": 108774.53280007467,
+        "cold_ttft_scope": "native run entry through first token: torch/runtime imports, preprocessing, hashes, loads, vision and text prefill; excludes supervisor, preflight and process startup",
+        "vision_load_ms": 857.8256000764668,
+        "vision_execute_ms": 2492.1901000197977,
+        "text_load_and_verify_ms": 24753.26559995301,
+        "text_prefill_ms": 66763.80610000342,
+        "text_generation_ms": 67821.22720009647,
+        "decode_tokens_per_second": 0.953885092998074,
+        "image_sha256": "d092764cc9f21b9bc535ff5284b5add4d8256148bab1bc2f5b5ab3fd32759a36",
+        "component_manifest": "E:\\Projects\\llava-mobile\\models\\bundles\\text-mixed-0f3bb08bb85fa8c5\\manifest.json",
+        "mobile_device_verified": false
+      },
+      "peak_worker_rss_mib": 8124.41796875,
+      "peak_job_committed_mib": 8250.82421875,
+      "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20260930T023622758535Z-infer-native-752d0d\\run.json",
+      "containment": {
+        "type": "windows_job_object",
+        "kill_on_close": true,
+        "process_tree_commit_limit_bytes": 11913584640
+      },
+      "worker_exit_code": 0,
+      "elapsed_seconds": 112.42200000002049
+    }
+  ]
+}

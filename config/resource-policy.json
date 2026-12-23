@@ -1,0 +1,31 @@
+{
+  "cpu_threads": 6,
+  "reserve_memory_gib": 3.0,
+  "max_start_cpu_percent": 75.0,
+  "block_heavy_while_training": true,
+  "allow_gpu": true,
+  "gpu_memory_limit_gib": 5.5,
+  "gpu_reserve_gib": 1.0,
+  "estimated_memory_gib": {
+    "prepare": 0.5,
+    "preprocess": 1.5,
+    "reference": 16.0,
+    "reference-int8": 11.0,
+    "reference-nf4": 9.5,
+    "export": 28.0,
+    "export-vision": 7.5,
+    "export-text": 7.0,
+    "infer-native": 9.5
+  },
+  "timeout_seconds": {
+    "prepare": 180,
+    "preprocess": 120,
+    "reference": 900,
+    "reference-int8": 900,
+    "reference-nf4": 900,
+    "export": 3600,
+    "export-vision": 900,
+    "export-text": 600,
+    "infer-native": 1800
+  }
+}

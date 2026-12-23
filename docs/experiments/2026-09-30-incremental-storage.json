@@ -1,0 +1,217 @@
+{
+  "version": "0.3.3",
+  "recordedAtUtc": "2026-09-30T14:06:38.2661374Z",
+  "sourceBase": "7bf9a75b816559f52f1a463ebc297c75723eff13",
+  "testedWithUncommittedChanges": true,
+  "purpose": "Incremental checkpoint storage without repeated image serialization",
+  "sourceSha256": {
+    "apps/chat/src/storage.ts": "5e07f2d0433e7d82941d9bbf717c625dbdd7644358248c4717a8c03788fcb3a3",
+    "apps/chat/src/App.tsx": "b2b22a36736e1632caace7c8da6adb294922fe49b26e35cf1f3245d571c4e043",
+    "apps/chat/tests/storage.spec.ts": "fab68a9e2ae755c9a6cfb41a0d6c9f9488e4c1cfee5bcb610246e2c72df14b5a",
+    "apps/chat/tests/helpers/history.mjs": "c9399ed91767a3fad0ae1a69c14f3036656bd931f757211bc39805eafb81a51a",
+    "apps/chat/tests/helpers/storage.html": "e3f9010c1d855e819aeac5ff9a080c90078e99ac6d1850ee299a000c5b266797",
+    "apps/chat/scripts/benchmark-storage.mjs": "bc4b17999699c26f05d3102f2504a897359d1aa1395510a086cf54da9fce83aa"
+  },
+  "tests": {
+    "unit": 9,
+    "browserE2E": 26,
+    "browserE2ESeconds": 42.8,
+    "newStorageCases": 8,
+    "typescriptAndVite": "passed",
+    "migrationRollbackRetry": "passed",
+    "blockedUpgradeAndUiRecovery": "passed"
+  },
+  "benchmark": {
+    "before": {
+      "timestamp": "2026-09-30T13:27:56.198Z",
+      "browser": "152.0.7977.83",
+      "scope": "Isolated browser storage, 64 photo conversations, 12 one-draft updates. Image characters count submitted payload, not physical disk bytes. Save duration includes instrumentation and transaction completion; put time measures only synchronous native put.",
+      "sessions": 64,
+      "saves": 12,
+      "imageDataUrlCharacters": 170246,
+      "writes": 12,
+      "stores": {
+        "state": 12
+      },
+      "imageCharactersSubmitted": 130748928,
+      "synchronousPutMs": 139.00000023841858,
+      "medianSaveMs": 22.5,
+      "totalSaveMs": 277.7000002861023,
+      "samplesMs": [
+        24.90000009536743,
+        24.40000009536743,
+        21.700000047683716,
+        23.600000143051147,
+        22.09999990463257,
+        22.5,
+        25.700000047683716,
+        21.90000009536743,
+        21.59999990463257,
+        25.799999952316284,
+        21.600000143051147,
+        21.899999856948853
+      ]
+    },
+    "after": {
+      "timestamp": "2026-09-30T13:36:28.671Z",
+      "browser": "152.0.7977.83",
+      "scope": "Isolated browser storage, 64 photo conversations, 12 one-draft updates. Image characters count submitted payload, not physical disk bytes. Save duration includes instrumentation and transaction completion; put time measures only synchronous native put.",
+      "sessions": 64,
+      "saves": 12,
+      "imageDataUrlCharacters": 170246,
+      "writes": 24,
+      "stores": {
+        "sessions": 12,
+        "state": 12
+      },
+      "imageCharactersSubmitted": 0,
+      "synchronousPutMs": 0.09999990463256836,
+      "medianSaveMs": 0.40000009536743164,
+      "totalSaveMs": 5,
+      "samplesMs": [
+        0.7000000476837158,
+        0.2999999523162842,
+        0.40000009536743164,
+        0.2999999523162842,
+        0.40000009536743164,
+        0.39999985694885254,
+        0.5,
+        0.40000009536743164,
+        0.40000009536743164,
+        0.39999985694885254,
+        0.5,
+        0.2999999523162842
+      ]
+    }
+  },
+  "persistence": {
+    "databaseVersion": 2,
+    "inMemorySchema": 1,
+    "stores": [
+      "state",
+      "sessions",
+      "messages",
+      "images"
+    ],
+    "atomicMigrationOnFirstSuccessfulSave": true,
+    "queuedOpenTimeoutMs": 4000,
+    "concurrentWriterSemantics": "last full snapshot wins on revision conflict; not an edit merge",
+    "legacyClientCanReadNewFormat": false
+  },
+  "desktopUi": {
+    "status": "passed",
+    "binary": "E:/Projects/llava-mobile/dist/chat-ui/llava-chat.exe",
+    "binarySha256": "3746f15535525611342d30fb96cb3feea3edb3ce9033c79e186e4bdeae00aa11",
+    "origin": "http://tauri.localhost",
+    "identifier": "dev.llava.localchat",
+    "nativeInfo": {
+      "version": "0.3.3",
+      "platform": "windows",
+      "dataDirectory": "E:\\Projects\\llava-mobile\\.dev\\native-ui-check\\1790776901394\\data",
+      "mode": "ui-preview"
+    },
+    "checks": [
+      "embedded assets without Vite",
+      "native Rust command",
+      "image upload",
+      "send and cancel",
+      "reload persistence",
+      "Markdown export",
+      "theme",
+      "430px phone preview and keyboard"
+    ],
+    "timestamp": "2026-09-30T14:01:44.667Z",
+    "evidence": "E:\\Projects\\llava-mobile\\.dev\\native-ui-check\\1790776901394"
+  },
+  "android": {
+    "verifiedAtUtc": "2026-09-30T14:00:23.7317503Z",
+    "apk": "E:\\Projects\\llava-mobile\\dist\\android\\llava-chat-0.3.3-qa-arm64-release.apk",
+    "sha256": "bac616ba9d5847f905f405c6885146b3e63dbf1049f5729ad51fbcdfec68b741",
+    "sizeBytes": 7993605,
+    "applicationId": "dev.llava.localchat.qa",
+    "applicationLabel": "LLaVA QA",
+    "versionName": "0.3.3",
+    "versionCode": 3003,
+    "buildType": "release",
+    "debuggable": false,
+    "purpose": "ui-interaction-preview",
+    "mobileInference": false,
+    "abi": [
+      "arm64-v8a"
+    ],
+    "signatureVerified": true,
+    "certificate": {
+      "purpose": "Temporary local UI and interaction QA; not a production signing identity",
+      "applicationId": "dev.llava.localchat.qa",
+      "alias": "llava-qa",
+      "subject": "CN=LLaVA Local QA, OU=Temporary UI Testing, O=Local Development",
+      "sha256": "d36aefc866ed4641edb5415eef6a2a3597b71f521ba62b14691da78b469b7651",
+      "notBeforeUtc": "2026-09-30T06:59:18Z",
+      "notAfterUtc": "2026-12-29T06:59:18Z",
+      "keyAlgorithm": "RSA",
+      "keySize": 3072,
+      "passwordProtection": "Windows DPAPI CurrentUser; same Windows account and machine required"
+    },
+    "signatureDetails": [
+      "Verifies",
+      "Verified using v1 scheme (JAR signing): false",
+      "Verified using v2 scheme (APK Signature Scheme v2): true",
+      "Verified using v3 scheme (APK Signature Scheme v3): true",
+      "Verified using v3.1 scheme (APK Signature Scheme v3.1): false",
+      "Verified using v3.2 scheme (APK Signature Scheme v3.2): false",
+      "Verified using v4 scheme (APK Signature Scheme v4): false",
+      "Verified for SourceStamp: false",
+      "Number of signers: 1",
+      "V3.0 Signer: certificate DN: CN=LLaVA Local QA, OU=Temporary UI Testing, O=Local Development",
+      "V3.0 Signer: certificate SHA-256 digest: d36aefc866ed4641edb5415eef6a2a3597b71f521ba62b14691da78b469b7651",
+      "V3.0 Signer: certificate SHA-1 digest: 5d3d55fb8417f4f4ec25569f4480316c826aca92",
+      "V3.0 Signer: certificate MD5 digest: 37a4d98393bef6002e712b3718454abe",
+      "V3.0 Signer: key algorithm: RSA",
+      "V3.0 Signer: key size (bits): 3072",
+      "V3.0 Signer: public key SHA-256 digest: a0c99cf2bee9b8e291d49a0b67a7df9ead049cf6431408736979b92f682310b8",
+      "V3.0 Signer: public key SHA-1 digest: 4af92796ddb1fc0a087a16344d5bf18cc07886ad",
+      "V3.0 Signer: public key MD5 digest: f9373e48d0140e925b42da3736cbd7ac"
+    ],
+    "zipAlignment16KiB": true,
+    "elfAlignment16KiB": true,
+    "nativeLibraryComparedToBuild": true,
+    "nativeLibraries": [
+      {
+        "path": "lib/arm64-v8a/libllava_chat_lib.so",
+        "sha256": "094eb61aa0aeeb1176c9c70f74a650b397358d6e9fda60b0cb7a9e198b968cc4",
+        "sizeBytes": 6314104,
+        "elfLoadAlignments": [
+          16384,
+          16384,
+          16384,
+          16384
+        ]
+      }
+    ],
+    "deviceValidation": "not performed by this verification script",
+    "build": {
+      "startedUtc": "2026-09-30T13:58:37.6651858Z",
+      "finishedUtc": "2026-09-30T14:00:23.8181663Z",
+      "rustProfile": "release",
+      "cargoJobs": 4,
+      "gradleWorkers": 2,
+      "gradleMaxHeapMiB": 2048,
+      "cargoLibrarySha256": "b87080e2c234c2752ff5ee14018861fdaa30fffd8070d468b26ee7eeb6132c5c",
+      "packagedLibrarySha256": "094eb61aa0aeeb1176c9c70f74a650b397358d6e9fda60b0cb7a9e198b968cc4",
+      "nativeLibraryMatchesCurrentBuild": true,
+      "deviceValidation": "not performed; no device required for this build"
+    }
+  },
+  "qaUpgradeCertificateMatchesPrevious": true,
+  "adb": {
+    "checkedAtUtc": "2026-09-30T14:01:40.3337835Z",
+    "connectedAuthorizedDevices": 0,
+    "otherListedDevices": 0
+  },
+  "limitations": [
+    "Single isolated Chrome storage benchmark; not phone latency/FPS or physical disk byte measurements.",
+    "Initial load still reads history records; this iteration optimizes subsequent checkpoints.",
+    "No connected Android device or emulator; Android runtime migration unverified on-device.",
+    "No real 7B inference run in this UI persistence iteration."
+  ]
+}

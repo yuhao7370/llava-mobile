@@ -1,0 +1,2258 @@
+{
+  "scope": "Native versus quantized eager on fixed random component probes; not task accuracy",
+  "hypothesis": "Small floating point differences cross dynamic activation rounding boundaries and compound across attention output and MLP projections",
+  "intervention": "Preserve feed_forward.w2 and attention.wo in FP32 for layer-21; keep the 1e-3 relative L2 gate",
+  "scripts": {
+    "scripts\\diagnose_projection.py": "5a913a0e100f8f08809baef52ab29fd4315687e5f8b435b8dfb86ccad706ad15",
+    "scripts\\diagnose_block.py": "024613bf0885c6d3053450f5628c142d18389bc31568981474ae49f0baba9d17"
+  },
+  "runs": [
+    {
+      "schema_version": 1,
+      "run_id": "20260930T015727946005Z-export-text-6618db",
+      "kind": "export-text",
+      "code_version": {
+        "commit": "a8604a6c7675ee8313d4c01674390bf0f3243ae1",
+        "dirty": true
+      },
+      "supervisor_pid": 60936,
+      "supervisor_creation_time": 1790733056.4757533,
+      "created_at": "2026-09-30T01:57:28.499158+00:00",
+      "parameters": {
+        "prompt": "Describe the image in one short sentence.",
+        "max_new_tokens": 32,
+        "context_length": 768,
+        "check_export_adapter": false,
+        "precision": "fp16",
+        "vision_precision": "fp32",
+        "component": "layer-21",
+        "text_bundle": null,
+        "float_down_projection": false,
+        "image_path": null
+      },
+      "policy": {
+        "cpu_threads": 6,
+        "reserve_memory_gib": 3.0,
+        "max_start_cpu_percent": 75.0,
+        "block_heavy_while_training": true,
+        "allow_gpu": true,
+        "gpu_memory_limit_gib": 5.5,
+        "gpu_reserve_gib": 1.0,
+        "estimated_memory_gib": {
+          "prepare": 0.5,
+          "preprocess": 1.5,
+          "reference": 16.0,
+          "reference-int8": 11.0,
+          "reference-nf4": 9.5,
+          "export": 28.0,
+          "export-vision": 7.5,
+          "export-text": 7.0,
+          "infer-native": 9.5
+        },
+        "timeout_seconds": {
+          "prepare": 180,
+          "preprocess": 120,
+          "reference": 900,
+          "reference-int8": 900,
+          "reference-nf4": 900,
+          "export": 3600,
+          "export-vision": 900,
+          "export-text": 600,
+          "infer-native": 1800
+        }
+      },
+      "preflight": {
+        "available_memory_gib": 13.756336212158203,
+        "cpu_percent": 10.6,
+        "training_status": "completed",
+        "training_pid": 51272,
+        "training_global_step": 1083784,
+        "observation_error": null,
+        "gpu_available_memory_gib": 6.8974609375,
+        "gpu_total_memory_gib": 8.0,
+        "gpu_name": "NVIDIA GeForce RTX 3070"
+      },
+      "decision": {
+        "allowed": true,
+        "reasons": [],
+        "required_available_gib": 10.0
+      },
+      "status": "failed",
+      "worker_pid": 61796,
+      "result": null,
+      "peak_worker_rss_mib": 1449.765625,
+      "peak_job_committed_mib": 6118.515625,
+      "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20260930T015727946005Z-export-text-6618db\\run.json",
+      "containment": {
+        "type": "windows_job_object",
+        "kill_on_close": true,
+        "process_tree_commit_limit_bytes": 11549528064
+      },
+      "worker_exit_code": 1,
+      "error_code": "worker_failed",
+      "elapsed_seconds": 44.95299999997951,
+      "comparisons": {
+        "layer-21.comparison.json": [
+          {
+            "max_absolute_error": 0.022943735122680664,
+            "relative_l2": 0.003296012404623085,
+            "sqnr_db": 49.6402232498794,
+            "exact_match": false,
+            "pointwise_exceedances": 6005
+          },
+          {
+            "max_absolute_error": 0.01638588309288025,
+            "relative_l2": 0.004335041493033579,
+            "sqnr_db": 47.26013482599634,
+            "exact_match": false,
+            "pointwise_exceedances": 2237
+          },
+          {
+            "max_absolute_error": 0.015949249267578125,
+            "relative_l2": 0.0035495991651090073,
+            "sqnr_db": 48.99641372881287,
+            "exact_match": false,
+            "pointwise_exceedances": 1916
+          },
+          {
+            "max_absolute_error": 0.022943735122680664,
+            "relative_l2": 0.003296012404623085,
+            "sqnr_db": 49.6402232498794,
+            "exact_match": false,
+            "pointwise_exceedances": 6005
+          },
+          {
+            "max_absolute_error": 0.01638588309288025,
+            "relative_l2": 0.004335041493033579,
+            "sqnr_db": 47.26013482599634,
+            "exact_match": false,
+            "pointwise_exceedances": 2237
+          },
+          {
+            "max_absolute_error": 0.006864726543426514,
+            "relative_l2": 0.00033477154322857045,
+            "sqnr_db": 69.5050293136982,
+            "exact_match": false,
+            "pointwise_exceedances": 726
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": 1,
+      "run_id": "20260930T015812908976Z-export-text-17619c",
+      "kind": "export-text",
+      "code_version": {
+        "commit": "a8604a6c7675ee8313d4c01674390bf0f3243ae1",
+        "dirty": true
+      },
+      "supervisor_pid": 60936,
+      "supervisor_creation_time": 1790733056.4757533,
+      "created_at": "2026-09-30T01:58:13.447859+00:00",
+      "parameters": {
+        "prompt": "Describe the image in one short sentence.",
+        "max_new_tokens": 32,
+        "context_length": 768,
+        "check_export_adapter": false,
+        "precision": "fp16",
+        "vision_precision": "fp32",
+        "component": "layer-21",
+        "text_bundle": null,
+        "float_down_projection": true,
+        "image_path": null
+      },
+      "policy": {
+        "cpu_threads": 6,
+        "reserve_memory_gib": 3.0,
+        "max_start_cpu_percent": 75.0,
+        "block_heavy_while_training": true,
+        "allow_gpu": true,
+        "gpu_memory_limit_gib": 5.5,
+        "gpu_reserve_gib": 1.0,
+        "estimated_memory_gib": {
+          "prepare": 0.5,
+          "preprocess": 1.5,
+          "reference": 16.0,
+          "reference-int8": 11.0,
+          "reference-nf4": 9.5,
+          "export": 28.0,
+          "export-vision": 7.5,
+          "export-text": 7.0,
+          "infer-native": 9.5
+        },
+        "timeout_seconds": {
+          "prepare": 180,
+          "preprocess": 120,
+          "reference": 900,
+          "reference-int8": 900,
+          "reference-nf4": 900,
+          "export": 3600,
+          "export-vision": 900,
+          "export-text": 600,
+          "infer-native": 1800
+        }
+      },
+      "preflight": {
+        "available_memory_gib": 13.837230682373047,
+        "cpu_percent": 11.5,
+        "training_status": "completed",
+        "training_pid": 51272,
+        "training_global_step": 1083784,
+        "observation_error": null,
+        "gpu_available_memory_gib": 6.8974609375,
+        "gpu_total_memory_gib": 8.0,
+        "gpu_name": "NVIDIA GeForce RTX 3070"
+      },
+      "decision": {
+        "allowed": true,
+        "reasons": [],
+        "required_available_gib": 10.0
+      },
+      "status": "failed",
+      "worker_pid": 22276,
+      "result": null,
+      "peak_worker_rss_mib": 1923.4375,
+      "peak_job_committed_mib": 6119.75390625,
+      "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20260930T015812908976Z-export-text-17619c\\run.json",
+      "containment": {
+        "type": "windows_job_object",
+        "kill_on_close": true,
+        "process_tree_commit_limit_bytes": 11636387840
+      },
+      "worker_exit_code": 1,
+      "error_code": "worker_failed",
+      "elapsed_seconds": 43.42200000002049,
+      "comparisons": {
+        "layer-21.comparison.json": [
+          {
+            "max_absolute_error": 0.008646681904792786,
+            "relative_l2": 0.001217671436319678,
+            "sqnr_db": 58.289397627216076,
+            "exact_match": false,
+            "pointwise_exceedances": 1159
+          },
+          {
+            "max_absolute_error": 0.00552455335855484,
+            "relative_l2": 0.0013858384158333308,
+            "sqnr_db": 57.1657480813945,
+            "exact_match": false,
+            "pointwise_exceedances": 313
+          },
+          {
+            "max_absolute_error": 0.005244135856628418,
+            "relative_l2": 0.00132947122300987,
+            "sqnr_db": 57.52642117452007,
+            "exact_match": false,
+            "pointwise_exceedances": 258
+          },
+          {
+            "max_absolute_error": 0.008646681904792786,
+            "relative_l2": 0.001217671436319678,
+            "sqnr_db": 58.289397627216076,
+            "exact_match": false,
+            "pointwise_exceedances": 1159
+          },
+          {
+            "max_absolute_error": 0.00552455335855484,
+            "relative_l2": 0.0013858384158333308,
+            "sqnr_db": 57.1657480813945,
+            "exact_match": false,
+            "pointwise_exceedances": 313
+          },
+          {
+            "max_absolute_error": 0.0014845728874206543,
+            "relative_l2": 6.25441157565293e-05,
+            "sqnr_db": 84.07627086239384,
+            "exact_match": false,
+            "pointwise_exceedances": 0
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": 1,
+      "run_id": "20260930T020315685830Z-export-text-fdacb1",
+      "kind": "export-text",
+      "code_version": {
+        "commit": "a8604a6c7675ee8313d4c01674390bf0f3243ae1",
+        "dirty": true
+      },
+      "supervisor_pid": 52616,
+      "supervisor_creation_time": 1790733795.4313684,
+      "created_at": "2026-09-30T02:03:16.259434+00:00",
+      "parameters": {
+        "diagnostic": "isolated-linear",
+        "component": "layer-21"
+      },
+      "policy": {
+        "cpu_threads": 6,
+        "reserve_memory_gib": 3.0,
+        "max_start_cpu_percent": 75.0,
+        "block_heavy_while_training": true,
+        "allow_gpu": true,
+        "gpu_memory_limit_gib": 5.5,
+        "gpu_reserve_gib": 1.0,
+        "estimated_memory_gib": {
+          "prepare": 0.5,
+          "preprocess": 1.5,
+          "reference": 16.0,
+          "reference-int8": 11.0,
+          "reference-nf4": 9.5,
+          "export": 28.0,
+          "export-vision": 7.5,
+          "export-text": 7.0,
+          "infer-native": 9.5
+        },
+        "timeout_seconds": {
+          "prepare": 180,
+          "preprocess": 120,
+          "reference": 900,
+          "reference-int8": 900,
+          "reference-nf4": 900,
+          "export": 3600,
+          "export-vision": 900,
+          "export-text": 600,
+          "infer-native": 1800
+        }
+      },
+      "preflight": {
+        "available_memory_gib": 14.074821472167969,
+        "cpu_percent": 11.4,
+        "training_status": "completed",
+        "training_pid": 51272,
+        "training_global_step": 1083784,
+        "observation_error": null,
+        "gpu_available_memory_gib": 6.8974609375,
+        "gpu_total_memory_gib": 8.0,
+        "gpu_name": "NVIDIA GeForce RTX 3070"
+      },
+      "decision": {
+        "allowed": true,
+        "reasons": [],
+        "required_available_gib": 10.0
+      },
+      "status": "succeeded",
+      "worker_pid": 11016,
+      "result": {
+        "worker_status": "succeeded",
+        "diagnostic": {
+          "block.attention.wq": [
+            {
+              "max_absolute_error": 9.5367431640625e-07,
+              "relative_l2": 2.4611439722411876e-07,
+              "sqnr_db": 132.17725960305876,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 1.1920928955078125e-06,
+              "relative_l2": 3.810855590031585e-07,
+              "sqnr_db": 128.37955016462854,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 1.1920928955078125e-06,
+              "relative_l2": 3.7111318995775367e-07,
+              "sqnr_db": 128.6098721970949,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 9.5367431640625e-07,
+              "relative_l2": 2.519470957285724e-07,
+              "sqnr_db": 131.9738128705004,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 1.3709068298339844e-06,
+              "relative_l2": 3.692084519755729e-07,
+              "sqnr_db": 128.6545673119508,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 9.5367431640625e-07,
+              "relative_l2": 2.380873875748306e-07,
+              "sqnr_db": 132.4652722054458,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            }
+          ],
+          "block.attention.wk": [
+            {
+              "max_absolute_error": 9.5367431640625e-07,
+              "relative_l2": 2.464067161026278e-07,
+              "sqnr_db": 132.16694918286646,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 1.2516975402832031e-06,
+              "relative_l2": 3.955940152267084e-07,
+              "sqnr_db": 128.0550057456264,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 1.2218952178955078e-06,
+              "relative_l2": 3.780786390236172e-07,
+              "sqnr_db": 128.44835718092884,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 9.5367431640625e-07,
+              "relative_l2": 2.566125395938465e-07,
+              "sqnr_db": 131.81444250533622,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 1.3709068298339844e-06,
+              "relative_l2": 3.586281505164021e-07,
+              "sqnr_db": 128.9071124698159,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 1.0132789611816406e-06,
+              "relative_l2": 2.38998469584448e-07,
+              "sqnr_db": 132.43209760054833,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            }
+          ],
+          "block.attention.wv": [
+            {
+              "max_absolute_error": 8.344650268554688e-07,
+              "relative_l2": 2.449732253652743e-07,
+              "sqnr_db": 132.21762759528448,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 8.139759302139282e-07,
+              "relative_l2": 3.855585869762122e-07,
+              "sqnr_db": 128.2781924006532,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 9.5367431640625e-07,
+              "relative_l2": 3.8238800294786447e-07,
+              "sqnr_db": 128.34991483499377,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 5.960464477539062e-07,
+              "relative_l2": 2.531300968678871e-07,
+              "sqnr_db": 131.933124293472,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 1.1920928955078125e-06,
+              "relative_l2": 3.7945020302210615e-07,
+              "sqnr_db": 128.41690420942683,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 7.152557373046875e-07,
+              "relative_l2": 2.3731227034452583e-07,
+              "sqnr_db": 132.493596115961,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            }
+          ],
+          "block.attention.wo": [
+            {
+              "max_absolute_error": 7.152557373046875e-07,
+              "relative_l2": 2.504201525323557e-07,
+              "sqnr_db": 132.02661448515664,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 5.364418029785156e-07,
+              "relative_l2": 3.9324454768596256e-07,
+              "sqnr_db": 128.10674580264103,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 4.76837158203125e-07,
+              "relative_l2": 3.758321162705419e-07,
+              "sqnr_db": 128.50012221099473,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 7.152557373046875e-07,
+              "relative_l2": 2.4988487695682236e-07,
+              "sqnr_db": 132.04520053196808,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 7.152557373046875e-07,
+              "relative_l2": 4.011718334394874e-07,
+              "sqnr_db": 127.93339133413029,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 9.5367431640625e-07,
+              "relative_l2": 2.3723105640884844e-07,
+              "sqnr_db": 132.49656914392065,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            }
+          ],
+          "block.feed_forward.w1": [
+            {
+              "max_absolute_error": 9.5367431640625e-07,
+              "relative_l2": 2.526053229554524e-07,
+              "sqnr_db": 131.95115004269027,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 1.0579824447631836e-06,
+              "relative_l2": 3.8228685524431643e-07,
+              "sqnr_db": 128.35221269475957,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 1.2516975402832031e-06,
+              "relative_l2": 3.7247114403312107e-07,
+              "sqnr_db": 128.57814734274922,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 1.1920928955078125e-06,
+              "relative_l2": 2.501855418277068e-07,
+              "sqnr_db": 132.034755834169,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 1.0132789611816406e-06,
+              "relative_l2": 3.7747519295002283e-07,
+              "sqnr_db": 128.46223168434727,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 7.152557373046875e-07,
+              "relative_l2": 2.506690660197932e-07,
+              "sqnr_db": 132.01798514260008,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            }
+          ],
+          "block.feed_forward.w3": [
+            {
+              "max_absolute_error": 5.960464477539062e-07,
+              "relative_l2": 2.5132574222352265e-07,
+              "sqnr_db": 131.99526052396516,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 8.344650268554688e-07,
+              "relative_l2": 3.7759740767651453e-07,
+              "sqnr_db": 128.45941991860488,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 8.344650268554688e-07,
+              "relative_l2": 3.7828901886050333e-07,
+              "sqnr_db": 128.44352530829826,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 5.960464477539062e-07,
+              "relative_l2": 2.508599442530013e-07,
+              "sqnr_db": 132.01137357152822,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 9.238719940185547e-07,
+              "relative_l2": 3.663184490910402e-07,
+              "sqnr_db": 128.72282416360963,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 5.960464477539062e-07,
+              "relative_l2": 2.503909339610638e-07,
+              "sqnr_db": 132.02762799820678,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            }
+          ],
+          "block.feed_forward.w2": [
+            {
+              "max_absolute_error": 3.5762786865234375e-07,
+              "relative_l2": 2.513825517902116e-07,
+              "sqnr_db": 131.99329739093304,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 1.0728836059570312e-06,
+              "relative_l2": 5.820464994631285e-07,
+              "sqnr_db": 124.70084636701725,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 6.258487701416016e-07,
+              "relative_l2": 5.70077835124014e-07,
+              "sqnr_db": 124.88131688454685,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 3.5762786865234375e-07,
+              "relative_l2": 2.5564606934851067e-07,
+              "sqnr_db": 131.84721760644106,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 5.867332220077515e-07,
+              "relative_l2": 5.730926566659656e-07,
+              "sqnr_db": 124.83550312694976,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            {
+              "max_absolute_error": 2.682209014892578e-07,
+              "relative_l2": 2.2888511563444723e-07,
+              "sqnr_db": 132.80764897027538,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            }
+          ]
+        }
+      },
+      "peak_worker_rss_mib": 1222.796875,
+      "peak_job_committed_mib": 6168.61328125,
+      "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20260930T020315685830Z-export-text-fdacb1\\run.json",
+      "containment": {
+        "type": "windows_job_object",
+        "kill_on_close": true,
+        "process_tree_commit_limit_bytes": 11891499008
+      },
+      "worker_exit_code": 0,
+      "elapsed_seconds": 44.04700000002049
+    },
+    {
+      "schema_version": 1,
+      "run_id": "20260930T020519936316Z-export-text-416ba5",
+      "kind": "export-text",
+      "code_version": {
+        "commit": "a6e4248d97f14f9d496510b8248289d43c4815d9",
+        "dirty": false
+      },
+      "supervisor_pid": 39412,
+      "supervisor_creation_time": 1790733919.6801708,
+      "created_at": "2026-09-30T02:05:20.524627+00:00",
+      "parameters": {
+        "diagnostic": "block-boundaries",
+        "component": "layer-21"
+      },
+      "policy": {
+        "cpu_threads": 6,
+        "reserve_memory_gib": 3.0,
+        "max_start_cpu_percent": 75.0,
+        "block_heavy_while_training": true,
+        "allow_gpu": true,
+        "gpu_memory_limit_gib": 5.5,
+        "gpu_reserve_gib": 1.0,
+        "estimated_memory_gib": {
+          "prepare": 0.5,
+          "preprocess": 1.5,
+          "reference": 16.0,
+          "reference-int8": 11.0,
+          "reference-nf4": 9.5,
+          "export": 28.0,
+          "export-vision": 7.5,
+          "export-text": 7.0,
+          "infer-native": 9.5
+        },
+        "timeout_seconds": {
+          "prepare": 180,
+          "preprocess": 120,
+          "reference": 900,
+          "reference-int8": 900,
+          "reference-nf4": 900,
+          "export": 3600,
+          "export-vision": 900,
+          "export-text": 600,
+          "infer-native": 1800
+        }
+      },
+      "preflight": {
+        "available_memory_gib": 13.920276641845703,
+        "cpu_percent": 6.1,
+        "training_status": "completed",
+        "training_pid": 51272,
+        "training_global_step": 1083784,
+        "observation_error": null,
+        "gpu_available_memory_gib": 6.8974609375,
+        "gpu_total_memory_gib": 8.0,
+        "gpu_name": "NVIDIA GeForce RTX 3070"
+      },
+      "decision": {
+        "allowed": true,
+        "reasons": [],
+        "required_available_gib": 10.0
+      },
+      "status": "succeeded",
+      "worker_pid": 15812,
+      "result": {
+        "worker_status": "succeeded",
+        "diagnostic": [
+          {
+            "norm1": {
+              "max_absolute_error": 2.384185791015625e-06,
+              "relative_l2": 6.776885636923857e-07,
+              "sqnr_db": 123.37939686436336,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "attention": {
+              "max_absolute_error": 0.005672931671142578,
+              "relative_l2": 0.0016064931202137856,
+              "sqnr_db": 55.88242259938076,
+              "exact_match": false,
+              "pointwise_exceedances": 468
+            },
+            "residual": {
+              "max_absolute_error": 0.005672931671142578,
+              "relative_l2": 0.0007095835070297549,
+              "sqnr_db": 62.979929748791825,
+              "exact_match": false,
+              "pointwise_exceedances": 293
+            },
+            "norm2": {
+              "max_absolute_error": 0.001962333917617798,
+              "relative_l2": 0.0007316143836904518,
+              "sqnr_db": 62.714355295842815,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "gate": {
+              "max_absolute_error": 0.012031897902488708,
+              "relative_l2": 0.00346685027975078,
+              "sqnr_db": 49.20129826973961,
+              "exact_match": false,
+              "pointwise_exceedances": 6392
+            },
+            "up": {
+              "max_absolute_error": 0.009971380233764648,
+              "relative_l2": 0.0035418124594014436,
+              "sqnr_db": 49.01548877259363,
+              "exact_match": false,
+              "pointwise_exceedances": 5891
+            },
+            "product": {
+              "max_absolute_error": 0.009616732597351074,
+              "relative_l2": 0.004792798448726006,
+              "sqnr_db": 46.38821667969519,
+              "exact_match": false,
+              "pointwise_exceedances": 534
+            },
+            "down": {
+              "max_absolute_error": 0.022151753306388855,
+              "relative_l2": 0.015120113504943635,
+              "sqnr_db": 36.408898972482405,
+              "exact_match": false,
+              "pointwise_exceedances": 7204
+            },
+            "output": {
+              "max_absolute_error": 0.022943735122680664,
+              "relative_l2": 0.003296012404623085,
+              "sqnr_db": 49.6402232498794,
+              "exact_match": false,
+              "pointwise_exceedances": 6005
+            },
+            "gate_on_native_norm": {
+              "max_absolute_error": 7.152557373046875e-07,
+              "relative_l2": 2.4703932766235866e-07,
+              "sqnr_db": 132.14467806621076,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "up_on_native_norm": {
+              "max_absolute_error": 5.960464477539062e-07,
+              "relative_l2": 2.487271383188908e-07,
+              "sqnr_db": 132.085536535925,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "down_on_native_product": {
+              "max_absolute_error": 4.76837158203125e-07,
+              "relative_l2": 2.633822437287736e-07,
+              "sqnr_db": 131.588270138779,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            }
+          },
+          {
+            "norm1": {
+              "max_absolute_error": 5.960464477539062e-07,
+              "relative_l2": 2.4425769290865786e-07,
+              "sqnr_db": 132.24303498533286,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "attention": {
+              "max_absolute_error": 0.002499401569366455,
+              "relative_l2": 0.002228037063811345,
+              "sqnr_db": 53.04155177737318,
+              "exact_match": false,
+              "pointwise_exceedances": 2
+            },
+            "residual": {
+              "max_absolute_error": 0.002499401569366455,
+              "relative_l2": 0.0006561747706684326,
+              "sqnr_db": 63.659609437247575,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "norm2": {
+              "max_absolute_error": 0.0008946061134338379,
+              "relative_l2": 0.0006559447511904399,
+              "sqnr_db": 63.662654775401045,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "gate": {
+              "max_absolute_error": 0.009351253509521484,
+              "relative_l2": 0.004141798209043363,
+              "sqnr_db": 47.65622128042924,
+              "exact_match": false,
+              "pointwise_exceedances": 2564
+            },
+            "up": {
+              "max_absolute_error": 0.006639733910560608,
+              "relative_l2": 0.004138754133574995,
+              "sqnr_db": 47.66260744977285,
+              "exact_match": false,
+              "pointwise_exceedances": 2312
+            },
+            "product": {
+              "max_absolute_error": 0.007997512817382812,
+              "relative_l2": 0.005926523262332183,
+              "sqnr_db": 44.5440001320062,
+              "exact_match": false,
+              "pointwise_exceedances": 144
+            },
+            "down": {
+              "max_absolute_error": 0.01563704013824463,
+              "relative_l2": 0.02098779661811522,
+              "sqnr_db": 33.560663059531386,
+              "exact_match": false,
+              "pointwise_exceedances": 2609
+            },
+            "output": {
+              "max_absolute_error": 0.01638588309288025,
+              "relative_l2": 0.004335041493033579,
+              "sqnr_db": 47.26013482599634,
+              "exact_match": false,
+              "pointwise_exceedances": 2237
+            },
+            "gate_on_native_norm": {
+              "max_absolute_error": 1.1622905731201172e-06,
+              "relative_l2": 3.785734916975141e-07,
+              "sqnr_db": 128.4369959856031,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "up_on_native_norm": {
+              "max_absolute_error": 8.344650268554688e-07,
+              "relative_l2": 3.7513757274414443e-07,
+              "sqnr_db": 128.51618871867788,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "down_on_native_product": {
+              "max_absolute_error": 4.3213367462158203e-07,
+              "relative_l2": 5.66680390684231e-07,
+              "sqnr_db": 124.93323630707752,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            }
+          },
+          {
+            "norm1": {
+              "max_absolute_error": 7.152557373046875e-07,
+              "relative_l2": 3.625782631567196e-07,
+              "sqnr_db": 128.8119647149072,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "attention": {
+              "max_absolute_error": 0.003321349620819092,
+              "relative_l2": 0.0021575814454615145,
+              "sqnr_db": 53.32065602676819,
+              "exact_match": false,
+              "pointwise_exceedances": 11
+            },
+            "residual": {
+              "max_absolute_error": 0.003321349620819092,
+              "relative_l2": 0.0006643904715674434,
+              "sqnr_db": 63.55153209320739,
+              "exact_match": false,
+              "pointwise_exceedances": 1
+            },
+            "norm2": {
+              "max_absolute_error": 0.0011711418628692627,
+              "relative_l2": 0.0006662519549004782,
+              "sqnr_db": 63.52723007334135,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "gate": {
+              "max_absolute_error": 0.008705735206604004,
+              "relative_l2": 0.00401748874712942,
+              "sqnr_db": 47.92090662018566,
+              "exact_match": false,
+              "pointwise_exceedances": 2357
+            },
+            "up": {
+              "max_absolute_error": 0.006483316421508789,
+              "relative_l2": 0.004089372309201859,
+              "sqnr_db": 47.76686696244597,
+              "exact_match": false,
+              "pointwise_exceedances": 2214
+            },
+            "product": {
+              "max_absolute_error": 0.006053268909454346,
+              "relative_l2": 0.005668952747512026,
+              "sqnr_db": 44.9299432594761,
+              "exact_match": false,
+              "pointwise_exceedances": 160
+            },
+            "down": {
+              "max_absolute_error": 0.015285968780517578,
+              "relative_l2": 0.016442220128929114,
+              "sqnr_db": 35.680790834891745,
+              "exact_match": false,
+              "pointwise_exceedances": 2329
+            },
+            "output": {
+              "max_absolute_error": 0.015949249267578125,
+              "relative_l2": 0.0035495991651090073,
+              "sqnr_db": 48.99641372881287,
+              "exact_match": false,
+              "pointwise_exceedances": 1916
+            },
+            "gate_on_native_norm": {
+              "max_absolute_error": 9.5367431640625e-07,
+              "relative_l2": 3.8515506831222634e-07,
+              "sqnr_db": 128.2872876564035,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "up_on_native_norm": {
+              "max_absolute_error": 9.5367431640625e-07,
+              "relative_l2": 3.8348756471024047e-07,
+              "sqnr_db": 128.32497428568382,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "down_on_native_product": {
+              "max_absolute_error": 5.364418029785156e-07,
+              "relative_l2": 5.674110092779642e-07,
+              "sqnr_db": 124.92204483988036,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            }
+          },
+          {
+            "norm1": {
+              "max_absolute_error": 2.384185791015625e-06,
+              "relative_l2": 6.776885636923857e-07,
+              "sqnr_db": 123.37939686436336,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "attention": {
+              "max_absolute_error": 0.005672931671142578,
+              "relative_l2": 0.0016064931202137856,
+              "sqnr_db": 55.88242259938076,
+              "exact_match": false,
+              "pointwise_exceedances": 468
+            },
+            "residual": {
+              "max_absolute_error": 0.005672931671142578,
+              "relative_l2": 0.0007095835070297549,
+              "sqnr_db": 62.979929748791825,
+              "exact_match": false,
+              "pointwise_exceedances": 293
+            },
+            "norm2": {
+              "max_absolute_error": 0.001962333917617798,
+              "relative_l2": 0.0007316143836904518,
+              "sqnr_db": 62.714355295842815,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "gate": {
+              "max_absolute_error": 0.012031897902488708,
+              "relative_l2": 0.00346685027975078,
+              "sqnr_db": 49.20129826973961,
+              "exact_match": false,
+              "pointwise_exceedances": 6392
+            },
+            "up": {
+              "max_absolute_error": 0.009971380233764648,
+              "relative_l2": 0.0035418124594014436,
+              "sqnr_db": 49.01548877259363,
+              "exact_match": false,
+              "pointwise_exceedances": 5891
+            },
+            "product": {
+              "max_absolute_error": 0.009616732597351074,
+              "relative_l2": 0.004792798448726006,
+              "sqnr_db": 46.38821667969519,
+              "exact_match": false,
+              "pointwise_exceedances": 534
+            },
+            "down": {
+              "max_absolute_error": 0.022151753306388855,
+              "relative_l2": 0.015120113504943635,
+              "sqnr_db": 36.408898972482405,
+              "exact_match": false,
+              "pointwise_exceedances": 7204
+            },
+            "output": {
+              "max_absolute_error": 0.022943735122680664,
+              "relative_l2": 0.003296012404623085,
+              "sqnr_db": 49.6402232498794,
+              "exact_match": false,
+              "pointwise_exceedances": 6005
+            },
+            "gate_on_native_norm": {
+              "max_absolute_error": 7.152557373046875e-07,
+              "relative_l2": 2.4703932766235866e-07,
+              "sqnr_db": 132.14467806621076,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "up_on_native_norm": {
+              "max_absolute_error": 5.960464477539062e-07,
+              "relative_l2": 2.487271383188908e-07,
+              "sqnr_db": 132.085536535925,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "down_on_native_product": {
+              "max_absolute_error": 4.76837158203125e-07,
+              "relative_l2": 2.633822437287736e-07,
+              "sqnr_db": 131.588270138779,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            }
+          },
+          {
+            "norm1": {
+              "max_absolute_error": 5.960464477539062e-07,
+              "relative_l2": 2.4425769290865786e-07,
+              "sqnr_db": 132.24303498533286,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "attention": {
+              "max_absolute_error": 0.002499401569366455,
+              "relative_l2": 0.002228037063811345,
+              "sqnr_db": 53.04155177737318,
+              "exact_match": false,
+              "pointwise_exceedances": 2
+            },
+            "residual": {
+              "max_absolute_error": 0.002499401569366455,
+              "relative_l2": 0.0006561747706684326,
+              "sqnr_db": 63.659609437247575,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "norm2": {
+              "max_absolute_error": 0.0008946061134338379,
+              "relative_l2": 0.0006559447511904399,
+              "sqnr_db": 63.662654775401045,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "gate": {
+              "max_absolute_error": 0.009351253509521484,
+              "relative_l2": 0.004141798209043363,
+              "sqnr_db": 47.65622128042924,
+              "exact_match": false,
+              "pointwise_exceedances": 2564
+            },
+            "up": {
+              "max_absolute_error": 0.006639733910560608,
+              "relative_l2": 0.004138754133574995,
+              "sqnr_db": 47.66260744977285,
+              "exact_match": false,
+              "pointwise_exceedances": 2312
+            },
+            "product": {
+              "max_absolute_error": 0.007997512817382812,
+              "relative_l2": 0.005926523262332183,
+              "sqnr_db": 44.5440001320062,
+              "exact_match": false,
+              "pointwise_exceedances": 144
+            },
+            "down": {
+              "max_absolute_error": 0.01563704013824463,
+              "relative_l2": 0.02098779661811522,
+              "sqnr_db": 33.560663059531386,
+              "exact_match": false,
+              "pointwise_exceedances": 2609
+            },
+            "output": {
+              "max_absolute_error": 0.01638588309288025,
+              "relative_l2": 0.004335041493033579,
+              "sqnr_db": 47.26013482599634,
+              "exact_match": false,
+              "pointwise_exceedances": 2237
+            },
+            "gate_on_native_norm": {
+              "max_absolute_error": 1.1622905731201172e-06,
+              "relative_l2": 3.785734916975141e-07,
+              "sqnr_db": 128.4369959856031,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "up_on_native_norm": {
+              "max_absolute_error": 8.344650268554688e-07,
+              "relative_l2": 3.7513757274414443e-07,
+              "sqnr_db": 128.51618871867788,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "down_on_native_product": {
+              "max_absolute_error": 4.3213367462158203e-07,
+              "relative_l2": 5.66680390684231e-07,
+              "sqnr_db": 124.93323630707752,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            }
+          },
+          {
+            "norm1": {
+              "max_absolute_error": 1.430511474609375e-06,
+              "relative_l2": 3.734447305627289e-07,
+              "sqnr_db": 128.55547328461623,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "attention": {
+              "max_absolute_error": 0.00032283365726470947,
+              "relative_l2": 5.8703309877107884e-05,
+              "sqnr_db": 84.62674822348427,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "residual": {
+              "max_absolute_error": 0.0003228187561035156,
+              "relative_l2": 1.4792407750552188e-05,
+              "sqnr_db": 96.59922260840258,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "norm2": {
+              "max_absolute_error": 0.00012096762657165527,
+              "relative_l2": 1.515146042553202e-05,
+              "sqnr_db": 96.39091008358811,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "gate": {
+              "max_absolute_error": 0.0025259703397750854,
+              "relative_l2": 0.00020107969597996862,
+              "sqnr_db": 73.93263560139584,
+              "exact_match": false,
+              "pointwise_exceedances": 2
+            },
+            "up": {
+              "max_absolute_error": 0.0018420517444610596,
+              "relative_l2": 0.0002004134238344006,
+              "sqnr_db": 73.96146384951335,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "product": {
+              "max_absolute_error": 0.0021517276763916016,
+              "relative_l2": 0.0002923698274892659,
+              "sqnr_db": 70.68134897019641,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "down": {
+              "max_absolute_error": 0.006865359842777252,
+              "relative_l2": 0.0016078614431410381,
+              "sqnr_db": 55.87502758279562,
+              "exact_match": false,
+              "pointwise_exceedances": 1131
+            },
+            "output": {
+              "max_absolute_error": 0.006864726543426514,
+              "relative_l2": 0.00033477154322857045,
+              "sqnr_db": 69.5050293136982,
+              "exact_match": false,
+              "pointwise_exceedances": 726
+            },
+            "gate_on_native_norm": {
+              "max_absolute_error": 8.344650268554688e-07,
+              "relative_l2": 2.500528250652343e-07,
+              "sqnr_db": 132.0393646896879,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "up_on_native_norm": {
+              "max_absolute_error": 6.258487701416016e-07,
+              "relative_l2": 2.4977790519085206e-07,
+              "sqnr_db": 132.04891962012513,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "down_on_native_product": {
+              "max_absolute_error": 2.384185791015625e-07,
+              "relative_l2": 2.2910559329966548e-07,
+              "sqnr_db": 132.79928615950948,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            }
+          }
+        ]
+      },
+      "peak_worker_rss_mib": 1436.890625,
+      "peak_job_committed_mib": 6112.015625,
+      "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20260930T020519936316Z-export-text-416ba5\\run.json",
+      "containment": {
+        "type": "windows_job_object",
+        "kill_on_close": true,
+        "process_tree_commit_limit_bytes": 11725557760
+      },
+      "worker_exit_code": 0,
+      "elapsed_seconds": 44.01600000006147
+    },
+    {
+      "schema_version": 1,
+      "run_id": "20260930T020710581753Z-export-text-e15e3b",
+      "kind": "export-text",
+      "code_version": {
+        "commit": "a6e4248d97f14f9d496510b8248289d43c4815d9",
+        "dirty": false
+      },
+      "supervisor_pid": 56104,
+      "supervisor_creation_time": 1790734030.3305368,
+      "created_at": "2026-09-30T02:07:11.171665+00:00",
+      "parameters": {
+        "diagnostic": "block-boundaries",
+        "component": "layer-21"
+      },
+      "policy": {
+        "cpu_threads": 6,
+        "reserve_memory_gib": 3.0,
+        "max_start_cpu_percent": 75.0,
+        "block_heavy_while_training": true,
+        "allow_gpu": true,
+        "gpu_memory_limit_gib": 5.5,
+        "gpu_reserve_gib": 1.0,
+        "estimated_memory_gib": {
+          "prepare": 0.5,
+          "preprocess": 1.5,
+          "reference": 16.0,
+          "reference-int8": 11.0,
+          "reference-nf4": 9.5,
+          "export": 28.0,
+          "export-vision": 7.5,
+          "export-text": 7.0,
+          "infer-native": 9.5
+        },
+        "timeout_seconds": {
+          "prepare": 180,
+          "preprocess": 120,
+          "reference": 900,
+          "reference-int8": 900,
+          "reference-nf4": 900,
+          "export": 3600,
+          "export-vision": 900,
+          "export-text": 600,
+          "infer-native": 1800
+        }
+      },
+      "preflight": {
+        "available_memory_gib": 13.93563461303711,
+        "cpu_percent": 8.6,
+        "training_status": "completed",
+        "training_pid": 51272,
+        "training_global_step": 1083784,
+        "observation_error": null,
+        "gpu_available_memory_gib": 6.8974609375,
+        "gpu_total_memory_gib": 8.0,
+        "gpu_name": "NVIDIA GeForce RTX 3070"
+      },
+      "decision": {
+        "allowed": true,
+        "reasons": [],
+        "required_available_gib": 10.0
+      },
+      "status": "succeeded",
+      "worker_pid": 48232,
+      "result": {
+        "worker_status": "succeeded",
+        "diagnostic": [
+          {
+            "norm1": {
+              "max_absolute_error": 2.384185791015625e-06,
+              "relative_l2": 6.776885636923857e-07,
+              "sqnr_db": 123.37939686436336,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "attention": {
+              "max_absolute_error": 0.005672931671142578,
+              "relative_l2": 0.0016064931202137856,
+              "sqnr_db": 55.88242259938076,
+              "exact_match": false,
+              "pointwise_exceedances": 468
+            },
+            "residual": {
+              "max_absolute_error": 0.005672931671142578,
+              "relative_l2": 0.0007095835070297549,
+              "sqnr_db": 62.979929748791825,
+              "exact_match": false,
+              "pointwise_exceedances": 293
+            },
+            "norm2": {
+              "max_absolute_error": 0.001962333917617798,
+              "relative_l2": 0.0007316143836904518,
+              "sqnr_db": 62.714355295842815,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "gate": {
+              "max_absolute_error": 0.012031897902488708,
+              "relative_l2": 0.00346685027975078,
+              "sqnr_db": 49.20129826973961,
+              "exact_match": false,
+              "pointwise_exceedances": 6392
+            },
+            "up": {
+              "max_absolute_error": 0.009971380233764648,
+              "relative_l2": 0.0035418124594014436,
+              "sqnr_db": 49.01548877259363,
+              "exact_match": false,
+              "pointwise_exceedances": 5891
+            },
+            "product": {
+              "max_absolute_error": 0.009616732597351074,
+              "relative_l2": 0.004792798448726006,
+              "sqnr_db": 46.38821667969519,
+              "exact_match": false,
+              "pointwise_exceedances": 534
+            },
+            "down": {
+              "max_absolute_error": 0.022151753306388855,
+              "relative_l2": 0.015120113504943635,
+              "sqnr_db": 36.408898972482405,
+              "exact_match": false,
+              "pointwise_exceedances": 7204
+            },
+            "output": {
+              "max_absolute_error": 0.022943735122680664,
+              "relative_l2": 0.003296012404623085,
+              "sqnr_db": 49.6402232498794,
+              "exact_match": false,
+              "pointwise_exceedances": 6005
+            },
+            "q": {
+              "max_absolute_error": 0.0012943297624588013,
+              "relative_l2": 0.0002251938850157287,
+              "sqnr_db": 72.94886813254016,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "k": {
+              "max_absolute_error": 0.0012449026107788086,
+              "relative_l2": 0.00023649844813868794,
+              "sqnr_db": 72.52343409361985,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "v": {
+              "max_absolute_error": 0.001027226448059082,
+              "relative_l2": 0.00023800098363107103,
+              "sqnr_db": 72.46842496099886,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "sdpa": {
+              "max_absolute_error": 0.0007042586803436279,
+              "relative_l2": 0.00020197812968266544,
+              "sqnr_db": 73.89391307367649,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "gate_on_native_norm": {
+              "max_absolute_error": 7.152557373046875e-07,
+              "relative_l2": 2.4703932766235866e-07,
+              "sqnr_db": 132.14467806621076,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "up_on_native_norm": {
+              "max_absolute_error": 5.960464477539062e-07,
+              "relative_l2": 2.487271383188908e-07,
+              "sqnr_db": 132.085536535925,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "down_on_native_product": {
+              "max_absolute_error": 4.76837158203125e-07,
+              "relative_l2": 2.633822437287736e-07,
+              "sqnr_db": 131.588270138779,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "wo_on_native_sdpa": {
+              "max_absolute_error": 7.152557373046875e-07,
+              "relative_l2": 2.5124472693710925e-07,
+              "sqnr_db": 131.99806088684383,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            }
+          },
+          {
+            "norm1": {
+              "max_absolute_error": 5.960464477539062e-07,
+              "relative_l2": 2.4425769290865786e-07,
+              "sqnr_db": 132.24303498533286,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "attention": {
+              "max_absolute_error": 0.002499401569366455,
+              "relative_l2": 0.002228037063811345,
+              "sqnr_db": 53.04155177737318,
+              "exact_match": false,
+              "pointwise_exceedances": 2
+            },
+            "residual": {
+              "max_absolute_error": 0.002499401569366455,
+              "relative_l2": 0.0006561747706684326,
+              "sqnr_db": 63.659609437247575,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "norm2": {
+              "max_absolute_error": 0.0008946061134338379,
+              "relative_l2": 0.0006559447511904399,
+              "sqnr_db": 63.662654775401045,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "gate": {
+              "max_absolute_error": 0.009351253509521484,
+              "relative_l2": 0.004141798209043363,
+              "sqnr_db": 47.65622128042924,
+              "exact_match": false,
+              "pointwise_exceedances": 2564
+            },
+            "up": {
+              "max_absolute_error": 0.006639733910560608,
+              "relative_l2": 0.004138754133574995,
+              "sqnr_db": 47.66260744977285,
+              "exact_match": false,
+              "pointwise_exceedances": 2312
+            },
+            "product": {
+              "max_absolute_error": 0.007997512817382812,
+              "relative_l2": 0.005926523262332183,
+              "sqnr_db": 44.5440001320062,
+              "exact_match": false,
+              "pointwise_exceedances": 144
+            },
+            "down": {
+              "max_absolute_error": 0.01563704013824463,
+              "relative_l2": 0.02098779661811522,
+              "sqnr_db": 33.560663059531386,
+              "exact_match": false,
+              "pointwise_exceedances": 2609
+            },
+            "output": {
+              "max_absolute_error": 0.01638588309288025,
+              "relative_l2": 0.004335041493033579,
+              "sqnr_db": 47.26013482599634,
+              "exact_match": false,
+              "pointwise_exceedances": 2237
+            },
+            "q": {
+              "max_absolute_error": 1.430511474609375e-06,
+              "relative_l2": 4.516757701059066e-07,
+              "sqnr_db": 126.90346412596693,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "k": {
+              "max_absolute_error": 1.430511474609375e-06,
+              "relative_l2": 4.625038258817684e-07,
+              "sqnr_db": 126.69769340758144,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "v": {
+              "max_absolute_error": 9.5367431640625e-07,
+              "relative_l2": 4.6123325165573664e-07,
+              "sqnr_db": 126.7215878137549,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "sdpa": {
+              "max_absolute_error": 0.00033715367317199707,
+              "relative_l2": 0.00023020647698075597,
+              "sqnr_db": 72.7576492285963,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "gate_on_native_norm": {
+              "max_absolute_error": 1.1622905731201172e-06,
+              "relative_l2": 3.785734916975141e-07,
+              "sqnr_db": 128.4369959856031,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "up_on_native_norm": {
+              "max_absolute_error": 8.344650268554688e-07,
+              "relative_l2": 3.7513757274414443e-07,
+              "sqnr_db": 128.51618871867788,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "down_on_native_product": {
+              "max_absolute_error": 4.3213367462158203e-07,
+              "relative_l2": 5.66680390684231e-07,
+              "sqnr_db": 124.93323630707752,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "wo_on_native_sdpa": {
+              "max_absolute_error": 5.364418029785156e-07,
+              "relative_l2": 3.931858800323318e-07,
+              "sqnr_db": 128.1080417361343,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            }
+          },
+          {
+            "norm1": {
+              "max_absolute_error": 7.152557373046875e-07,
+              "relative_l2": 3.625782631567196e-07,
+              "sqnr_db": 128.8119647149072,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "attention": {
+              "max_absolute_error": 0.003321349620819092,
+              "relative_l2": 0.0021575814454615145,
+              "sqnr_db": 53.32065602676819,
+              "exact_match": false,
+              "pointwise_exceedances": 11
+            },
+            "residual": {
+              "max_absolute_error": 0.003321349620819092,
+              "relative_l2": 0.0006643904715674434,
+              "sqnr_db": 63.55153209320739,
+              "exact_match": false,
+              "pointwise_exceedances": 1
+            },
+            "norm2": {
+              "max_absolute_error": 0.0011711418628692627,
+              "relative_l2": 0.0006662519549004782,
+              "sqnr_db": 63.52723007334135,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "gate": {
+              "max_absolute_error": 0.008705735206604004,
+              "relative_l2": 0.00401748874712942,
+              "sqnr_db": 47.92090662018566,
+              "exact_match": false,
+              "pointwise_exceedances": 2357
+            },
+            "up": {
+              "max_absolute_error": 0.006483316421508789,
+              "relative_l2": 0.004089372309201859,
+              "sqnr_db": 47.76686696244597,
+              "exact_match": false,
+              "pointwise_exceedances": 2214
+            },
+            "product": {
+              "max_absolute_error": 0.006053268909454346,
+              "relative_l2": 0.005668952747512026,
+              "sqnr_db": 44.9299432594761,
+              "exact_match": false,
+              "pointwise_exceedances": 160
+            },
+            "down": {
+              "max_absolute_error": 0.015285968780517578,
+              "relative_l2": 0.016442220128929114,
+              "sqnr_db": 35.680790834891745,
+              "exact_match": false,
+              "pointwise_exceedances": 2329
+            },
+            "output": {
+              "max_absolute_error": 0.015949249267578125,
+              "relative_l2": 0.0035495991651090073,
+              "sqnr_db": 48.99641372881287,
+              "exact_match": false,
+              "pointwise_exceedances": 1916
+            },
+            "q": {
+              "max_absolute_error": 1.6689300537109375e-06,
+              "relative_l2": 5.180280659905099e-07,
+              "sqnr_db": 125.71293420375892,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "k": {
+              "max_absolute_error": 1.9073486328125e-06,
+              "relative_l2": 5.209691688296251e-07,
+              "sqnr_db": 125.6637595533325,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "v": {
+              "max_absolute_error": 1.3113021850585938e-06,
+              "relative_l2": 5.18004061413582e-07,
+              "sqnr_db": 125.71333670306474,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "sdpa": {
+              "max_absolute_error": 0.0003279149532318115,
+              "relative_l2": 0.00015917462562038361,
+              "sqnr_db": 75.96252325851977,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "gate_on_native_norm": {
+              "max_absolute_error": 9.5367431640625e-07,
+              "relative_l2": 3.8515506831222634e-07,
+              "sqnr_db": 128.2872876564035,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "up_on_native_norm": {
+              "max_absolute_error": 9.5367431640625e-07,
+              "relative_l2": 3.8348756471024047e-07,
+              "sqnr_db": 128.32497428568382,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "down_on_native_product": {
+              "max_absolute_error": 5.364418029785156e-07,
+              "relative_l2": 5.674110092779642e-07,
+              "sqnr_db": 124.92204483988036,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "wo_on_native_sdpa": {
+              "max_absolute_error": 4.76837158203125e-07,
+              "relative_l2": 3.756455807955041e-07,
+              "sqnr_db": 128.50443431922992,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            }
+          },
+          {
+            "norm1": {
+              "max_absolute_error": 2.384185791015625e-06,
+              "relative_l2": 6.776885636923857e-07,
+              "sqnr_db": 123.37939686436336,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "attention": {
+              "max_absolute_error": 0.005672931671142578,
+              "relative_l2": 0.0016064931202137856,
+              "sqnr_db": 55.88242259938076,
+              "exact_match": false,
+              "pointwise_exceedances": 468
+            },
+            "residual": {
+              "max_absolute_error": 0.005672931671142578,
+              "relative_l2": 0.0007095835070297549,
+              "sqnr_db": 62.979929748791825,
+              "exact_match": false,
+              "pointwise_exceedances": 293
+            },
+            "norm2": {
+              "max_absolute_error": 0.001962333917617798,
+              "relative_l2": 0.0007316143836904518,
+              "sqnr_db": 62.714355295842815,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "gate": {
+              "max_absolute_error": 0.012031897902488708,
+              "relative_l2": 0.00346685027975078,
+              "sqnr_db": 49.20129826973961,
+              "exact_match": false,
+              "pointwise_exceedances": 6392
+            },
+            "up": {
+              "max_absolute_error": 0.009971380233764648,
+              "relative_l2": 0.0035418124594014436,
+              "sqnr_db": 49.01548877259363,
+              "exact_match": false,
+              "pointwise_exceedances": 5891
+            },
+            "product": {
+              "max_absolute_error": 0.009616732597351074,
+              "relative_l2": 0.004792798448726006,
+              "sqnr_db": 46.38821667969519,
+              "exact_match": false,
+              "pointwise_exceedances": 534
+            },
+            "down": {
+              "max_absolute_error": 0.022151753306388855,
+              "relative_l2": 0.015120113504943635,
+              "sqnr_db": 36.408898972482405,
+              "exact_match": false,
+              "pointwise_exceedances": 7204
+            },
+            "output": {
+              "max_absolute_error": 0.022943735122680664,
+              "relative_l2": 0.003296012404623085,
+              "sqnr_db": 49.6402232498794,
+              "exact_match": false,
+              "pointwise_exceedances": 6005
+            },
+            "q": {
+              "max_absolute_error": 0.0012943297624588013,
+              "relative_l2": 0.0002251938850157287,
+              "sqnr_db": 72.94886813254016,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "k": {
+              "max_absolute_error": 0.0012449026107788086,
+              "relative_l2": 0.00023649844813868794,
+              "sqnr_db": 72.52343409361985,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "v": {
+              "max_absolute_error": 0.001027226448059082,
+              "relative_l2": 0.00023800098363107103,
+              "sqnr_db": 72.46842496099886,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "sdpa": {
+              "max_absolute_error": 0.0007042586803436279,
+              "relative_l2": 0.00020197812968266544,
+              "sqnr_db": 73.89391307367649,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "gate_on_native_norm": {
+              "max_absolute_error": 7.152557373046875e-07,
+              "relative_l2": 2.4703932766235866e-07,
+              "sqnr_db": 132.14467806621076,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "up_on_native_norm": {
+              "max_absolute_error": 5.960464477539062e-07,
+              "relative_l2": 2.487271383188908e-07,
+              "sqnr_db": 132.085536535925,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "down_on_native_product": {
+              "max_absolute_error": 4.76837158203125e-07,
+              "relative_l2": 2.633822437287736e-07,
+              "sqnr_db": 131.588270138779,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "wo_on_native_sdpa": {
+              "max_absolute_error": 7.152557373046875e-07,
+              "relative_l2": 2.5124472693710925e-07,
+              "sqnr_db": 131.99806088684383,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            }
+          },
+          {
+            "norm1": {
+              "max_absolute_error": 5.960464477539062e-07,
+              "relative_l2": 2.4425769290865786e-07,
+              "sqnr_db": 132.24303498533286,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "attention": {
+              "max_absolute_error": 0.002499401569366455,
+              "relative_l2": 0.002228037063811345,
+              "sqnr_db": 53.04155177737318,
+              "exact_match": false,
+              "pointwise_exceedances": 2
+            },
+            "residual": {
+              "max_absolute_error": 0.002499401569366455,
+              "relative_l2": 0.0006561747706684326,
+              "sqnr_db": 63.659609437247575,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "norm2": {
+              "max_absolute_error": 0.0008946061134338379,
+              "relative_l2": 0.0006559447511904399,
+              "sqnr_db": 63.662654775401045,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "gate": {
+              "max_absolute_error": 0.009351253509521484,
+              "relative_l2": 0.004141798209043363,
+              "sqnr_db": 47.65622128042924,
+              "exact_match": false,
+              "pointwise_exceedances": 2564
+            },
+            "up": {
+              "max_absolute_error": 0.006639733910560608,
+              "relative_l2": 0.004138754133574995,
+              "sqnr_db": 47.66260744977285,
+              "exact_match": false,
+              "pointwise_exceedances": 2312
+            },
+            "product": {
+              "max_absolute_error": 0.007997512817382812,
+              "relative_l2": 0.005926523262332183,
+              "sqnr_db": 44.5440001320062,
+              "exact_match": false,
+              "pointwise_exceedances": 144
+            },
+            "down": {
+              "max_absolute_error": 0.01563704013824463,
+              "relative_l2": 0.02098779661811522,
+              "sqnr_db": 33.560663059531386,
+              "exact_match": false,
+              "pointwise_exceedances": 2609
+            },
+            "output": {
+              "max_absolute_error": 0.01638588309288025,
+              "relative_l2": 0.004335041493033579,
+              "sqnr_db": 47.26013482599634,
+              "exact_match": false,
+              "pointwise_exceedances": 2237
+            },
+            "q": {
+              "max_absolute_error": 1.430511474609375e-06,
+              "relative_l2": 4.516757701059066e-07,
+              "sqnr_db": 126.90346412596693,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "k": {
+              "max_absolute_error": 1.430511474609375e-06,
+              "relative_l2": 4.625038258817684e-07,
+              "sqnr_db": 126.69769340758144,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "v": {
+              "max_absolute_error": 9.5367431640625e-07,
+              "relative_l2": 4.6123325165573664e-07,
+              "sqnr_db": 126.7215878137549,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "sdpa": {
+              "max_absolute_error": 0.00033715367317199707,
+              "relative_l2": 0.00023020647698075597,
+              "sqnr_db": 72.7576492285963,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "gate_on_native_norm": {
+              "max_absolute_error": 1.1622905731201172e-06,
+              "relative_l2": 3.785734916975141e-07,
+              "sqnr_db": 128.4369959856031,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "up_on_native_norm": {
+              "max_absolute_error": 8.344650268554688e-07,
+              "relative_l2": 3.7513757274414443e-07,
+              "sqnr_db": 128.51618871867788,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "down_on_native_product": {
+              "max_absolute_error": 4.3213367462158203e-07,
+              "relative_l2": 5.66680390684231e-07,
+              "sqnr_db": 124.93323630707752,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "wo_on_native_sdpa": {
+              "max_absolute_error": 5.364418029785156e-07,
+              "relative_l2": 3.931858800323318e-07,
+              "sqnr_db": 128.1080417361343,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            }
+          },
+          {
+            "norm1": {
+              "max_absolute_error": 1.430511474609375e-06,
+              "relative_l2": 3.734447305627289e-07,
+              "sqnr_db": 128.55547328461623,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "attention": {
+              "max_absolute_error": 0.00032283365726470947,
+              "relative_l2": 5.8703309877107884e-05,
+              "sqnr_db": 84.62674822348427,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "residual": {
+              "max_absolute_error": 0.0003228187561035156,
+              "relative_l2": 1.4792407750552188e-05,
+              "sqnr_db": 96.59922260840258,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "norm2": {
+              "max_absolute_error": 0.00012096762657165527,
+              "relative_l2": 1.515146042553202e-05,
+              "sqnr_db": 96.39091008358811,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "gate": {
+              "max_absolute_error": 0.0025259703397750854,
+              "relative_l2": 0.00020107969597996862,
+              "sqnr_db": 73.93263560139584,
+              "exact_match": false,
+              "pointwise_exceedances": 2
+            },
+            "up": {
+              "max_absolute_error": 0.0018420517444610596,
+              "relative_l2": 0.0002004134238344006,
+              "sqnr_db": 73.96146384951335,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "product": {
+              "max_absolute_error": 0.0021517276763916016,
+              "relative_l2": 0.0002923698274892659,
+              "sqnr_db": 70.68134897019641,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "down": {
+              "max_absolute_error": 0.006865359842777252,
+              "relative_l2": 0.0016078614431410381,
+              "sqnr_db": 55.87502758279562,
+              "exact_match": false,
+              "pointwise_exceedances": 1131
+            },
+            "output": {
+              "max_absolute_error": 0.006864726543426514,
+              "relative_l2": 0.00033477154322857045,
+              "sqnr_db": 69.5050293136982,
+              "exact_match": false,
+              "pointwise_exceedances": 726
+            },
+            "q": {
+              "max_absolute_error": 2.6226043701171875e-06,
+              "relative_l2": 4.4899324578002376e-07,
+              "sqnr_db": 126.95520384107064,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "k": {
+              "max_absolute_error": 2.86102294921875e-06,
+              "relative_l2": 4.484523189157841e-07,
+              "sqnr_db": 126.96567451873369,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "v": {
+              "max_absolute_error": 2.1457672119140625e-06,
+              "relative_l2": 4.4876538049964196e-07,
+              "sqnr_db": 126.95961307237694,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "sdpa": {
+              "max_absolute_error": 2.7418136596679688e-06,
+              "relative_l2": 7.330561792018706e-07,
+              "sqnr_db": 122.69725482143556,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "gate_on_native_norm": {
+              "max_absolute_error": 8.344650268554688e-07,
+              "relative_l2": 2.500528250652343e-07,
+              "sqnr_db": 132.0393646896879,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "up_on_native_norm": {
+              "max_absolute_error": 6.258487701416016e-07,
+              "relative_l2": 2.4977790519085206e-07,
+              "sqnr_db": 132.04891962012513,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "down_on_native_product": {
+              "max_absolute_error": 2.384185791015625e-07,
+              "relative_l2": 2.2910559329966548e-07,
+              "sqnr_db": 132.79928615950948,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            },
+            "wo_on_native_sdpa": {
+              "max_absolute_error": 5.960464477539062e-07,
+              "relative_l2": 2.4225825346108335e-07,
+              "sqnr_db": 132.3144283621965,
+              "exact_match": false,
+              "pointwise_exceedances": 0
+            }
+          }
+        ]
+      },
+      "peak_worker_rss_mib": 1455.01953125,
+      "peak_job_committed_mib": 6169.640625,
+      "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20260930T020710581753Z-export-text-e15e3b\\run.json",
+      "containment": {
+        "type": "windows_job_object",
+        "kill_on_close": true,
+        "process_tree_commit_limit_bytes": 11742048256
+      },
+      "worker_exit_code": 0,
+      "elapsed_seconds": 44.26599999982864
+    },
+    {
+      "schema_version": 1,
+      "run_id": "20260930T020931632480Z-export-text-7d8f94",
+      "kind": "export-text",
+      "code_version": {
+        "commit": "a6e4248d97f14f9d496510b8248289d43c4815d9",
+        "dirty": true
+      },
+      "supervisor_pid": 53628,
+      "supervisor_creation_time": 1790734171.3750637,
+      "created_at": "2026-09-30T02:09:32.193750+00:00",
+      "parameters": {
+        "component": "layer-21",
+        "context_length": 768,
+        "float_down_projection": true,
+        "float_attention_output": true
+      },
+      "policy": {
+        "cpu_threads": 6,
+        "reserve_memory_gib": 3.0,
+        "max_start_cpu_percent": 75.0,
+        "block_heavy_while_training": true,
+        "allow_gpu": true,
+        "gpu_memory_limit_gib": 5.5,
+        "gpu_reserve_gib": 1.0,
+        "estimated_memory_gib": {
+          "prepare": 0.5,
+          "preprocess": 1.5,
+          "reference": 16.0,
+          "reference-int8": 11.0,
+          "reference-nf4": 9.5,
+          "export": 28.0,
+          "export-vision": 7.5,
+          "export-text": 7.0,
+          "infer-native": 9.5
+        },
+        "timeout_seconds": {
+          "prepare": 180,
+          "preprocess": 120,
+          "reference": 900,
+          "reference-int8": 900,
+          "reference-nf4": 900,
+          "export": 3600,
+          "export-vision": 900,
+          "export-text": 600,
+          "infer-native": 1800
+        }
+      },
+      "preflight": {
+        "available_memory_gib": 13.995532989501953,
+        "cpu_percent": 7.3,
+        "training_status": "completed",
+        "training_pid": 51272,
+        "training_global_step": 1083784,
+        "observation_error": null,
+        "gpu_available_memory_gib": 6.9013671875,
+        "gpu_total_memory_gib": 8.0,
+        "gpu_name": "NVIDIA GeForce RTX 3070"
+      },
+      "decision": {
+        "allowed": true,
+        "reasons": [],
+        "required_available_gib": 10.0
+      },
+      "status": "succeeded",
+      "worker_pid": 53384,
+      "result": {
+        "worker_status": "succeeded",
+        "limits": {
+          "pid": 32440,
+          "priority": 16384,
+          "affinity": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        "mode": "export-text-override",
+        "cache_hit": false,
+        "build_id": "aea1c6df3fd477a4cdf49ba21991782da00c04c2539dd8d93dceff801cfa4584",
+        "identity": {
+          "core_compiler_sha256": "4979309f72194be3782689844a1b4d6d1878b5ba91c3678a1319e0de03ef027f",
+          "override_compiler_sha256": "877a55806c345e4d88822b308123cc6fba673191c8d36419ff49bdbb7d0fd5e0",
+          "source_manifest_sha256": "556408dcb536105deb65ac0e1620238c5018885b286018465eebeeae3d278842",
+          "context_length": 768,
+          "max_prefill_tokens": 32,
+          "precision": "8da4w-group128-bf16-scales; feed_forward.w2 FP32; attention.wo FP32",
+          "versions": {
+            "torch": "2.14.0",
+            "executorch": "1.5.1",
+            "torchao": "0.18.0",
+            "transformers": "5.0.0rc1",
+            "safetensors": "0.8.0"
+          }
+        },
+        "model_id": "llava-hf/llava-1.5-7b-hf",
+        "recipe_revision": "a272c74b2481d8aff3aa6fc2c4bf891fe57334fb",
+        "hidden_size": 4096,
+        "vocab_size": 32064,
+        "num_layers": 32,
+        "context_length": 768,
+        "max_prefill_tokens": 32,
+        "validation_run": "20260930T020931632480Z-export-text-7d8f94",
+        "runtime_verified": true,
+        "component": "layer-21",
+        "verified_sequence_lengths": [
+          4,
+          1,
+          1,
+          4,
+          1
+        ],
+        "verified_max_prefill": 32,
+        "initialized_cache_bytes": 12582912,
+        "validation_policy": {
+          "max_relative_l2": 0.001,
+          "min_sqnr_db": 60,
+          "pointwise_gate": false,
+          "finite_and_shape_required": true
+        },
+        "max_relative_l2": 0.0003355723025207361,
+        "elapsed_seconds": 30.284265299793333,
+        "artifact": {
+          "path": "E:\\Projects\\llava-mobile\\models\\bundles\\text-overrides-aea1c6df3fd477a4\\layer-21.pte",
+          "bytes": 333941888,
+          "sha256": "a318db213e3b0d1b3ddeff47f3e579da5ab81d3453e3be852411d4e01975dc03",
+          "filename": "layer-21.pte"
+        }
+      },
+      "peak_worker_rss_mib": 2061.6015625,
+      "peak_job_committed_mib": 6119.6796875,
+      "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20260930T020931632480Z-export-text-7d8f94\\run.json",
+      "containment": {
+        "type": "windows_job_object",
+        "kill_on_close": true,
+        "process_tree_commit_limit_bytes": 11806363648
+      },
+      "worker_exit_code": 0,
+      "elapsed_seconds": 43.438000000081956,
+      "comparisons": {
+        "layer-21.comparison.json": [
+          {
+            "max_absolute_error": 0.0021511316299438477,
+            "relative_l2": 0.0003355723025207361,
+            "sqnr_db": 69.48427784356595,
+            "exact_match": false,
+            "pointwise_exceedances": 0
+          },
+          {
+            "max_absolute_error": 0.0013905763626098633,
+            "relative_l2": 0.00033229021864062075,
+            "sqnr_db": 69.5696488501962,
+            "exact_match": false,
+            "pointwise_exceedances": 0
+          },
+          {
+            "max_absolute_error": 0.0012628734111785889,
+            "relative_l2": 0.00031979101444782536,
+            "sqnr_db": 69.90267486623912,
+            "exact_match": false,
+            "pointwise_exceedances": 0
+          },
+          {
+            "max_absolute_error": 0.0021511316299438477,
+            "relative_l2": 0.0003355723025207361,
+            "sqnr_db": 69.48427784356595,
+            "exact_match": false,
+            "pointwise_exceedances": 0
+          },
+          {
+            "max_absolute_error": 0.0013905763626098633,
+            "relative_l2": 0.00033229021864062075,
+            "sqnr_db": 69.5696488501962,
+            "exact_match": false,
+            "pointwise_exceedances": 0
+          },
+          {
+            "max_absolute_error": 0.0006040334701538086,
+            "relative_l2": 3.9259500144864615e-05,
+            "sqnr_db": 88.12110468346657,
+            "exact_match": false,
+            "pointwise_exceedances": 0
+          }
+        ]
+      }
+    }
+  ]
+}

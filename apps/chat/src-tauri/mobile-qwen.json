@@ -1,0 +1,658 @@
+{
+  "schema": 1,
+  "id": "qwen3.5-0.8b-mobile-v1",
+  "modelId": "Qwen/Qwen3.5-0.8B",
+  "architecture": "qwen3.5",
+  "textBuildId": "2fc06364715b967f1860aea9cf38778875588b17-mrope4-v1",
+  "runtimeVersion": "1.5.1",
+  "runtimeCommit": "3b60683923245cf472b7323426920e15623ba361",
+  "contextLength": 512,
+  "maxPrefillTokens": 1,
+  "hiddenSize": 1024,
+  "vocabSize": 248320,
+  "layerCount": 24,
+  "imageTokens": 100,
+  "imageTokenId": 248056,
+  "eosTokenId": 248046,
+  "extraEosTokenIds": [
+    248044
+  ],
+  "maxNewTokens": 64,
+  "systemPrompt": "你是一个简洁、可靠的中文助手。",
+  "files": [
+    {
+      "path": "vision.pte",
+      "bytes": 396931840,
+      "sha256": "efc714c7a3bf0e5c67cd829847d6553c058889838ac2680d8c681b028d6bad19"
+    },
+    {
+      "path": "text/tied-embedding.bf16",
+      "bytes": 508559360,
+      "sha256": "3247e63f0f265462e2fba5316dfb2819941ea8ed62ab5b2c4904e4aab5b9d7aa"
+    },
+    {
+      "path": "text/norm.f32",
+      "bytes": 4096,
+      "sha256": "c8a5b9aa314d666bfa1bfe3b60c4b8810e6dc8bdb0a1f19f09c8598441239fe6"
+    },
+    {
+      "path": "text/layer-00.pte",
+      "bytes": 87663488,
+      "sha256": "84edeca15013e719ec900019a996ee44951469092351d5c13d9f179f5e7721af"
+    },
+    {
+      "path": "text/layer-01.pte",
+      "bytes": 87663488,
+      "sha256": "f6def45878ac2122271f363e317a64626f02273f6fdbe4c63decf93f905da670"
+    },
+    {
+      "path": "text/layer-02.pte",
+      "bytes": 87663488,
+      "sha256": "ca6435d9877deaa2bbb343f94f79bf8f334eb79d5616cb4027322ebd3cec1218"
+    },
+    {
+      "path": "text/layer-03.pte",
+      "bytes": 75012864,
+      "sha256": "54de1e6d11739f8d95aa88d1eb21ff9530622c7b0596e8d2a8c9c41b4c87842b"
+    },
+    {
+      "path": "text/layer-04.pte",
+      "bytes": 87663488,
+      "sha256": "82734cbda97569159a4e9826cfa7d25cb7e772c679070944407f6b41197066ad"
+    },
+    {
+      "path": "text/layer-05.pte",
+      "bytes": 87663488,
+      "sha256": "23c932f7240e13488c600eb2ecac9f542610213a47414289707188cf486d5fb1"
+    },
+    {
+      "path": "text/layer-06.pte",
+      "bytes": 87663488,
+      "sha256": "d05a218b2e5eb05c6ccbf2b339b51b6c0b9daf5ef90724307259da8da872feae"
+    },
+    {
+      "path": "text/layer-07.pte",
+      "bytes": 75012864,
+      "sha256": "65276f06c54e226d3324b8f99131f68f7229f5003e54f8fba8425fa5e5d54f75"
+    },
+    {
+      "path": "text/layer-08.pte",
+      "bytes": 87663488,
+      "sha256": "ad5ee3f923310097d0bcd0480c260a9e0d40b053a96c717eb54fd612a0919948"
+    },
+    {
+      "path": "text/layer-09.pte",
+      "bytes": 87663488,
+      "sha256": "5538de85cabbf4f3e13b917280258e283f15dc0028030121e62ba455ed84b0ed"
+    },
+    {
+      "path": "text/layer-10.pte",
+      "bytes": 87663488,
+      "sha256": "c344f7960976116235a2fa72d2f522ae0fd652e7b3e6e5b06ad53056fb348902"
+    },
+    {
+      "path": "text/layer-11.pte",
+      "bytes": 75012864,
+      "sha256": "1db490b9ed997e304e4ac74375e8dc82b2252b2a889859630d309ae07180cef9"
+    },
+    {
+      "path": "text/layer-12.pte",
+      "bytes": 87663488,
+      "sha256": "c8c59d0a44f849a70cd367f25bde2d1a76974704164cb748f54d31d1f9d4bf39"
+    },
+    {
+      "path": "text/layer-13.pte",
+      "bytes": 87663488,
+      "sha256": "8de7722a392e1e795e47ab37b037bc15dbb2b34404ee618250fd4f8c89d940cf"
+    },
+    {
+      "path": "text/layer-14.pte",
+      "bytes": 87663488,
+      "sha256": "8ef0cedcd251f871f3e0e01e56ce466716a57ec81e98cd87be4939ede16a7944"
+    },
+    {
+      "path": "text/layer-15.pte",
+      "bytes": 75012864,
+      "sha256": "d26c98df0fc2699d28197aadea6d915abc515ef74fa557773361b9e85c7fb31d"
+    },
+    {
+      "path": "text/layer-16.pte",
+      "bytes": 87663488,
+      "sha256": "27221414371c9b494da8176827b725b4046c529a0e0671a0080aef480a4309b7"
+    },
+    {
+      "path": "text/layer-17.pte",
+      "bytes": 87663488,
+      "sha256": "36f76546c44daa86c3d4962585e7a966f2d991346998b2ce329e74760d617cd6"
+    },
+    {
+      "path": "text/layer-18.pte",
+      "bytes": 87663488,
+      "sha256": "0bf930fa44aa30e191c1254d9f4f374c94d210924e0ec08da1089405bb82045c"
+    },
+    {
+      "path": "text/layer-19.pte",
+      "bytes": 75012864,
+      "sha256": "ca45a8f83e48f48a6dd9dce85c78772be0d16b493800352282e59d1bd12fd322"
+    },
+    {
+      "path": "text/layer-20.pte",
+      "bytes": 87663488,
+      "sha256": "1de2f7905b21c7befe071d8db5c37aa7ffef145663521de10d7038f764150354"
+    },
+    {
+      "path": "text/layer-21.pte",
+      "bytes": 87663488,
+      "sha256": "d6be3a06686e2b6e7b1eee8db1595492f1bd22239c39e8de1f0ff498dc8c2e83"
+    },
+    {
+      "path": "text/layer-22.pte",
+      "bytes": 87663488,
+      "sha256": "b78c2a6bf4c604798584b4264fd1a746d398cfd9dd234bcb56d74960c6c88a41"
+    },
+    {
+      "path": "text/layer-23.pte",
+      "bytes": 75012864,
+      "sha256": "f0af32c66ae33df580f54bb101a5ba1897634716eb546085ab5b28e7f1c4f1fe"
+    },
+    {
+      "path": "processor/chat_template.jinja",
+      "bytes": 7755,
+      "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80"
+    },
+    {
+      "path": "processor/config.json",
+      "bytes": 2907,
+      "sha256": "b90b86f35c8e6925ef74ee04d0e758f0a845c83a42089ad82bbaa948de9b4204"
+    },
+    {
+      "path": "processor/preprocessor_config.json",
+      "bytes": 390,
+      "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+    },
+    {
+      "path": "processor/tokenizer.json",
+      "bytes": 12807982,
+      "sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+    },
+    {
+      "path": "processor/tokenizer_config.json",
+      "bytes": 16709,
+      "sha256": "49e2b6e395f959f077f1e992b338919c0d4a9732fc6e613995e06557f843500c"
+    }
+  ],
+  "totalBytes": 2946351007,
+  "stateLayouts": [
+    {
+      "regions": [
+        [
+          0,
+          5464064,
+          98304
+        ],
+        [
+          0,
+          4194304,
+          1048576
+        ]
+      ],
+      "bytes": 1146880,
+      "plannedSizes": [
+        5611600
+      ],
+      "artifactSha256": "84edeca15013e719ec900019a996ee44951469092351d5c13d9f179f5e7721af"
+    },
+    {
+      "regions": [
+        [
+          0,
+          5464064,
+          98304
+        ],
+        [
+          0,
+          4194304,
+          1048576
+        ]
+      ],
+      "bytes": 1146880,
+      "plannedSizes": [
+        5611600
+      ],
+      "artifactSha256": "f6def45878ac2122271f363e317a64626f02273f6fdbe4c63decf93f905da670"
+    },
+    {
+      "regions": [
+        [
+          0,
+          5464064,
+          98304
+        ],
+        [
+          0,
+          4194304,
+          1048576
+        ]
+      ],
+      "bytes": 1146880,
+      "plannedSizes": [
+        5611600
+      ],
+      "artifactSha256": "ca6435d9877deaa2bbb343f94f79bf8f334eb79d5616cb4027322ebd3cec1218"
+    },
+    {
+      "regions": [
+        [
+          0,
+          15728640,
+          1048576
+        ],
+        [
+          0,
+          14680064,
+          1048576
+        ]
+      ],
+      "bytes": 2097152,
+      "plannedSizes": [
+        16832576
+      ],
+      "artifactSha256": "54de1e6d11739f8d95aa88d1eb21ff9530622c7b0596e8d2a8c9c41b4c87842b"
+    },
+    {
+      "regions": [
+        [
+          0,
+          5464064,
+          98304
+        ],
+        [
+          0,
+          4194304,
+          1048576
+        ]
+      ],
+      "bytes": 1146880,
+      "plannedSizes": [
+        5611600
+      ],
+      "artifactSha256": "82734cbda97569159a4e9826cfa7d25cb7e772c679070944407f6b41197066ad"
+    },
+    {
+      "regions": [
+        [
+          0,
+          5464064,
+          98304
+        ],
+        [
+          0,
+          4194304,
+          1048576
+        ]
+      ],
+      "bytes": 1146880,
+      "plannedSizes": [
+        5611600
+      ],
+      "artifactSha256": "23c932f7240e13488c600eb2ecac9f542610213a47414289707188cf486d5fb1"
+    },
+    {
+      "regions": [
+        [
+          0,
+          5464064,
+          98304
+        ],
+        [
+          0,
+          4194304,
+          1048576
+        ]
+      ],
+      "bytes": 1146880,
+      "plannedSizes": [
+        5611600
+      ],
+      "artifactSha256": "d05a218b2e5eb05c6ccbf2b339b51b6c0b9daf5ef90724307259da8da872feae"
+    },
+    {
+      "regions": [
+        [
+          0,
+          15728640,
+          1048576
+        ],
+        [
+          0,
+          14680064,
+          1048576
+        ]
+      ],
+      "bytes": 2097152,
+      "plannedSizes": [
+        16832576
+      ],
+      "artifactSha256": "65276f06c54e226d3324b8f99131f68f7229f5003e54f8fba8425fa5e5d54f75"
+    },
+    {
+      "regions": [
+        [
+          0,
+          5464064,
+          98304
+        ],
+        [
+          0,
+          4194304,
+          1048576
+        ]
+      ],
+      "bytes": 1146880,
+      "plannedSizes": [
+        5611600
+      ],
+      "artifactSha256": "ad5ee3f923310097d0bcd0480c260a9e0d40b053a96c717eb54fd612a0919948"
+    },
+    {
+      "regions": [
+        [
+          0,
+          5464064,
+          98304
+        ],
+        [
+          0,
+          4194304,
+          1048576
+        ]
+      ],
+      "bytes": 1146880,
+      "plannedSizes": [
+        5611600
+      ],
+      "artifactSha256": "5538de85cabbf4f3e13b917280258e283f15dc0028030121e62ba455ed84b0ed"
+    },
+    {
+      "regions": [
+        [
+          0,
+          5464064,
+          98304
+        ],
+        [
+          0,
+          4194304,
+          1048576
+        ]
+      ],
+      "bytes": 1146880,
+      "plannedSizes": [
+        5611600
+      ],
+      "artifactSha256": "c344f7960976116235a2fa72d2f522ae0fd652e7b3e6e5b06ad53056fb348902"
+    },
+    {
+      "regions": [
+        [
+          0,
+          15728640,
+          1048576
+        ],
+        [
+          0,
+          14680064,
+          1048576
+        ]
+      ],
+      "bytes": 2097152,
+      "plannedSizes": [
+        16832576
+      ],
+      "artifactSha256": "1db490b9ed997e304e4ac74375e8dc82b2252b2a889859630d309ae07180cef9"
+    },
+    {
+      "regions": [
+        [
+          0,
+          5464064,
+          98304
+        ],
+        [
+          0,
+          4194304,
+          1048576
+        ]
+      ],
+      "bytes": 1146880,
+      "plannedSizes": [
+        5611600
+      ],
+      "artifactSha256": "c8c59d0a44f849a70cd367f25bde2d1a76974704164cb748f54d31d1f9d4bf39"
+    },
+    {
+      "regions": [
+        [
+          0,
+          5464064,
+          98304
+        ],
+        [
+          0,
+          4194304,
+          1048576
+        ]
+      ],
+      "bytes": 1146880,
+      "plannedSizes": [
+        5611600
+      ],
+      "artifactSha256": "8de7722a392e1e795e47ab37b037bc15dbb2b34404ee618250fd4f8c89d940cf"
+    },
+    {
+      "regions": [
+        [
+          0,
+          5464064,
+          98304
+        ],
+        [
+          0,
+          4194304,
+          1048576
+        ]
+      ],
+      "bytes": 1146880,
+      "plannedSizes": [
+        5611600
+      ],
+      "artifactSha256": "8ef0cedcd251f871f3e0e01e56ce466716a57ec81e98cd87be4939ede16a7944"
+    },
+    {
+      "regions": [
+        [
+          0,
+          15728640,
+          1048576
+        ],
+        [
+          0,
+          14680064,
+          1048576
+        ]
+      ],
+      "bytes": 2097152,
+      "plannedSizes": [
+        16832576
+      ],
+      "artifactSha256": "d26c98df0fc2699d28197aadea6d915abc515ef74fa557773361b9e85c7fb31d"
+    },
+    {
+      "regions": [
+        [
+          0,
+          5464064,
+          98304
+        ],
+        [
+          0,
+          4194304,
+          1048576
+        ]
+      ],
+      "bytes": 1146880,
+      "plannedSizes": [
+        5611600
+      ],
+      "artifactSha256": "27221414371c9b494da8176827b725b4046c529a0e0671a0080aef480a4309b7"
+    },
+    {
+      "regions": [
+        [
+          0,
+          5464064,
+          98304
+        ],
+        [
+          0,
+          4194304,
+          1048576
+        ]
+      ],
+      "bytes": 1146880,
+      "plannedSizes": [
+        5611600
+      ],
+      "artifactSha256": "36f76546c44daa86c3d4962585e7a966f2d991346998b2ce329e74760d617cd6"
+    },
+    {
+      "regions": [
+        [
+          0,
+          5464064,
+          98304
+        ],
+        [
+          0,
+          4194304,
+          1048576
+        ]
+      ],
+      "bytes": 1146880,
+      "plannedSizes": [
+        5611600
+      ],
+      "artifactSha256": "0bf930fa44aa30e191c1254d9f4f374c94d210924e0ec08da1089405bb82045c"
+    },
+    {
+      "regions": [
+        [
+          0,
+          15728640,
+          1048576
+        ],
+        [
+          0,
+          14680064,
+          1048576
+        ]
+      ],
+      "bytes": 2097152,
+      "plannedSizes": [
+        16832576
+      ],
+      "artifactSha256": "ca45a8f83e48f48a6dd9dce85c78772be0d16b493800352282e59d1bd12fd322"
+    },
+    {
+      "regions": [
+        [
+          0,
+          5464064,
+          98304
+        ],
+        [
+          0,
+          4194304,
+          1048576
+        ]
+      ],
+      "bytes": 1146880,
+      "plannedSizes": [
+        5611600
+      ],
+      "artifactSha256": "1de2f7905b21c7befe071d8db5c37aa7ffef145663521de10d7038f764150354"
+    },
+    {
+      "regions": [
+        [
+          0,
+          5464064,
+          98304
+        ],
+        [
+          0,
+          4194304,
+          1048576
+        ]
+      ],
+      "bytes": 1146880,
+      "plannedSizes": [
+        5611600
+      ],
+      "artifactSha256": "d6be3a06686e2b6e7b1eee8db1595492f1bd22239c39e8de1f0ff498dc8c2e83"
+    },
+    {
+      "regions": [
+        [
+          0,
+          5464064,
+          98304
+        ],
+        [
+          0,
+          4194304,
+          1048576
+        ]
+      ],
+      "bytes": 1146880,
+      "plannedSizes": [
+        5611600
+      ],
+      "artifactSha256": "b78c2a6bf4c604798584b4264fd1a746d398cfd9dd234bcb56d74960c6c88a41"
+    },
+    {
+      "regions": [
+        [
+          0,
+          15728640,
+          1048576
+        ],
+        [
+          0,
+          14680064,
+          1048576
+        ]
+      ],
+      "bytes": 2097152,
+      "plannedSizes": [
+        16832576
+      ],
+      "artifactSha256": "f0af32c66ae33df580f54bb101a5ba1897634716eb546085ab5b28e7f1c4f1fe"
+    }
+  ],
+  "retainedLayers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "fingerprint": "099de7a076afa3b38c9d0a6520d51e87676de1dfad90c7fa2aa6120d49f2740c"
+}

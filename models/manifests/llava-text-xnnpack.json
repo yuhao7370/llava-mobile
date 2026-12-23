@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "bundle_manifest": "E:\\Projects\\llava-mobile\\models\\bundles\\text-mixed-0f3bb08bb85fa8c5\\manifest.json",
+  "build_id": "0f3bb08bb85fa8c52c8369d7b852b926cc8337e181fc45774856fdfb7126ff74",
+  "context_length": 768,
+  "component_count": 34,
+  "components_verified": true,
+  "full_generation_verified": true,
+  "verification_runs": [
+    "20260930T023312878320Z-infer-native-2937a5",
+    "20260930T023622758535Z-infer-native-752d0d"
+  ],
+  "verification_scope": "Windows CPU native runtime; one image, two questions in separate processes; not a quality benchmark",
+  "mobile_device_verified": false
+}

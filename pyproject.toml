@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llava-mobile-tools"
+version = "0.1.0"
+description = "Resource-aware local LLaVA preparation and experiment tools"
+requires-python = ">=3.12"
+dependencies = ["psutil>=7", "filelock>=3"]
+
+[project.scripts]
+llava-mobile = "llava_mobile.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests/unit"]
+pythonpath = ["src"]
+addopts = "-ra --basetemp=.dev/pytest-tmp"

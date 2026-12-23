@@ -1,0 +1,107 @@
+/* Desktop empty state: greeting and composer sit together in the vertical centre. */
+.chat-main.is-empty .chat-stage { flex: 0 1 auto; margin-top: auto; overflow: auto; scrollbar-width: thin; }
+.chat-main.is-empty .messages-scroll { height: auto; overflow: visible; }
+.chat-main.is-empty .welcome { min-height: 0; padding: 16px 24px 24px; }
+.chat-main.is-empty .composer-area { margin-bottom: auto; }
+
+/* Mobile shell */
+.app-shell.is-mobile .chat-header { height: 52px; padding: 0 6px; }
+.app-shell.is-mobile .model-selector { font-size: 16px; padding: 0 8px; }
+.app-shell.is-mobile .icon-button { width: 44px; height: 44px; }
+.app-shell.is-mobile .chat-main.is-empty .chat-stage { flex: 1; margin-top: 0; overflow: hidden; }
+.app-shell.is-mobile .chat-main.is-empty .messages-scroll { height: 100%; overflow: auto; }
+.app-shell.is-mobile .chat-main.is-empty .welcome { min-height: 100%; }
+.app-shell.is-mobile .chat-main.is-empty .composer-area { margin-bottom: 0; }
+
+.app-shell.is-mobile .sidebar { position: absolute; inset: 0 auto 0 0; z-index: 45; width: min(300px, calc(100% - 52px)); padding: 14px 12px 12px; transform: translateX(-100%); visibility: hidden; box-shadow: 10px 0 40px #00000018; border: 0; }
+.app-shell.is-mobile .sidebar-open { transform: translateX(0); visibility: visible; }
+.app-shell.is-mobile .history-row { min-height: 48px; }
+.app-shell.is-mobile .history-select { height: 48px; }
+.app-shell.is-mobile .session-more { opacity: 1; width: 44px; height: 44px; }
+.app-shell.is-mobile .new-chat-button, .app-shell.is-mobile .search-box, .app-shell.is-mobile .settings-button { height: 48px; }
+.app-shell.is-mobile .new-chat-button kbd, .app-shell.is-mobile .search-box kbd { display: none; }
+.drawer-backdrop { position: absolute; inset: 0; background: #0f152459; z-index: 40; cursor: default; }
+
+.app-shell.is-mobile .welcome { padding: 20px 20px 32px; }
+.app-shell.is-mobile .welcome-logo svg { width: 40px; height: 40px; }
+.app-shell.is-mobile .welcome h1 { font-size: 21px; margin-bottom: 22px; }
+.app-shell.is-mobile .suggestions { flex-direction: column; align-self: stretch; gap: 8px; }
+.app-shell.is-mobile .suggestions button { width: 100%; height: 46px; justify-content: flex-start; border-radius: 14px; padding: 0 18px; }
+
+.app-shell.is-mobile .message-list { padding: 4px 16px 20px; }
+.app-shell.is-mobile .message { margin-bottom: 24px; }
+.app-shell.is-mobile .user-content { max-width: 88%; }
+.app-shell.is-mobile .user-bubble { padding: 10px 14px; border-radius: 17px; }
+.app-shell.is-mobile .message-image { max-width: 220px; }
+.app-shell.is-mobile .message-image img { max-height: 220px; }
+.app-shell.is-mobile .message-actions { margin-left: -12px; }
+.app-shell.is-mobile .message-actions .icon-button { width: 44px; height: 44px; }
+
+.app-shell.is-mobile .composer-area { padding: 6px 12px 10px; }
+.app-shell.is-mobile .composer { padding: 12px 8px 8px; border-radius: 22px; }
+.app-shell.is-mobile .composer textarea { font-size: max(var(--body-size), 16px); padding: 0 8px; max-height: 112px; }
+.app-shell.is-mobile .composer-tools { margin-top: 6px; }
+.app-shell.is-mobile .send-button { width: 44px; height: 44px; }
+.app-shell.is-mobile .storage-error { padding: 8px 16px; }
+.app-shell.is-mobile .attachment-preview .icon-button { width: 44px; height: 44px; }
+
+.app-shell.is-mobile .modal-layer { padding: 14px; }
+.app-shell.is-mobile .modal { padding: 16px 18px 20px; border-radius: 18px; }
+.app-shell.is-mobile .image-modal > img { max-height: 55dvh; }
+.app-shell.is-mobile .segmented button { min-height: 44px; }
+.app-shell.is-mobile .toast .icon-button { width: 44px; height: 44px; }
+.app-shell.is-mobile .primary-button, .app-shell.is-mobile .secondary-button, .app-shell.is-mobile .danger-button { min-height: 46px; }
+.app-shell.is-mobile .action-sheet { align-self: flex-end; margin-bottom: 0; }
+
+/* Use the space above the IME. In very short windows keep touch targets in one
+   row; the draft scrolls internally and an attachment becomes a removable tile. */
+@container (max-height: 360px) {
+  .app-shell.is-mobile .composer-area { padding: 4px 8px 6px; }
+  .app-shell.is-mobile .composer { display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; gap: 4px; padding: 4px; border-radius: 18px; }
+  .app-shell.is-mobile .composer textarea { grid-column: 2; grid-row: 1; align-self: center; max-height: clamp(28px, calc(100cqh - 130px), 72px); }
+  .app-shell.is-mobile .composer-tools { display: contents; }
+  .app-shell.is-mobile .composer-tools > .icon-button:first-child { grid-column: 1; grid-row: 1; align-self: end; }
+  .app-shell.is-mobile .composer-tools > .icon-button:last-child { grid-column: 3; grid-row: 1; align-self: end; }
+  .app-shell.is-mobile .attachment-preview { grid-column: 1; grid-row: 1; align-self: end; position: relative; width: 44px; height: 44px; margin: 0; padding: 0; border: 0; }
+  .app-shell.is-mobile .attachment-preview img { width: 44px; height: 44px; }
+  .app-shell.is-mobile .attachment-preview span { display: none; }
+  .app-shell.is-mobile .attachment-preview .icon-button { position: absolute; inset: 0; background: #0005; color: #fff; margin: 0; }
+  .app-shell.is-mobile .composer:has(.attachment-preview) .composer-tools > .icon-button:first-child { visibility: hidden; }
+}
+
+/* Phone preview workbench */
+.preview-workbench { height: 100%; background: #eeeff2; color: var(--text); display: flex; flex-direction: column; }
+:root[data-theme="dark"] .preview-workbench { background: #101114; }
+.preview-toolbar { display: flex; align-items: center; gap: 12px; height: 60px; padding: 0 16px; border-bottom: 1px solid var(--line); background: var(--surface); flex-shrink: 0; }
+.preview-back { display: flex; gap: 8px; align-items: center; height: 40px; padding: 0 12px 0 8px; border-radius: 10px; color: var(--muted); font-size: 14px; transition: background .15s, color .15s; }
+.preview-back:hover { background: var(--hover); color: var(--text); }
+.preview-title { font-size: 14px; font-weight: 600; }
+.device-widths { display: flex; padding: 3px; border-radius: 9px; background: var(--side); margin-left: auto; }
+.device-widths button { width: 52px; height: 32px; font-size: 13px; border-radius: 7px; color: var(--muted); }
+.device-widths button[aria-pressed="true"] { background: var(--surface); color: var(--text); box-shadow: var(--shadow); }
+.keyboard-toggle { display: flex; align-items: center; gap: 8px; height: 38px; padding: 0 12px; border-radius: 10px; color: var(--muted); font-size: 14px; }
+.keyboard-toggle:hover { background: var(--hover); color: var(--text); }
+.keyboard-toggle.selected { background: var(--blue-soft); color: var(--blue); }
+.phone-stage { flex: 1; min-height: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 20px 12px 14px; }
+.device-frame { flex-shrink: 1; height: 844px; max-height: calc(100% - 26px); max-width: calc(100vw - 24px); display: flex; flex-direction: column; position: relative; border: 8px solid #26282d; border-radius: 42px; box-shadow: 0 18px 50px #12182a24; background: var(--bg); overflow: hidden; box-sizing: content-box; }
+:root[data-theme="dark"] .device-frame { border-color: #3a3d44; box-shadow: 0 18px 50px #0006; }
+.device-frame > .app-shell { flex: 1; height: auto; min-height: 0; --safe-area-top: 32px; --safe-area-bottom: 20px; --safe-area-left: 0px; --safe-area-right: 0px; }
+.device-frame[data-keyboard="open"] > .app-shell { --safe-area-bottom: 0px; }
+.phone-status { position: absolute; top: 0; left: 0; right: 0; z-index: 90; pointer-events: none; height: 32px; display: flex; align-items: center; justify-content: space-between; padding: 8px 22px 0; background: var(--bg); font-size: 12px; font-weight: 600; }
+.phone-status > div { display: flex; align-items: center; gap: 5px; }
+.gesture-bar { position: absolute; bottom: 0; left: 0; right: 0; z-index: 90; pointer-events: none; height: 20px; display: flex; align-items: center; justify-content: center; background: var(--bg); }
+.gesture-bar span { display: block; width: 100px; height: 4px; border-radius: 10px; background: var(--text); opacity: .85; }
+.preview-caption { font-size: 13px; color: var(--muted); line-height: 1; }
+.simulated-keyboard { height: 232px; flex-shrink: 0; padding: 8px 6px 20px; background: #dfe1e6; border-top: 1px solid var(--line); color: #4c515b; }
+:root[data-theme="dark"] .simulated-keyboard { background: #26282d; color: #c8cdd7; }
+.key-row { display: flex; justify-content: center; gap: 5px; margin-bottom: 6px; }
+.key-row > span { min-width: 8%; display: flex; align-items: center; justify-content: center; height: 40px; border-radius: 6px; background: var(--surface); box-shadow: 0 1px 1px #0000001f; font-size: 13px; }
+.key-row > .space-key { width: 55%; }
+
+@media (max-width: 700px) {
+  .preview-toolbar { height: auto; min-height: 58px; gap: 8px 12px; padding: 8px 12px; flex-wrap: wrap; }
+  .preview-back span { display: none; }
+  .device-widths { margin-left: auto; } .device-widths button { width: 40px; }
+  .keyboard-toggle span { display: none; }
+  .device-frame { border-width: 5px; max-width: calc(100vw - 32px); }
+}

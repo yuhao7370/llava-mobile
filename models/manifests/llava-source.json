@@ -1,0 +1,91 @@
+{
+  "model_id": "llava-hf/llava-1.5-7b-hf",
+  "revision": "b234b804b114d9e37bb655e11cbbb5f5e971b7a9",
+  "snapshot_path": "E:\\Projects\\llava-mobile\\.cache\\runtime\\artifacts\\huggingface\\hub\\models--llava-hf--llava-1.5-7b-hf\\snapshots\\b234b804b114d9e37bb655e11cbbb5f5e971b7a9",
+  "status": "downloaded_and_verified",
+  "tensor_count": 686,
+  "total_file_bytes": 14131146106,
+  "files": [
+    {
+      "name": "README.md",
+      "size": 5639,
+      "sha256": "36693f49ccf7bae2d1f328154cb30b075bc12f08f57917c8ea344bfa54edf423"
+    },
+    {
+      "name": "added_tokens.json",
+      "size": 41,
+      "sha256": "a94c56096001713e3eb9a34b1a545a8c1d5e8034ed2fb81f897c8cb54b420121"
+    },
+    {
+      "name": "chat_template.jinja",
+      "size": 674,
+      "sha256": "6fef09c05345e88b9f85e80bcb3491003332050750586568bdf91cfa81965d0c"
+    },
+    {
+      "name": "chat_template.json",
+      "size": 701,
+      "sha256": "854445c0a45532ecbee1ae9aa31d4be19644060a156f2c88456f50f584261543"
+    },
+    {
+      "name": "config.json",
+      "size": 950,
+      "sha256": "0bde54495c54bcc346064a0d314b010d1c4d3ca7f7e583b6f711949a35352c0f"
+    },
+    {
+      "name": "generation_config.json",
+      "size": 141,
+      "sha256": "3a6dc8c202be258023f58a03f804bdcacf138b8a2cc7492be2530e16945a0951"
+    },
+    {
+      "name": "model-00001-of-00003.safetensors",
+      "size": 4992930200,
+      "sha256": "c11dbf016ee7d35ee130c19b67e20eb04873996006f424b7bcbd453b6517ee66"
+    },
+    {
+      "name": "model-00002-of-00003.safetensors",
+      "size": 4957878440,
+      "sha256": "46df6c6e5fad297fe7fbca4963dcf180cb1d0528cabc884d1f603311fed01328"
+    },
+    {
+      "name": "model-00003-of-00003.safetensors",
+      "size": 4176137408,
+      "sha256": "4f06177c37ca13944e73b57dd6d051767b950dffc12400c700dfa2509c24c697"
+    },
+    {
+      "name": "model.safetensors.index.json",
+      "size": 70128,
+      "sha256": "73af906b5ac12aea6eddf104d482d2a50bca30b20d61ee9f6c5269d3427a6991"
+    },
+    {
+      "name": "preprocessor_config.json",
+      "size": 505,
+      "sha256": "a8d5e64ee5c07ff6d70142856d178ac39d0563da3612e32110fa824f5337b7a1"
+    },
+    {
+      "name": "processor_config.json",
+      "size": 173,
+      "sha256": "fef918d6ba333f72a066877965bc4a162308568ba62aa90c806caedf7b45d64e"
+    },
+    {
+      "name": "special_tokens_map.json",
+      "size": 552,
+      "sha256": "358c249e2fb29060c6b73157d428853b0c48710deffc8ee670ab1013880946c9"
+    },
+    {
+      "name": "tokenizer.json",
+      "size": 3619380,
+      "sha256": "30e1294abd835edfebb24618fce6f47c21ffb2b2802520d150bdee0b808b47cb"
+    },
+    {
+      "name": "tokenizer.model",
+      "size": 499723,
+      "sha256": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "size": 1451,
+      "sha256": "79b7f1ebceddf7235f3791c387d781818b0c7e7cf868d0e4f71896a55b949833"
+    }
+  ],
+  "inference_tested": false
+}

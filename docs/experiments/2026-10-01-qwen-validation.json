@@ -1,0 +1,844 @@
+{
+  "schema": 1,
+  "recorded_at": "2026-10-01T03:47:59.684901+00:00",
+  "base_commit": "eee4c05fcf700f09af8bc2bdf6d8fdfdf713acd7",
+  "model_source": {
+    "model_id": "Qwen/Qwen3.5-0.8B",
+    "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+    "snapshot_path": "E:\\Projects\\llava-mobile\\.cache\\runtime\\artifacts\\huggingface\\hub\\models--Qwen--Qwen3.5-0.8B\\snapshots\\2fc06364715b967f1860aea9cf38778875588b17",
+    "bundle_path": "E:\\Projects\\llava-mobile\\models\\bundles\\qwen3.5-0.8b-2fc06364715b967f",
+    "bundle_storage": "NTFS hardlinks; do not edit model files in place",
+    "verified_at": "2026-10-01T03:44:33.459389+00:00",
+    "status": "downloaded_and_verified",
+    "files": [
+      {
+        "name": "LICENSE",
+        "bytes": 11544,
+        "sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a"
+      },
+      {
+        "name": "README.md",
+        "bytes": 61705,
+        "sha256": "87a163af54f32fa608a0f8d3ac67945c53dd2b4a7c96740b3d7fdc28e8458864"
+      },
+      {
+        "name": "chat_template.jinja",
+        "bytes": 7755,
+        "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80"
+      },
+      {
+        "name": "config.json",
+        "bytes": 2907,
+        "sha256": "b90b86f35c8e6925ef74ee04d0e758f0a845c83a42089ad82bbaa948de9b4204"
+      },
+      {
+        "name": "merges.txt",
+        "bytes": 3353259,
+        "sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d"
+      },
+      {
+        "name": "model.safetensors-00001-of-00001.safetensors",
+        "bytes": 1746942600,
+        "sha256": "04b1c301231dd422b8860db31311ab2721511346a32cb1e079c4c4e5f1fe4696"
+      },
+      {
+        "name": "model.safetensors.index.json",
+        "bytes": 50900,
+        "sha256": "d8a08838a613b025eb7952ed9db11696213e57e76a375661ef5c12f9dd5dcf4e"
+      },
+      {
+        "name": "preprocessor_config.json",
+        "bytes": 390,
+        "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+      },
+      {
+        "name": "tokenizer.json",
+        "bytes": 12807982,
+        "sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+      },
+      {
+        "name": "tokenizer_config.json",
+        "bytes": 16709,
+        "sha256": "49e2b6e395f959f077f1e992b338919c0d4a9732fc6e613995e06557f843500c"
+      },
+      {
+        "name": "video_preprocessor_config.json",
+        "bytes": 385,
+        "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13"
+      },
+      {
+        "name": "vocab.json",
+        "bytes": 6722759,
+        "sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003"
+      }
+    ],
+    "total_file_bytes": 1769978895,
+    "tensor_count": 488,
+    "stored_parameters_by_group": {
+      "text": 752393024,
+      "vision": 100592896,
+      "other": 20452864
+    },
+    "stored_parameters_by_dtype": {
+      "BF16": 873436192,
+      "F32": 2592
+    },
+    "inference_tested": false
+  },
+  "reference": {
+    "schema_version": 1,
+    "run_id": "20261001T032736902492Z-reference-af25f1",
+    "kind": "reference",
+    "code_version": {
+      "commit": "eee4c05fcf700f09af8bc2bdf6d8fdfdf713acd7",
+      "dirty": true
+    },
+    "supervisor_pid": 36008,
+    "supervisor_creation_time": 1790825256.6346192,
+    "created_at": "2026-10-01T03:27:39.428562+00:00",
+    "parameters": {
+      "model_id": "Qwen/Qwen3.5-0.8B",
+      "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+      "stage": "reference",
+      "training_policy_reason": "User confirmed prior training finished; old dashboard offline. Override limited to this experiment, CPU only.",
+      "context_length": 512
+    },
+    "policy": {
+      "cpu_threads": 6,
+      "reserve_memory_gib": 3.0,
+      "max_start_cpu_percent": 75.0,
+      "block_heavy_while_training": false,
+      "allow_gpu": false,
+      "gpu_memory_limit_gib": 5.5,
+      "gpu_reserve_gib": 1.0,
+      "estimated_memory_gib": {
+        "prepare": 0.5,
+        "preprocess": 1.5,
+        "reference": 6.0,
+        "reference-int8": 11.0,
+        "reference-nf4": 9.5,
+        "export": 9.0,
+        "export-vision": 7.5,
+        "export-text": 7.0,
+        "infer-native": 9.5
+      },
+      "timeout_seconds": {
+        "prepare": 180,
+        "preprocess": 120,
+        "reference": 900,
+        "reference-int8": 900,
+        "reference-nf4": 900,
+        "export": 3600,
+        "export-vision": 900,
+        "export-text": 600,
+        "infer-native": 1800
+      }
+    },
+    "preflight": {
+      "available_memory_gib": 15.51123046875,
+      "cpu_percent": 5.6,
+      "training_status": "unknown",
+      "training_pid": null,
+      "training_global_step": null,
+      "observation_error": "URLError",
+      "gpu_available_memory_gib": 6.845703125,
+      "gpu_total_memory_gib": 8.0,
+      "gpu_name": "NVIDIA GeForce RTX 3070"
+    },
+    "decision": {
+      "allowed": true,
+      "reasons": [],
+      "required_available_gib": 9.0
+    },
+    "status": "succeeded",
+    "worker_pid": 50128,
+    "result": {
+      "worker_status": "succeeded",
+      "limits": {
+        "pid": 51376,
+        "priority": 16384,
+        "affinity": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ]
+      },
+      "model_id": "Qwen/Qwen3.5-0.8B",
+      "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+      "device": "cpu",
+      "dtype": "float32",
+      "versions": {
+        "torch": "2.14.0+cpu",
+        "transformers": "5.18.0",
+        "tokenizers": "0.23.2",
+        "safetensors": "0.8.0"
+      },
+      "load_ms": 2736.2515998538584,
+      "loading_info": {
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "mismatched_keys": [],
+        "error_msgs": []
+      },
+      "max_image_pixels": 147456,
+      "max_new_tokens": 96,
+      "sampling": "greedy; enable_thinking=False",
+      "cases": [
+        {
+          "id": "text-math",
+          "prompt": "2+3等于多少？只写答案。",
+          "answer": "5",
+          "generated_token_ids": [
+            20,
+            248046
+          ],
+          "input_tokens": 34,
+          "generated_tokens_including_eos": 2,
+          "preprocessing_ms": 102.86829993128777,
+          "warm_ttft_ms": 323.2667001429945,
+          "generation_ms": 494.54920017160475,
+          "decode_tokens_per_second": 5.838308057349494,
+          "image_grid_thw": null,
+          "image_sha256": null,
+          "contains_chinese": false,
+          "keyword_smoke_pass": true,
+          "keyword_smoke_expected": [
+            "5",
+            "五"
+          ],
+          "finish_reason": "eos"
+        },
+        {
+          "id": "text-chinese",
+          "prompt": "请用一句中文解释什么是离线运行。",
+          "answer": "离线运行是指将应用程序或程序完全从网络中移除，使其无法通过互联网访问，从而在本地环境中独立执行。",
+          "generated_token_ids": [
+            111657,
+            98836,
+            103722,
+            96123,
+            109934,
+            96348,
+            97900,
+            97898,
+            96200,
+            97034,
+            95789,
+            118583,
+            3709,
+            109279,
+            97996,
+            96580,
+            98439,
+            99978,
+            3709,
+            99131,
+            95772,
+            103862,
+            111937,
+            98663,
+            97328,
+            1710,
+            248046
+          ],
+          "input_tokens": 32,
+          "generated_tokens_including_eos": 27,
+          "preprocessing_ms": 1.612599939107895,
+          "warm_ttft_ms": 335.40700003504753,
+          "generation_ms": 4239.484000019729,
+          "decode_tokens_per_second": 6.65970471384197,
+          "image_grid_thw": null,
+          "image_sha256": null,
+          "contains_chinese": true,
+          "keyword_smoke_pass": true,
+          "keyword_smoke_expected": [
+            "网络",
+            "联网"
+          ],
+          "finish_reason": "eos"
+        },
+        {
+          "id": "image-pier",
+          "prompt": "请用一句中文描述图片中的主要内容，不要猜测拍摄地点。",
+          "answer": "这是一张宁静的湖景照片，一条长长的木制栈桥延伸至平静的湖面，远处是连绵的山脉和茂密的森林，天空晴朗，整体氛围宁静祥和。",
+          "generated_token_ids": [
+            104749,
+            96543,
+            97022,
+            101108,
+            96887,
+            96467,
+            100574,
+            3709,
+            100049,
+            117201,
+            141147,
+            101304,
+            97461,
+            137902,
+            147027,
+            133222,
+            3709,
+            105209,
+            95761,
+            127300,
+            111091,
+            97867,
+            95793,
+            99788,
+            113265,
+            100064,
+            3709,
+            101850,
+            127236,
+            3709,
+            101591,
+            99599,
+            111142,
+            117965,
+            1710,
+            248046
+          ],
+          "input_tokens": 139,
+          "generated_tokens_including_eos": 36,
+          "preprocessing_ms": 8.521399926394224,
+          "warm_ttft_ms": 1211.184100015089,
+          "generation_ms": 6418.162900023162,
+          "decode_tokens_per_second": 6.721748127713854,
+          "image_grid_thw": [
+            [
+              1,
+              20,
+              20
+            ]
+          ],
+          "image_sha256": "65d1bb1489bec8f5ac8943114ee38e7a6045b741564e7f73aab252df43054918",
+          "contains_chinese": true,
+          "keyword_smoke_pass": true,
+          "keyword_smoke_expected": [
+            "栈桥",
+            "码头",
+            "湖",
+            "桥"
+          ],
+          "finish_reason": "eos"
+        },
+        {
+          "id": "image-followup",
+          "prompt": "前景的栈桥主要是什么材质？简短回答。",
+          "answer": "木头",
+          "generated_token_ids": [
+            120517,
+            248046
+          ],
+          "input_tokens": 195,
+          "generated_tokens_including_eos": 2,
+          "preprocessing_ms": 5.191599950194359,
+          "warm_ttft_ms": 1463.0919001065195,
+          "generation_ms": 1625.8857001084834,
+          "decode_tokens_per_second": 6.142740079707801,
+          "image_grid_thw": [
+            [
+              1,
+              20,
+              20
+            ]
+          ],
+          "image_sha256": "65d1bb1489bec8f5ac8943114ee38e7a6045b741564e7f73aab252df43054918",
+          "contains_chinese": true,
+          "keyword_smoke_pass": true,
+          "keyword_smoke_expected": [
+            "木"
+          ],
+          "finish_reason": "eos"
+        },
+        {
+          "id": "image-red",
+          "prompt": "图片主要是什么颜色？只用中文回答颜色。",
+          "answer": "红色",
+          "generated_token_ids": [
+            101698,
+            248046
+          ],
+          "input_tokens": 136,
+          "generated_tokens_including_eos": 2,
+          "preprocessing_ms": 4.245999967679381,
+          "warm_ttft_ms": 1133.6175999604166,
+          "generation_ms": 1282.8202999662608,
+          "decode_tokens_per_second": 6.702291580251766,
+          "image_grid_thw": [
+            [
+              1,
+              20,
+              20
+            ]
+          ],
+          "image_sha256": "6734ba5404f457780c4eb79a8e48ba23ef2f54042bc51d13e65308dce6e8f07e",
+          "contains_chinese": true,
+          "keyword_smoke_pass": true,
+          "keyword_smoke_expected": [
+            "红"
+          ],
+          "finish_reason": "eos"
+        },
+        {
+          "id": "image-blue",
+          "prompt": "图片主要是什么颜色？只用中文回答颜色。",
+          "answer": "蓝色",
+          "generated_token_ids": [
+            104145,
+            248046
+          ],
+          "input_tokens": 136,
+          "generated_tokens_including_eos": 2,
+          "preprocessing_ms": 3.627099795266986,
+          "warm_ttft_ms": 1157.6680999714881,
+          "generation_ms": 1306.4643000252545,
+          "decode_tokens_per_second": 6.720601733368579,
+          "image_grid_thw": [
+            [
+              1,
+              20,
+              20
+            ]
+          ],
+          "image_sha256": "e2b6a68632e9abec008047c0058121d67681b21b504839d688d189f8afaaf8a9",
+          "contains_chinese": true,
+          "keyword_smoke_pass": true,
+          "keyword_smoke_expected": [
+            "蓝"
+          ],
+          "finish_reason": "eos"
+        }
+      ],
+      "formal_accuracy_evaluation": false,
+      "ttft_scope": "generation call through first output token; excludes load and preprocessing"
+    },
+    "peak_worker_rss_mib": 3855.84375,
+    "peak_job_committed_mib": 4605.77734375,
+    "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+    "report_path": "E:\\Projects\\llava-mobile\\runs\\20261001T032736902492Z-reference-af25f1\\run.json",
+    "containment": {
+      "type": "windows_job_object",
+      "kill_on_close": true,
+      "process_tree_commit_limit_bytes": 13433831424
+    },
+    "worker_exit_code": 0,
+    "elapsed_seconds": 31.014999999897555
+  },
+  "representative_text_layers": {
+    "schema_version": 1,
+    "run_id": "20261001T034244574316Z-export-34dd51",
+    "kind": "export",
+    "code_version": {
+      "commit": "eee4c05fcf700f09af8bc2bdf6d8fdfdf713acd7",
+      "dirty": true
+    },
+    "supervisor_pid": 18384,
+    "supervisor_creation_time": 1790826164.3040164,
+    "created_at": "2026-10-01T03:42:47.081161+00:00",
+    "parameters": {
+      "model_id": "Qwen/Qwen3.5-0.8B",
+      "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+      "stage": "export-layers",
+      "training_policy_reason": "User confirmed prior training finished; old dashboard offline. Override limited to this experiment, CPU only.",
+      "context_length": 512,
+      "reference_run": "E:\\Projects\\llava-mobile\\runs\\20261001T032736902492Z-reference-af25f1",
+      "vision_export_run": "E:\\Projects\\llava-mobile\\runs\\20261001T033631287573Z-export-a47914",
+      "layer_reference_run": "E:\\Projects\\llava-mobile\\runs\\20261001T033838277892Z-reference-74f5fd"
+    },
+    "policy": {
+      "cpu_threads": 6,
+      "reserve_memory_gib": 3.0,
+      "max_start_cpu_percent": 75.0,
+      "block_heavy_while_training": false,
+      "allow_gpu": false,
+      "gpu_memory_limit_gib": 5.5,
+      "gpu_reserve_gib": 1.0,
+      "estimated_memory_gib": {
+        "prepare": 0.5,
+        "preprocess": 1.5,
+        "reference": 6.0,
+        "reference-int8": 11.0,
+        "reference-nf4": 9.5,
+        "export": 9.0,
+        "export-vision": 7.5,
+        "export-text": 7.0,
+        "infer-native": 9.5
+      },
+      "timeout_seconds": {
+        "prepare": 180,
+        "preprocess": 120,
+        "reference": 900,
+        "reference-int8": 900,
+        "reference-nf4": 900,
+        "export": 3600,
+        "export-vision": 900,
+        "export-text": 600,
+        "infer-native": 1800
+      }
+    },
+    "preflight": {
+      "available_memory_gib": 16.26025390625,
+      "cpu_percent": 1.7,
+      "training_status": "unknown",
+      "training_pid": null,
+      "training_global_step": null,
+      "observation_error": "URLError",
+      "gpu_available_memory_gib": 6.8505859375,
+      "gpu_total_memory_gib": 8.0,
+      "gpu_name": "NVIDIA GeForce RTX 3070"
+    },
+    "decision": {
+      "allowed": true,
+      "reasons": [],
+      "required_available_gib": 12.0
+    },
+    "status": "succeeded",
+    "worker_pid": 6496,
+    "result": {
+      "worker_status": "succeeded",
+      "limits": {
+        "pid": 58792,
+        "priority": 16384,
+        "affinity": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ]
+      },
+      "stage": "export-layers",
+      "layers": [
+        {
+          "layer": 0,
+          "type": "linear_attention",
+          "artifact": {
+            "path": "E:\\Projects\\llava-mobile\\runs\\20261001T034244574316Z-export-34dd51\\qwen-layer-00-fp32.pte",
+            "bytes": 87662720,
+            "sha256": "e3b17bc4a384960d18dfa1794275d1ed4cfcb58209b6177ffacaaa9a89c949e0"
+          },
+          "cabi": {
+            "platform": "Windows x86-64",
+            "samples": 37,
+            "max_absolute_error": 1.8477439880371094e-06,
+            "passed": true
+          },
+          "samples": 37,
+          "initialized_cache_bytes": 1146880,
+          "eager_max_absolute_error": 2.384185791015625e-07,
+          "native_max_absolute_error": 1.8477439880371094e-06
+        },
+        {
+          "layer": 3,
+          "type": "full_attention",
+          "artifact": {
+            "path": "E:\\Projects\\llava-mobile\\runs\\20261001T034244574316Z-export-34dd51\\qwen-layer-03-fp32.pte",
+            "bytes": 75011200,
+            "sha256": "18cc398e05a8020aa5c3d76adada70533cf65feefb53f01aafd534c08b29692f"
+          },
+          "cabi": {
+            "platform": "Windows x86-64",
+            "samples": 37,
+            "max_absolute_error": 8.344650268554688e-07,
+            "passed": true
+          },
+          "samples": 37,
+          "initialized_cache_bytes": 1048576,
+          "eager_max_absolute_error": 1.4901161193847656e-07,
+          "native_max_absolute_error": 8.344650268554688e-07
+        }
+      ],
+      "runtime_verified": true,
+      "scope": "two representative real-weight FP32 layers with cache/reset; not full model or Android"
+    },
+    "peak_worker_rss_mib": 998.96484375,
+    "peak_job_committed_mib": 4207.12109375,
+    "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+    "report_path": "E:\\Projects\\llava-mobile\\runs\\20261001T034244574316Z-export-34dd51\\run.json",
+    "containment": {
+      "type": "windows_job_object",
+      "kill_on_close": true,
+      "process_tree_commit_limit_bytes": 14238089216
+    },
+    "worker_exit_code": 0,
+    "elapsed_seconds": 36.01600000006147
+  },
+  "vision_component": {
+    "schema_version": 1,
+    "run_id": "20261001T034320919615Z-export-170788",
+    "kind": "export",
+    "code_version": {
+      "commit": "eee4c05fcf700f09af8bc2bdf6d8fdfdf713acd7",
+      "dirty": true
+    },
+    "supervisor_pid": 36552,
+    "supervisor_creation_time": 1790826200.6377945,
+    "created_at": "2026-10-01T03:43:23.440454+00:00",
+    "parameters": {
+      "model_id": "Qwen/Qwen3.5-0.8B",
+      "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+      "stage": "lower-vision",
+      "training_policy_reason": "User confirmed prior training finished; old dashboard offline. Override limited to this experiment, CPU only.",
+      "context_length": 512,
+      "reference_run": "E:\\Projects\\llava-mobile\\runs\\20261001T032736902492Z-reference-af25f1",
+      "vision_export_run": "E:\\Projects\\llava-mobile\\runs\\20261001T033631287573Z-export-a47914",
+      "layer_reference_run": "E:\\Projects\\llava-mobile\\runs\\20261001T033838277892Z-reference-74f5fd"
+    },
+    "policy": {
+      "cpu_threads": 6,
+      "reserve_memory_gib": 3.0,
+      "max_start_cpu_percent": 75.0,
+      "block_heavy_while_training": false,
+      "allow_gpu": false,
+      "gpu_memory_limit_gib": 5.5,
+      "gpu_reserve_gib": 1.0,
+      "estimated_memory_gib": {
+        "prepare": 0.5,
+        "preprocess": 1.5,
+        "reference": 6.0,
+        "reference-int8": 11.0,
+        "reference-nf4": 9.5,
+        "export": 9.0,
+        "export-vision": 7.5,
+        "export-text": 7.0,
+        "infer-native": 9.5
+      },
+      "timeout_seconds": {
+        "prepare": 180,
+        "preprocess": 120,
+        "reference": 900,
+        "reference-int8": 900,
+        "reference-nf4": 900,
+        "export": 3600,
+        "export-vision": 900,
+        "export-text": 600,
+        "infer-native": 1800
+      }
+    },
+    "preflight": {
+      "available_memory_gib": 16.12152099609375,
+      "cpu_percent": 0.0,
+      "training_status": "unknown",
+      "training_pid": null,
+      "training_global_step": null,
+      "observation_error": "URLError",
+      "gpu_available_memory_gib": 6.849609375,
+      "gpu_total_memory_gib": 8.0,
+      "gpu_name": "NVIDIA GeForce RTX 3070"
+    },
+    "decision": {
+      "allowed": true,
+      "reasons": [],
+      "required_available_gib": 12.0
+    },
+    "status": "succeeded",
+    "worker_pid": 26968,
+    "result": {
+      "worker_status": "succeeded",
+      "limits": {
+        "pid": 32108,
+        "priority": 16384,
+        "affinity": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ]
+      },
+      "stage": "lower-vision",
+      "artifact": {
+        "path": "E:\\Projects\\llava-mobile\\runs\\20261001T034320919615Z-export-170788\\qwen3.5-0.8b-vision-fp32.pte",
+        "bytes": 396931840,
+        "sha256": "efc714c7a3bf0e5c67cd829847d6553c058889838ac2680d8c681b028d6bad19"
+      },
+      "output_shape": [
+        100,
+        1024
+      ],
+      "max_absolute_error": 3.6075711250305176e-05,
+      "relative_l2": 1.2103983863198664e-05,
+      "runtime_verified": true,
+      "cabi": {
+        "platform": "Windows x86-64",
+        "samples": 1,
+        "max_absolute_error": 3.6075711250305176e-05,
+        "passed": true
+      },
+      "portable_operators": [
+        "aten.gelu.out (approximate=tanh)"
+      ],
+      "scope": "one fixed image grid CPU component; not full VLM or Android"
+    },
+    "peak_worker_rss_mib": 2141.57421875,
+    "peak_job_committed_mib": 2396.06640625,
+    "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+    "report_path": "E:\\Projects\\llava-mobile\\runs\\20261001T034320919615Z-export-170788\\run.json",
+    "containment": {
+      "type": "windows_job_object",
+      "kill_on_close": true,
+      "process_tree_commit_limit_bytes": 14089125888
+    },
+    "worker_exit_code": 0,
+    "elapsed_seconds": 73.34400000004098
+  },
+  "attempts": [
+    {
+      "run_id": "20261001T032557606660Z-reference-fce84f",
+      "stage": "reference",
+      "status": "failed",
+      "elapsed_seconds": 42.0,
+      "peak_job_committed_mib": 4629.03515625,
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20261001T032557606660Z-reference-fce84f\\run.json",
+      "error_tail": "308dce6e8f07e\", \"contains_chinese\": true, \"keyword_smoke_pass\": true, \"keyword_smoke_expected\": [\"红\"], \"finish_reason\": \"eos\"}\nRun image-blue: 136 input tokens\n{\"id\": \"image-blue\", \"prompt\": \"图片主要是什么颜色？只用中文回答颜色。\", \"answer\": \"蓝色\", \"generated_token_ids\": [104145, 248046], \"input_tokens\": 136, \"generated_tokens_including_eos\": 2, \"preprocessing_ms\": 3.508100053295493, \"warm_ttft_ms\": 1181.87339999713, \"generation_ms\": 1333.9927000924945, \"decode_tokens_per_second\": 6.573787805841167, \"image_grid_thw\": [[1, 20, 20]], \"image_sha256\": \"e2b6a68632e9abec008047c0058121d67681b21b504839d688d189f8afaaf8a9\", \"contains_chinese\": true, \"keyword_smoke_pass\": true, \"keyword_smoke_expected\": [\"蓝\"], \"finish_reason\": \"eos\"}\nTraceback (most recent call last):\n  File \"E:\\Projects\\llava-mobile\\scripts\\validate_qwen.py\", line 145, in <module>\n    if __name__ == \"__main__\": raise SystemExit(main())\n                                                ^^^^^^\n  File \"E:\\Projects\\llava-mobile\\scripts\\validate_qwen.py\", line 129, in main\n    write_json(output / \"worker-result.json\", {\"worker_status\":\"succeeded\",\"limits\":limits,**result})\n  File \"E:\\Projects\\llava-mobile\\src\\llava_mobile\\jobs.py\", line 22, in write_json\n    temporary.write_text(json.dumps(value, ensure_ascii=False, indent=2) + \"\\n\", encoding=\"utf-8\")\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\<user>\\micromamba\\envs\\py312\\Lib\\json\\__init__.py\", line 238, in dumps\n    **kw).encode(obj)\n          ^^^^^^^^^^^\n  File \"C:\\Users\\<user>\\micromamba\\envs\\py312\\Lib\\json\\encoder.py\", line 202, in encode\n    chunks = list(chunks)\n             ^^^^^^^^^^^^\n  File \"C:\\Users\\<user>\\micromamba\\envs\\py312\\Lib\\json\\encoder.py\", line 432, in _iterencode\n    yield from _iterencode_dict(o, _current_indent_level)\n  File \"C:\\Users\\<user>\\micromamba\\envs\\py312\\Lib\\json\\encoder.py\", line 406, in _iterencode_dict\n    yield from chunks\n  File \"C:\\Users\\<user>\\micromamba\\envs\\py312\\Lib\\json\\encoder.py\", line 406, in _iterencode_dict\n    yield from chunks\n  File \"C:\\Users\\<user>\\micromamba\\envs\\py312\\Lib\\json\\encoder.py\", line 439, in _iterencode\n    o = _default(o)\n        ^^^^^^^^^^^\n  File \"C:\\Users\\<user>\\micromamba\\envs\\py312\\Lib\\json\\encoder.py\", line 180, in default\n    raise TypeError(f'Object of type {o.__class__.__name__} '\nTypeError: Object of type set is not JSON serializable\n"
+    },
+    {
+      "run_id": "20261001T032736902492Z-reference-af25f1",
+      "stage": "reference",
+      "status": "succeeded",
+      "elapsed_seconds": 31.014999999897555,
+      "peak_job_committed_mib": 4605.77734375,
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20261001T032736902492Z-reference-af25f1\\run.json"
+    },
+    {
+      "run_id": "20261001T033039564101Z-export-978030",
+      "stage": "export-text",
+      "status": "failed",
+      "elapsed_seconds": 18.531999999890104,
+      "peak_job_committed_mib": 3860.81640625,
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20261001T033039564101Z-export-978030\\run.json",
+      "error_tail": "s\\validate_qwen.py\", line 151, in <module>\n    if __name__ == \"__main__\": raise SystemExit(main())\n                                                ^^^^^^\n  File \"E:\\Projects\\llava-mobile\\scripts\\validate_qwen.py\", line 129, in main\n    result=run(args.stage, output, request[\"parameters\"])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\Projects\\llava-mobile\\scripts\\qwen_export_probe.py\", line 129, in run\n    return {\"export-text\":export_text,\"native-text\":native_text,\"export-vision\":export_vision,\"lower-vision\":lower_vision}[stage](output,parameters)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\Projects\\llava-mobile\\scripts\\qwen_export_probe.py\", line 45, in export_text\n    result=Path(export_llama(cfg))\n                ^^^^^^^^^^^^^^^^^\n  File \"E:\\Projects\\llava-mobile\\.venv\\Lib\\site-packages\\executorch\\examples\\models\\llama\\export_llama_lib.py\", line 742, in export_llama\n    builder = _export_llama(llm_config)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\Projects\\llava-mobile\\.venv\\Lib\\site-packages\\executorch\\examples\\models\\llama\\export_llama_lib.py\", line 1770, in _export_llama\n    builder_manager = _prepare_for_llama_export(llm_config)\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\Projects\\llava-mobile\\.venv\\Lib\\site-packages\\executorch\\examples\\models\\llama\\export_llama_lib.py\", line 882, in _prepare_for_llama_export\n    edge_manager = _load_llama_model(llm_config)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\Projects\\llava-mobile\\.venv\\Lib\\site-packages\\executorch\\examples\\models\\llama\\export_llama_lib.py\", line 1978, in _load_llama_model\n    ) = EagerModelFactory.create_model(\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\Projects\\llava-mobile\\.venv\\Lib\\site-packages\\executorch\\examples\\models\\model_factory.py\", line 44, in create_model\n    model = model_class(**kwargs)\n            ^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\Projects\\llava-mobile\\.venv\\Lib\\site-packages\\executorch\\examples\\models\\llama\\model.py\", line 66, in __init__\n    with open(params_path, \"r\") as f:\n         ^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'E:\\\\Projects\\\\llava-mobile\\\\.venv\\\\Lib\\\\site-packages\\\\executorch\\\\examples\\\\models\\\\qwen3_5\\\\config\\\\0_8b_config.json'\n"
+    },
+    {
+      "run_id": "20261001T033150013801Z-export-f28d9e",
+      "stage": "export-text",
+      "status": "failed",
+      "elapsed_seconds": 33.75,
+      "peak_job_committed_mib": 13104.94140625,
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20261001T033150013801Z-export-f28d9e\\run.json",
+      "error_tail": "ojects\\llava-mobile\\.venv\\Lib\\site-packages\\torch\\_dynamo\\convert_frame.py\", line 1598 in compile_frame\n  File \"E:\\Projects\\llava-mobile\\.venv\\Lib\\site-packages\\torch\\_dynamo\\convert_frame.py\", line 1484 in _fullgraph_capture_frame\n  File \"E:\\Projects\\llava-mobile\\.venv\\Lib\\site-packages\\torch\\_dynamo\\convert_frame.py\", line 1436 in fullgraph_capture\n  File \"E:\\Projects\\llava-mobile\\.venv\\Lib\\site-packages\\torch\\_dynamo\\functional_export.py\", line 1005 in inner\n  File \"E:\\Projects\\llava-mobile\\.venv\\Lib\\site-packages\\torch\\export\\_trace.py\", line 1073 in _export_to_torch_ir\n  File \"E:\\Projects\\llava-mobile\\.venv\\Lib\\site-packages\\torch\\export\\_trace.py\", line 1766 in _strict_export\n  File \"E:\\Projects\\llava-mobile\\.venv\\Lib\\site-packages\\torch\\export\\_trace.py\", line 2482 in _export_for_training\n  File \"E:\\Projects\\llava-mobile\\.venv\\Lib\\site-packages\\torch\\export\\exported_program.py\", line 124 in wrapper\n  File \"E:\\Projects\\llava-mobile\\.venv\\Lib\\site-packages\\torch\\export\\_trace.py\", line 1485 in wrapper\n  File \"E:\\Projects\\llava-mobile\\.venv\\Lib\\site-packages\\torch\\export\\_trace.py\", line 2699 in _export\n  File \"E:\\Projects\\llava-mobile\\.venv\\Lib\\site-packages\\torch\\_utils_internal.py\", line 114 in wrapper_function\n  File \"E:\\Projects\\llava-mobile\\.venv\\Lib\\site-packages\\torch\\export\\exported_program.py\", line 124 in wrapper\n  File \"E:\\Projects\\llava-mobile\\.venv\\Lib\\site-packages\\torch\\export\\_trace.py\", line 1485 in wrapper\n  File \"E:\\Projects\\llava-mobile\\.venv\\Lib\\site-packages\\torch\\export\\__init__.py\", line 226 in export\n  File \"E:\\Projects\\llava-mobile\\.venv\\Lib\\site-packages\\executorch\\extension\\llm\\export\\builder.py\", line 219 in _export\n  File \"E:\\Projects\\llava-mobile\\.venv\\Lib\\site-packages\\executorch\\extension\\llm\\export\\builder.py\", line 237 in export\n  File \"E:\\Projects\\llava-mobile\\.venv\\Lib\\site-packages\\executorch\\examples\\models\\llama\\export_llama_lib.py\", line 1779 in _export_llama\n  File \"E:\\Projects\\llava-mobile\\.venv\\Lib\\site-packages\\executorch\\examples\\models\\llama\\export_llama_lib.py\", line 742 in export_llama\n  File \"E:\\Projects\\llava-mobile\\scripts\\qwen_export_probe.py\", line 45 in export_text\n  File \"E:\\Projects\\llava-mobile\\scripts\\qwen_export_probe.py\", line 130 in run\n  File \"E:\\Projects\\llava-mobile\\scripts\\validate_qwen.py\", line 129 in main\n  File \"E:\\Projects\\llava-mobile\\scripts\\validate_qwen.py\", line 151 in <module>\n"
+    },
+    {
+      "run_id": "20261001T033245482751Z-export-b386d5",
+      "stage": "export-vision",
+      "status": "failed",
+      "elapsed_seconds": 18.265000000130385,
+      "peak_job_committed_mib": 4320.23046875,
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20261001T033245482751Z-export-b386d5\\run.json",
+      "error_tail": "de\n    return self.evaluate_expr(\n           ^^^^^^^^^^^^^^^^^^^\n  File \"E:\\Projects\\llava-mobile\\.venv-qwen\\Lib\\site-packages\\torch\\fx\\experimental\\symbolic_shapes.py\", line 8610, in evaluate_expr\n    return self._inner_evaluate_expr(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\Projects\\llava-mobile\\.venv-qwen\\Lib\\site-packages\\torch\\fx\\experimental\\recording.py\", line 298, in wrapper\n    return retlog(fn(*args, **kwargs))\n                  ^^^^^^^^^^^^^^^^^^^\n  File \"E:\\Projects\\llava-mobile\\.venv-qwen\\Lib\\site-packages\\torch\\fx\\experimental\\symbolic_shapes.py\", line 8633, in _inner_evaluate_expr\n    return self._evaluate_expr(\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\Projects\\llava-mobile\\.venv-qwen\\Lib\\site-packages\\torch\\fx\\experimental\\symbolic_shapes.py\", line 8866, in _evaluate_expr\n    raise self._make_data_dependent_error(\ntorch.fx.experimental.symbolic_shapes.GuardOnDataDependentSymNode: Could not guard on data-dependent expression Eq(u7, 0) (unhinted: Eq(u7, 0)).  (Size-like symbols: u7)\n\nconsider using data-dependent friendly APIs such as guard_or_false, guard_or_true and statically_known_true.\nCaused by: (_refs\\__init__.py:4417 in unbind)\nFor more information, run with TORCH_LOGS=\"dynamic\"\nFor extended logs when we create symbols, also add TORCHDYNAMO_EXTENDED_DEBUG_CREATE_SYMBOL=\"u7\"\nIf you suspect the guard was triggered from C++, add TORCHDYNAMO_EXTENDED_DEBUG_CPP=1\nFor more debugging help, see https://docs.google.com/document/d/1HSuTTVvYH1pTew89Rtpeu84Ht3nQEFTYhAX3Ypa_xJs/edit?usp=sharing\n\nFor C++ stack trace, run with TORCHDYNAMO_EXTENDED_DEBUG_CPP=1\n\nThe following call raised this error:\n  File \"E:\\Projects\\llava-mobile\\.venv-qwen\\Lib\\site-packages\\transformers\\models\\qwen3_5\\modeling_qwen3_5.py\", line 1069, in forward\n    torch.split(tensor, lengths.tolist(), dim=2) for tensor in (query_states, key_states, value_states)\n\nTo fix the error, insert one of the following checks before this call:\n  1. torch._check(lengths.shape[0] == 0)\n  2. torch._check(lengths.shape[0] != 0)\n\n(These suggested fixes were derived by replacing `u7` with lengths.shape[0] in Eq(u7, 0) and its negation.)\n\nThe error above occurred when calling torch.export.export. If you would like to view some more information about this error, and get a list of all other errors that may occur in your export call, you can replace your `export()` call with `draft_export()`.\n"
+    },
+    {
+      "run_id": "20261001T033631287573Z-export-a47914",
+      "stage": "export-vision",
+      "status": "succeeded",
+      "elapsed_seconds": 18.719000000040978,
+      "peak_job_committed_mib": 4320.0546875,
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20261001T033631287573Z-export-a47914\\run.json"
+    },
+    {
+      "run_id": "20261001T033732070928Z-export-4bef7a",
+      "stage": "lower-vision",
+      "status": "failed",
+      "elapsed_seconds": 65.875,
+      "peak_job_committed_mib": 2036.6796875,
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20261001T033732070928Z-export-4bef7a\\run.json",
+      "error_tail": "W1001 11:37:41.773000 55796 Lib\\site-packages\\torch\\utils\\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.\n[cpuinfo_utils.cpp:71] Reading file /sys/devices/soc0/image_version\n[cpuinfo_utils.cpp:87] Failed to open midr file /sys/devices/soc0/image_version\n[cpuinfo_utils.cpp:100] Reading file /sys/devices/system/cpu/cpu0/regs/identification/midr_el1\n[cpuinfo_utils.cpp:109] Failed to open midr file /sys/devices/system/cpu/cpu0/regs/identification/midr_el1\n[cpuinfo_utils.cpp:125] CPU info and manual query on # of cpus dont match.\nTraceback (most recent call last):\n  File \"E:\\Projects\\llava-mobile\\scripts\\validate_qwen.py\", line 151, in <module>\n    if __name__ == \"__main__\": raise SystemExit(main())\n                                                ^^^^^^\n  File \"E:\\Projects\\llava-mobile\\scripts\\validate_qwen.py\", line 129, in main\n    result=run(args.stage, output, request[\"parameters\"])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\Projects\\llava-mobile\\scripts\\qwen_export_probe.py\", line 261, in run\n    return {\"export-text\":export_text,\"native-text\":native_text,\"export-vision\":export_vision,\"lower-vision\":lower_vision,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\Projects\\llava-mobile\\scripts\\qwen_export_probe.py\", line 252, in lower_vision\n    torch.testing.assert_close(actual,baseline[\"expected\"],atol=2e-4,rtol=1e-3)\n  File \"E:\\Projects\\llava-mobile\\.venv\\Lib\\site-packages\\torch\\testing\\_comparison.py\", line 1689, in assert_close\n    raise error_metas[0].to_error(msg)\nAssertionError: Tensor-likes are not close!\n\nMismatched elements: 59040 / 102400 (57.7%)\nGreatest absolute difference: 0.029208898544311523 at index (85, 0) (up to 0.0002 allowed)\nGreatest relative difference: 198.49620056152344 at index (73, 1016) (up to 0.001 allowed)\n"
+    },
+    {
+      "run_id": "20261001T033838277892Z-reference-74f5fd",
+      "stage": "layer-reference",
+      "status": "succeeded",
+      "elapsed_seconds": 19.75,
+      "peak_job_committed_mib": 4389.375,
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20261001T033838277892Z-reference-74f5fd\\run.json"
+    },
+    {
+      "run_id": "20261001T033949564021Z-export-34c543",
+      "stage": "export-layers",
+      "status": "failed",
+      "elapsed_seconds": 25.531999999890104,
+      "peak_job_committed_mib": 3963.45703125,
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20261001T033949564021Z-export-34c543\\run.json",
+      "error_tail": "im order: [\n[operator_registry.cpp:278] 0,\n[operator_registry.cpp:278] 1,\n[operator_registry.cpp:278] 2,\n[operator_registry.cpp:278] ]\n[operator_registry.cpp:278] dtype: 6 | dim order: [\n[operator_registry.cpp:278] 0,\n[operator_registry.cpp:278] 1,\n[operator_registry.cpp:278] 2,\n[operator_registry.cpp:278] ]\n[operator_registry.cpp:278] dtype: 6 | dim order: [\n[operator_registry.cpp:278] 0,\n[operator_registry.cpp:278] 1,\n[operator_registry.cpp:278] 2,\n[operator_registry.cpp:278] 3,\n[operator_registry.cpp:278] ]\n[operator_registry.cpp:278] dtype: 6 | dim order: [\n[operator_registry.cpp:278] 0,\n[operator_registry.cpp:278] 1,\n[operator_registry.cpp:278] 2,\n[operator_registry.cpp:278] 3,\n[operator_registry.cpp:278] ]\n[operator_registry.cpp:278] dtype: 6 | dim order: [\n[operator_registry.cpp:278] 0,\n[operator_registry.cpp:278] 1,\n[operator_registry.cpp:278] 2,\n[operator_registry.cpp:278] 3,\n[operator_registry.cpp:278] ]\n[method.cpp:826] Missing operator: [10] llama::gated_delta_rule.out\n[method.cpp:1133] There are 1 instructions don't have corresponding operator registered. See logs for details\nTraceback (most recent call last):\n  File \"E:\\Projects\\llava-mobile\\scripts\\validate_qwen.py\", line 151, in <module>\n    if __name__ == \"__main__\": raise SystemExit(main())\n                                                ^^^^^^\n  File \"E:\\Projects\\llava-mobile\\scripts\\validate_qwen.py\", line 129, in main\n    result=run(args.stage, output, request[\"parameters\"])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\Projects\\llava-mobile\\scripts\\qwen_export_probe.py\", line 261, in run\n    return {\"export-text\":export_text,\"native-text\":native_text,\"export-vision\":export_vision,\"lower-vision\":lower_vision,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\Projects\\llava-mobile\\scripts\\qwen_export_probe.py\", line 224, in export_layers\n    program=Runtime.get().load_program(str(path));method=program.load_method(\"forward\")\n                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\Projects\\llava-mobile\\.venv\\Lib\\site-packages\\executorch\\runtime\\__init__.py\", line 216, in load_method\n    method = Method(self._program.load_method(name))\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Failed to load method forward, error: 0x:14\n"
+    },
+    {
+      "run_id": "20261001T034244574316Z-export-34dd51",
+      "stage": "export-layers",
+      "status": "succeeded",
+      "elapsed_seconds": 36.01600000006147,
+      "peak_job_committed_mib": 4207.12109375,
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20261001T034244574316Z-export-34dd51\\run.json"
+    },
+    {
+      "run_id": "20261001T034320919615Z-export-170788",
+      "stage": "lower-vision",
+      "status": "succeeded",
+      "elapsed_seconds": 73.34400000004098,
+      "peak_job_committed_mib": 2396.06640625,
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20261001T034320919615Z-export-170788\\run.json"
+    }
+  ],
+  "scope": {
+    "official_source_verified": true,
+    "cpu_reference_multimodal": true,
+    "full_text_single_pte_export": false,
+    "representative_layer_pte_and_cabi": true,
+    "fixed_grid_vision_pte_and_cabi": true,
+    "all_24_text_layers_exported": false,
+    "complete_executorch_multimodal_generation": false,
+    "android_model_integration": false,
+    "android_device_tested": false,
+    "gpu_used": false
+  },
+  "hardware": {
+    "cpu": "Intel Core i9-10900F",
+    "logical_processors": 20,
+    "reference_threads": 6,
+    "affinity": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "host_cabi_threads": 4,
+    "gpu": "RTX 3070 8GiB (not used)"
+  },
+  "limitations": [
+    "six functional reference prompts only; keyword checks are not formal accuracy",
+    "warm TTFT excludes model load and preprocessing",
+    "process-tree peak commit is not Android RSS",
+    "vision component test uses one 320x320 image grid",
+    "two text layer types and cache reset tested, not complete 24-layer VLM",
+    "FP32 exports only; no Qwen mobile quantization in this experiment"
+  ],
+  "source_sha256": {
+    "scripts/download_llava.py": "e9080f1eacb35651ac265ee2fdb62438f9c7940e44fc800e05f1a2faa2eeead7",
+    "scripts/download_qwen.py": "e746c82943aff5c50067d77defb79ea5c709447fc3cb03a7b47e8f39478aba72",
+    "scripts/validate_qwen.py": "0bffa5353e503e39af1e8b6395e1e4fdc4cd1f033e877d935510603e4c99eb68",
+    "scripts/qwen_export_probe.py": "449f6c4597e6b2a1210fae08a0190710e4454508b24130cdabb741ff38842c7a",
+    "requirements/qwen-reference.in": "2226c7e01a6bb4952909a22dc479d76490dba90afc044fc6aafbc207c9ee2ce5",
+    "requirements/windows-qwen-reference.lock.txt": "72f3e835ea633c5d6331a1ec908b87d2d30fd873a6690af83166d4c872dcaada",
+    "tests/unit/test_qwen_probe_resources.py": "3846c8e5bc0b11ca58c078cdaf78631706db3fcbdce0886fba7ab5a6d1a9f4be"
+  },
+  "host_engine_sha256": "c7eff63de2026257da92823fc994f154b68519a15f12154e4b2e1f28ae62521d",
+  "tool_regression": {
+    "tests": 29,
+    "passed": 29,
+    "seconds": 7.06,
+    "additional_qwen_gate_tests_passed": 2
+  },
+  "apk_unchanged": {
+    "version": "0.4.0",
+    "sha256": "da32a3e3b5608b515369d396a0ba239332e04f50172b12fa55734133b6890428"
+  },
+  "resource_gate_note": "After the runs, hardened the offline-dashboard exception so any newly observed active training is rejected at the worker gate; covered by two additional tests. Computation code and model files unchanged."
+}

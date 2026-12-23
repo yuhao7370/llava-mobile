@@ -1,0 +1,1725 @@
+{
+  "schema": 1,
+  "createdAtUtc": "2026-10-01T06:20:06.440382+00:00",
+  "previousCommit": "cfb128b",
+  "apk": {
+    "verifiedAtUtc": "2026-10-01T06:10:05.0512725Z",
+    "apk": "E:\\Projects\\llava-mobile\\dist\\android\\llava-chat-0.5.0-qa-arm64-release.apk",
+    "sha256": "33f42d13f9205ec1e27d2efde7ed72b1485e5cc7d4de93b8bec4f15d1983d4ad",
+    "sizeBytes": 21735978,
+    "applicationId": "dev.llava.localchat.qa",
+    "applicationLabel": "LLaVA QA",
+    "versionName": "0.5.0",
+    "versionCode": 5000,
+    "buildType": "release",
+    "debuggable": false,
+    "purpose": "native-inference-integration",
+    "mobileInference": true,
+    "mobileInferenceDeviceVerified": false,
+    "models": [
+      {
+        "id": "llava-1.5-7b-0f3bb08bb85fa8c5",
+        "fingerprint": "e4626fba5dca31d623953d6068aa5e07033a3f319c2b56a99e8a40377758b5c1",
+        "modes": [
+          "resident",
+          "compact",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "qwen3.5-0.8b-mobile-v1",
+        "fingerprint": "099de7a076afa3b38c9d0a6520d51e87676de1dfad90c7fa2aa6120d49f2740c",
+        "modes": [
+          "resident",
+          "compact",
+          "hybrid"
+        ]
+      }
+    ],
+    "runtimeLibrariesComparedToBuild": true,
+    "abi": [
+      "arm64-v8a"
+    ],
+    "signatureVerified": true,
+    "certificate": {
+      "purpose": "Temporary local application and native inference QA; not a production signing identity",
+      "applicationId": "dev.llava.localchat.qa",
+      "alias": "llava-qa",
+      "subject": "CN=LLaVA Local QA, OU=Temporary UI Testing, O=Local Development",
+      "sha256": "d36aefc866ed4641edb5415eef6a2a3597b71f521ba62b14691da78b469b7651",
+      "notBeforeUtc": "2026-09-30T06:59:18Z",
+      "notAfterUtc": "2026-12-29T06:59:18Z",
+      "keyAlgorithm": "RSA",
+      "keySize": 3072,
+      "passwordProtection": "Windows DPAPI CurrentUser; same Windows account and machine required"
+    },
+    "signatureDetails": [
+      "Verifies",
+      "Verified using v1 scheme (JAR signing): false",
+      "Verified using v2 scheme (APK Signature Scheme v2): true",
+      "Verified using v3 scheme (APK Signature Scheme v3): true",
+      "Verified using v3.1 scheme (APK Signature Scheme v3.1): false",
+      "Verified using v3.2 scheme (APK Signature Scheme v3.2): false",
+      "Verified using v4 scheme (APK Signature Scheme v4): false",
+      "Verified for SourceStamp: false",
+      "Number of signers: 1",
+      "V3.0 Signer: certificate DN: CN=LLaVA Local QA, OU=Temporary UI Testing, O=Local Development",
+      "V3.0 Signer: certificate SHA-256 digest: d36aefc866ed4641edb5415eef6a2a3597b71f521ba62b14691da78b469b7651",
+      "V3.0 Signer: certificate SHA-1 digest: 5d3d55fb8417f4f4ec25569f4480316c826aca92",
+      "V3.0 Signer: certificate MD5 digest: 37a4d98393bef6002e712b3718454abe",
+      "V3.0 Signer: key algorithm: RSA",
+      "V3.0 Signer: key size (bits): 3072",
+      "V3.0 Signer: public key SHA-256 digest: a0c99cf2bee9b8e291d49a0b67a7df9ead049cf6431408736979b92f682310b8",
+      "V3.0 Signer: public key SHA-1 digest: 4af92796ddb1fc0a087a16344d5bf18cc07886ad",
+      "V3.0 Signer: public key MD5 digest: f9373e48d0140e925b42da3736cbd7ac"
+    ],
+    "zipAlignment16KiB": true,
+    "elfAlignment16KiB": true,
+    "nativeLibraryComparedToBuild": true,
+    "nativeLibraries": [
+      {
+        "path": "lib/arm64-v8a/libc++_shared.so",
+        "sha256": "cd61762848882a16c8244c964a6f396c0caa0b440588a210ce9cc4ab0e6d9f0c",
+        "sizeBytes": 1253544,
+        "elfLoadAlignments": [
+          16384,
+          16384,
+          16384,
+          16384
+        ],
+        "needed": [
+          "libc.so",
+          "libm.so",
+          "libdl.so"
+        ]
+      },
+      {
+        "path": "lib/arm64-v8a/libllava_chat_lib.so",
+        "sha256": "c657172fd4b32f42730aaf4e1dbecd2ccc37e6eda3686c77a3ad554883c6b677",
+        "sizeBytes": 10723888,
+        "elfLoadAlignments": [
+          16384,
+          16384,
+          16384,
+          16384
+        ],
+        "needed": [
+          "libllava_engine.so",
+          "libandroid.so",
+          "libdl.so",
+          "liblog.so",
+          "libm.so",
+          "libc.so"
+        ]
+      },
+      {
+        "path": "lib/arm64-v8a/libllava_engine.so",
+        "sha256": "4ddda648c4ff7d51f40ada79d8001496618ba11537f5d1c61ebad6dbb9fd5ad5",
+        "sizeBytes": 8037320,
+        "elfLoadAlignments": [
+          16384,
+          16384,
+          16384
+        ],
+        "needed": [
+          "libm.so",
+          "liblog.so",
+          "libc++_shared.so",
+          "libdl.so",
+          "libc.so"
+        ]
+      }
+    ],
+    "deviceValidation": "not performed by this verification script",
+    "build": {
+      "startedUtc": "2026-10-01T06:07:07.6361607Z",
+      "finishedUtc": "2026-10-01T06:10:05.2617391Z",
+      "rustProfile": "release",
+      "cargoJobs": 4,
+      "gradleWorkers": 2,
+      "gradleMaxHeapMiB": 2048,
+      "cargoLibrarySha256": "00bacb751597facb2314ce85e0473782d4ffc9bdbc709f01290a36cb2fa56209",
+      "packagedLibrarySha256": "c657172fd4b32f42730aaf4e1dbecd2ccc37e6eda3686c77a3ad554883c6b677",
+      "nativeLibraryMatchesCurrentBuild": true,
+      "deviceValidation": "not performed; no Android device available",
+      "executorchVersion": "1.5.1",
+      "executorchCommit": "3b60683923245cf472b7323426920e15623ba361"
+    }
+  },
+  "modelArchive": {
+    "archive": "E:\\Projects\\llava-mobile\\dist\\models\\qwen3.5-0.8b-mobile-v1.zip",
+    "archiveBytes": 1659593535,
+    "sha256": "f6c72e4814574c2ea866bd0d15f5bc0362fad72e30026b4f77b8411fe890ef59",
+    "modelId": "qwen3.5-0.8b-mobile-v1",
+    "fingerprint": "099de7a076afa3b38c9d0a6520d51e87676de1dfad90c7fa2aa6120d49f2740c",
+    "runtimeFiles": 32,
+    "runtimeBytes": 2946351007,
+    "allFileHashesVerified": true,
+    "zipCrcVerified": true,
+    "androidDeviceVerified": false
+  },
+  "modelCatalogs": {
+    "llava": {
+      "id": "llava-1.5-7b-0f3bb08bb85fa8c5",
+      "fingerprint": "e4626fba5dca31d623953d6068aa5e07033a3f319c2b56a99e8a40377758b5c1",
+      "bytes": 7484873039
+    },
+    "qwen": {
+      "schema": 1,
+      "id": "qwen3.5-0.8b-mobile-v1",
+      "modelId": "Qwen/Qwen3.5-0.8B",
+      "architecture": "qwen3.5",
+      "textBuildId": "2fc06364715b967f1860aea9cf38778875588b17-mrope4-v1",
+      "runtimeVersion": "1.5.1",
+      "runtimeCommit": "3b60683923245cf472b7323426920e15623ba361",
+      "contextLength": 512,
+      "maxPrefillTokens": 1,
+      "hiddenSize": 1024,
+      "vocabSize": 248320,
+      "layerCount": 24,
+      "imageTokens": 100,
+      "imageTokenId": 248056,
+      "eosTokenId": 248046,
+      "extraEosTokenIds": [
+        248044
+      ],
+      "maxNewTokens": 64,
+      "systemPrompt": "你是一个简洁、可靠的中文助手。",
+      "files": [
+        {
+          "path": "vision.pte",
+          "bytes": 396931840,
+          "sha256": "efc714c7a3bf0e5c67cd829847d6553c058889838ac2680d8c681b028d6bad19"
+        },
+        {
+          "path": "text/tied-embedding.bf16",
+          "bytes": 508559360,
+          "sha256": "3247e63f0f265462e2fba5316dfb2819941ea8ed62ab5b2c4904e4aab5b9d7aa"
+        },
+        {
+          "path": "text/norm.f32",
+          "bytes": 4096,
+          "sha256": "c8a5b9aa314d666bfa1bfe3b60c4b8810e6dc8bdb0a1f19f09c8598441239fe6"
+        },
+        {
+          "path": "text/layer-00.pte",
+          "bytes": 87663488,
+          "sha256": "84edeca15013e719ec900019a996ee44951469092351d5c13d9f179f5e7721af"
+        },
+        {
+          "path": "text/layer-01.pte",
+          "bytes": 87663488,
+          "sha256": "f6def45878ac2122271f363e317a64626f02273f6fdbe4c63decf93f905da670"
+        },
+        {
+          "path": "text/layer-02.pte",
+          "bytes": 87663488,
+          "sha256": "ca6435d9877deaa2bbb343f94f79bf8f334eb79d5616cb4027322ebd3cec1218"
+        },
+        {
+          "path": "text/layer-03.pte",
+          "bytes": 75012864,
+          "sha256": "54de1e6d11739f8d95aa88d1eb21ff9530622c7b0596e8d2a8c9c41b4c87842b"
+        },
+        {
+          "path": "text/layer-04.pte",
+          "bytes": 87663488,
+          "sha256": "82734cbda97569159a4e9826cfa7d25cb7e772c679070944407f6b41197066ad"
+        },
+        {
+          "path": "text/layer-05.pte",
+          "bytes": 87663488,
+          "sha256": "23c932f7240e13488c600eb2ecac9f542610213a47414289707188cf486d5fb1"
+        },
+        {
+          "path": "text/layer-06.pte",
+          "bytes": 87663488,
+          "sha256": "d05a218b2e5eb05c6ccbf2b339b51b6c0b9daf5ef90724307259da8da872feae"
+        },
+        {
+          "path": "text/layer-07.pte",
+          "bytes": 75012864,
+          "sha256": "65276f06c54e226d3324b8f99131f68f7229f5003e54f8fba8425fa5e5d54f75"
+        },
+        {
+          "path": "text/layer-08.pte",
+          "bytes": 87663488,
+          "sha256": "ad5ee3f923310097d0bcd0480c260a9e0d40b053a96c717eb54fd612a0919948"
+        },
+        {
+          "path": "text/layer-09.pte",
+          "bytes": 87663488,
+          "sha256": "5538de85cabbf4f3e13b917280258e283f15dc0028030121e62ba455ed84b0ed"
+        },
+        {
+          "path": "text/layer-10.pte",
+          "bytes": 87663488,
+          "sha256": "c344f7960976116235a2fa72d2f522ae0fd652e7b3e6e5b06ad53056fb348902"
+        },
+        {
+          "path": "text/layer-11.pte",
+          "bytes": 75012864,
+          "sha256": "1db490b9ed997e304e4ac74375e8dc82b2252b2a889859630d309ae07180cef9"
+        },
+        {
+          "path": "text/layer-12.pte",
+          "bytes": 87663488,
+          "sha256": "c8c59d0a44f849a70cd367f25bde2d1a76974704164cb748f54d31d1f9d4bf39"
+        },
+        {
+          "path": "text/layer-13.pte",
+          "bytes": 87663488,
+          "sha256": "8de7722a392e1e795e47ab37b037bc15dbb2b34404ee618250fd4f8c89d940cf"
+        },
+        {
+          "path": "text/layer-14.pte",
+          "bytes": 87663488,
+          "sha256": "8ef0cedcd251f871f3e0e01e56ce466716a57ec81e98cd87be4939ede16a7944"
+        },
+        {
+          "path": "text/layer-15.pte",
+          "bytes": 75012864,
+          "sha256": "d26c98df0fc2699d28197aadea6d915abc515ef74fa557773361b9e85c7fb31d"
+        },
+        {
+          "path": "text/layer-16.pte",
+          "bytes": 87663488,
+          "sha256": "27221414371c9b494da8176827b725b4046c529a0e0671a0080aef480a4309b7"
+        },
+        {
+          "path": "text/layer-17.pte",
+          "bytes": 87663488,
+          "sha256": "36f76546c44daa86c3d4962585e7a966f2d991346998b2ce329e74760d617cd6"
+        },
+        {
+          "path": "text/layer-18.pte",
+          "bytes": 87663488,
+          "sha256": "0bf930fa44aa30e191c1254d9f4f374c94d210924e0ec08da1089405bb82045c"
+        },
+        {
+          "path": "text/layer-19.pte",
+          "bytes": 75012864,
+          "sha256": "ca45a8f83e48f48a6dd9dce85c78772be0d16b493800352282e59d1bd12fd322"
+        },
+        {
+          "path": "text/layer-20.pte",
+          "bytes": 87663488,
+          "sha256": "1de2f7905b21c7befe071d8db5c37aa7ffef145663521de10d7038f764150354"
+        },
+        {
+          "path": "text/layer-21.pte",
+          "bytes": 87663488,
+          "sha256": "d6be3a06686e2b6e7b1eee8db1595492f1bd22239c39e8de1f0ff498dc8c2e83"
+        },
+        {
+          "path": "text/layer-22.pte",
+          "bytes": 87663488,
+          "sha256": "b78c2a6bf4c604798584b4264fd1a746d398cfd9dd234bcb56d74960c6c88a41"
+        },
+        {
+          "path": "text/layer-23.pte",
+          "bytes": 75012864,
+          "sha256": "f0af32c66ae33df580f54bb101a5ba1897634716eb546085ab5b28e7f1c4f1fe"
+        },
+        {
+          "path": "processor/chat_template.jinja",
+          "bytes": 7755,
+          "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80"
+        },
+        {
+          "path": "processor/config.json",
+          "bytes": 2907,
+          "sha256": "b90b86f35c8e6925ef74ee04d0e758f0a845c83a42089ad82bbaa948de9b4204"
+        },
+        {
+          "path": "processor/preprocessor_config.json",
+          "bytes": 390,
+          "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+        },
+        {
+          "path": "processor/tokenizer.json",
+          "bytes": 12807982,
+          "sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+        },
+        {
+          "path": "processor/tokenizer_config.json",
+          "bytes": 16709,
+          "sha256": "49e2b6e395f959f077f1e992b338919c0d4a9732fc6e613995e06557f843500c"
+        }
+      ],
+      "totalBytes": 2946351007,
+      "stateLayouts": [
+        {
+          "regions": [
+            [
+              0,
+              5464064,
+              98304
+            ],
+            [
+              0,
+              4194304,
+              1048576
+            ]
+          ],
+          "bytes": 1146880,
+          "plannedSizes": [
+            5611600
+          ],
+          "artifactSha256": "84edeca15013e719ec900019a996ee44951469092351d5c13d9f179f5e7721af"
+        },
+        {
+          "regions": [
+            [
+              0,
+              5464064,
+              98304
+            ],
+            [
+              0,
+              4194304,
+              1048576
+            ]
+          ],
+          "bytes": 1146880,
+          "plannedSizes": [
+            5611600
+          ],
+          "artifactSha256": "f6def45878ac2122271f363e317a64626f02273f6fdbe4c63decf93f905da670"
+        },
+        {
+          "regions": [
+            [
+              0,
+              5464064,
+              98304
+            ],
+            [
+              0,
+              4194304,
+              1048576
+            ]
+          ],
+          "bytes": 1146880,
+          "plannedSizes": [
+            5611600
+          ],
+          "artifactSha256": "ca6435d9877deaa2bbb343f94f79bf8f334eb79d5616cb4027322ebd3cec1218"
+        },
+        {
+          "regions": [
+            [
+              0,
+              15728640,
+              1048576
+            ],
+            [
+              0,
+              14680064,
+              1048576
+            ]
+          ],
+          "bytes": 2097152,
+          "plannedSizes": [
+            16832576
+          ],
+          "artifactSha256": "54de1e6d11739f8d95aa88d1eb21ff9530622c7b0596e8d2a8c9c41b4c87842b"
+        },
+        {
+          "regions": [
+            [
+              0,
+              5464064,
+              98304
+            ],
+            [
+              0,
+              4194304,
+              1048576
+            ]
+          ],
+          "bytes": 1146880,
+          "plannedSizes": [
+            5611600
+          ],
+          "artifactSha256": "82734cbda97569159a4e9826cfa7d25cb7e772c679070944407f6b41197066ad"
+        },
+        {
+          "regions": [
+            [
+              0,
+              5464064,
+              98304
+            ],
+            [
+              0,
+              4194304,
+              1048576
+            ]
+          ],
+          "bytes": 1146880,
+          "plannedSizes": [
+            5611600
+          ],
+          "artifactSha256": "23c932f7240e13488c600eb2ecac9f542610213a47414289707188cf486d5fb1"
+        },
+        {
+          "regions": [
+            [
+              0,
+              5464064,
+              98304
+            ],
+            [
+              0,
+              4194304,
+              1048576
+            ]
+          ],
+          "bytes": 1146880,
+          "plannedSizes": [
+            5611600
+          ],
+          "artifactSha256": "d05a218b2e5eb05c6ccbf2b339b51b6c0b9daf5ef90724307259da8da872feae"
+        },
+        {
+          "regions": [
+            [
+              0,
+              15728640,
+              1048576
+            ],
+            [
+              0,
+              14680064,
+              1048576
+            ]
+          ],
+          "bytes": 2097152,
+          "plannedSizes": [
+            16832576
+          ],
+          "artifactSha256": "65276f06c54e226d3324b8f99131f68f7229f5003e54f8fba8425fa5e5d54f75"
+        },
+        {
+          "regions": [
+            [
+              0,
+              5464064,
+              98304
+            ],
+            [
+              0,
+              4194304,
+              1048576
+            ]
+          ],
+          "bytes": 1146880,
+          "plannedSizes": [
+            5611600
+          ],
+          "artifactSha256": "ad5ee3f923310097d0bcd0480c260a9e0d40b053a96c717eb54fd612a0919948"
+        },
+        {
+          "regions": [
+            [
+              0,
+              5464064,
+              98304
+            ],
+            [
+              0,
+              4194304,
+              1048576
+            ]
+          ],
+          "bytes": 1146880,
+          "plannedSizes": [
+            5611600
+          ],
+          "artifactSha256": "5538de85cabbf4f3e13b917280258e283f15dc0028030121e62ba455ed84b0ed"
+        },
+        {
+          "regions": [
+            [
+              0,
+              5464064,
+              98304
+            ],
+            [
+              0,
+              4194304,
+              1048576
+            ]
+          ],
+          "bytes": 1146880,
+          "plannedSizes": [
+            5611600
+          ],
+          "artifactSha256": "c344f7960976116235a2fa72d2f522ae0fd652e7b3e6e5b06ad53056fb348902"
+        },
+        {
+          "regions": [
+            [
+              0,
+              15728640,
+              1048576
+            ],
+            [
+              0,
+              14680064,
+              1048576
+            ]
+          ],
+          "bytes": 2097152,
+          "plannedSizes": [
+            16832576
+          ],
+          "artifactSha256": "1db490b9ed997e304e4ac74375e8dc82b2252b2a889859630d309ae07180cef9"
+        },
+        {
+          "regions": [
+            [
+              0,
+              5464064,
+              98304
+            ],
+            [
+              0,
+              4194304,
+              1048576
+            ]
+          ],
+          "bytes": 1146880,
+          "plannedSizes": [
+            5611600
+          ],
+          "artifactSha256": "c8c59d0a44f849a70cd367f25bde2d1a76974704164cb748f54d31d1f9d4bf39"
+        },
+        {
+          "regions": [
+            [
+              0,
+              5464064,
+              98304
+            ],
+            [
+              0,
+              4194304,
+              1048576
+            ]
+          ],
+          "bytes": 1146880,
+          "plannedSizes": [
+            5611600
+          ],
+          "artifactSha256": "8de7722a392e1e795e47ab37b037bc15dbb2b34404ee618250fd4f8c89d940cf"
+        },
+        {
+          "regions": [
+            [
+              0,
+              5464064,
+              98304
+            ],
+            [
+              0,
+              4194304,
+              1048576
+            ]
+          ],
+          "bytes": 1146880,
+          "plannedSizes": [
+            5611600
+          ],
+          "artifactSha256": "8ef0cedcd251f871f3e0e01e56ce466716a57ec81e98cd87be4939ede16a7944"
+        },
+        {
+          "regions": [
+            [
+              0,
+              15728640,
+              1048576
+            ],
+            [
+              0,
+              14680064,
+              1048576
+            ]
+          ],
+          "bytes": 2097152,
+          "plannedSizes": [
+            16832576
+          ],
+          "artifactSha256": "d26c98df0fc2699d28197aadea6d915abc515ef74fa557773361b9e85c7fb31d"
+        },
+        {
+          "regions": [
+            [
+              0,
+              5464064,
+              98304
+            ],
+            [
+              0,
+              4194304,
+              1048576
+            ]
+          ],
+          "bytes": 1146880,
+          "plannedSizes": [
+            5611600
+          ],
+          "artifactSha256": "27221414371c9b494da8176827b725b4046c529a0e0671a0080aef480a4309b7"
+        },
+        {
+          "regions": [
+            [
+              0,
+              5464064,
+              98304
+            ],
+            [
+              0,
+              4194304,
+              1048576
+            ]
+          ],
+          "bytes": 1146880,
+          "plannedSizes": [
+            5611600
+          ],
+          "artifactSha256": "36f76546c44daa86c3d4962585e7a966f2d991346998b2ce329e74760d617cd6"
+        },
+        {
+          "regions": [
+            [
+              0,
+              5464064,
+              98304
+            ],
+            [
+              0,
+              4194304,
+              1048576
+            ]
+          ],
+          "bytes": 1146880,
+          "plannedSizes": [
+            5611600
+          ],
+          "artifactSha256": "0bf930fa44aa30e191c1254d9f4f374c94d210924e0ec08da1089405bb82045c"
+        },
+        {
+          "regions": [
+            [
+              0,
+              15728640,
+              1048576
+            ],
+            [
+              0,
+              14680064,
+              1048576
+            ]
+          ],
+          "bytes": 2097152,
+          "plannedSizes": [
+            16832576
+          ],
+          "artifactSha256": "ca45a8f83e48f48a6dd9dce85c78772be0d16b493800352282e59d1bd12fd322"
+        },
+        {
+          "regions": [
+            [
+              0,
+              5464064,
+              98304
+            ],
+            [
+              0,
+              4194304,
+              1048576
+            ]
+          ],
+          "bytes": 1146880,
+          "plannedSizes": [
+            5611600
+          ],
+          "artifactSha256": "1de2f7905b21c7befe071d8db5c37aa7ffef145663521de10d7038f764150354"
+        },
+        {
+          "regions": [
+            [
+              0,
+              5464064,
+              98304
+            ],
+            [
+              0,
+              4194304,
+              1048576
+            ]
+          ],
+          "bytes": 1146880,
+          "plannedSizes": [
+            5611600
+          ],
+          "artifactSha256": "d6be3a06686e2b6e7b1eee8db1595492f1bd22239c39e8de1f0ff498dc8c2e83"
+        },
+        {
+          "regions": [
+            [
+              0,
+              5464064,
+              98304
+            ],
+            [
+              0,
+              4194304,
+              1048576
+            ]
+          ],
+          "bytes": 1146880,
+          "plannedSizes": [
+            5611600
+          ],
+          "artifactSha256": "b78c2a6bf4c604798584b4264fd1a746d398cfd9dd234bcb56d74960c6c88a41"
+        },
+        {
+          "regions": [
+            [
+              0,
+              15728640,
+              1048576
+            ],
+            [
+              0,
+              14680064,
+              1048576
+            ]
+          ],
+          "bytes": 2097152,
+          "plannedSizes": [
+            16832576
+          ],
+          "artifactSha256": "f0af32c66ae33df580f54bb101a5ba1897634716eb546085ab5b28e7f1c4f1fe"
+        }
+      ],
+      "retainedLayers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fingerprint": "099de7a076afa3b38c9d0a6520d51e87676de1dfad90c7fa2aa6120d49f2740c"
+    }
+  },
+  "nativeComparison": [
+    {
+      "id": "math",
+      "relative_l2": 3.5013381420867518e-06,
+      "max_absolute_error": 3.9577484130859375e-05,
+      "generated_ids": [
+        20,
+        248046
+      ],
+      "matches_reference": true,
+      "cold_ttft_ms": 5667.90539980866,
+      "elapsed_ms": 5837.34399988316
+    },
+    {
+      "id": "pier",
+      "relative_l2": 6.706105068587931e-06,
+      "max_absolute_error": 0.00010132789611816406,
+      "generated_ids": [
+        104749,
+        96543,
+        97022,
+        101108,
+        96887,
+        96467,
+        100574,
+        3709,
+        100049,
+        117201,
+        141147,
+        101304
+      ],
+      "matches_reference": true,
+      "cold_ttft_ms": 21995.670200092718,
+      "elapsed_ms": 24050.630799960345
+    },
+    {
+      "id": "red",
+      "relative_l2": 1.050833634508308e-05,
+      "max_absolute_error": 0.00012302398681640625,
+      "generated_ids": [
+        101698,
+        248046
+      ],
+      "matches_reference": true,
+      "cold_ttft_ms": 19384.399499977008,
+      "elapsed_ms": 19549.14680006914
+    },
+    {
+      "id": "blue",
+      "relative_l2": 8.481524673698004e-06,
+      "max_absolute_error": 9.822845458984375e-05,
+      "generated_ids": [
+        104145,
+        248046
+      ],
+      "matches_reference": true,
+      "cold_ttft_ms": 20035.097799962386,
+      "elapsed_ms": 20215.773800155148
+    },
+    {
+      "id": "math",
+      "relative_l2": 3.5013381420867518e-06,
+      "max_absolute_error": 3.9577484130859375e-05,
+      "generated_ids": [
+        20,
+        248046
+      ],
+      "matches_reference": true,
+      "cold_ttft_ms": 5992.522000102326,
+      "elapsed_ms": 6176.007800037041
+    }
+  ],
+  "qwenRust": {
+    "resident": {
+      "run_id": "20261001T060844208342Z-reference-a7b2a1",
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20261001T060844208342Z-reference-a7b2a1\\run.json",
+      "status": "succeeded",
+      "code_version": {
+        "commit": "cfb128b5ffac261fe6f1682bf3086fa232833f59",
+        "dirty": true
+      },
+      "parameters": {
+        "stage": "mobile-rust",
+        "backend": "resident"
+      },
+      "policy": {
+        "cpu_threads": 6,
+        "reserve_memory_gib": 3.0,
+        "max_start_cpu_percent": 75.0,
+        "block_heavy_while_training": false,
+        "allow_gpu": false,
+        "gpu_memory_limit_gib": 5.5,
+        "gpu_reserve_gib": 1.0,
+        "estimated_memory_gib": {
+          "prepare": 0.5,
+          "preprocess": 1.5,
+          "reference": 5.0,
+          "reference-int8": 11.0,
+          "reference-nf4": 9.5,
+          "export": 28.0,
+          "export-vision": 7.5,
+          "export-text": 7.0,
+          "infer-native": 9.5
+        },
+        "timeout_seconds": {
+          "prepare": 180,
+          "preprocess": 120,
+          "reference": 900,
+          "reference-int8": 900,
+          "reference-nf4": 900,
+          "export": 3600,
+          "export-vision": 900,
+          "export-text": 600,
+          "infer-native": 1800
+        }
+      },
+      "preflight": {
+        "available_memory_gib": 14.992706298828125,
+        "cpu_percent": 47.9,
+        "training_status": "unknown",
+        "training_pid": null,
+        "training_global_step": null,
+        "observation_error": "URLError",
+        "gpu_available_memory_gib": 6.8486328125,
+        "gpu_total_memory_gib": 8.0,
+        "gpu_name": "NVIDIA GeForce RTX 3070"
+      },
+      "decision": {
+        "allowed": true,
+        "reasons": [],
+        "required_available_gib": 8.0
+      },
+      "peak_worker_rss_mib": 2768.1953125,
+      "peak_job_committed_mib": 2259.58984375,
+      "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+      "elapsed_seconds": 109.04700000002049,
+      "containment": {
+        "type": "windows_job_object",
+        "kill_on_close": true,
+        "process_tree_commit_limit_bytes": 12877070336
+      },
+      "worker_exit_code": 0,
+      "native_results": [
+        {
+          "case": "math",
+          "result": {
+            "metrics": {
+              "backend": "resident",
+              "coldTtftMs": 8830.331,
+              "decodeTokensPerSecond": 4.343209066883248,
+              "finishReason": "eos",
+              "generatedTokenIds": [
+                20,
+                248046
+              ],
+              "generatedTokens": 2,
+              "historyTurnsUsed": 0,
+              "inputTokens": 34,
+              "modelFingerprint": "099de7a076afa3b38c9d0a6520d51e87676de1dfad90c7fa2aa6120d49f2740c",
+              "modelId": "Qwen/Qwen3.5-0.8B",
+              "prefillMs": 8089.773499999999,
+              "runtime": "executorch-1.5.1/3b60683923245cf472b7323426920e15623ba361",
+              "totalMs": 9060.2883,
+              "visionMs": 0.0
+            },
+            "text": "5",
+            "type": "complete"
+          }
+        },
+        {
+          "case": "pier",
+          "result": {
+            "metrics": {
+              "backend": "resident",
+              "coldTtftMs": 28732.5071,
+              "decodeTokensPerSecond": 4.072914198619512,
+              "finishReason": "length",
+              "generatedTokenIds": [
+                104749,
+                96543,
+                97022,
+                101108,
+                96887,
+                96467,
+                100574,
+                3709,
+                100049,
+                117201,
+                141147,
+                101304
+              ],
+              "generatedTokens": 12,
+              "historyTurnsUsed": 0,
+              "inputTokens": 139,
+              "modelFingerprint": "099de7a076afa3b38c9d0a6520d51e87676de1dfad90c7fa2aa6120d49f2740c",
+              "modelId": "Qwen/Qwen3.5-0.8B",
+              "prefillMs": 26332.203400000002,
+              "runtime": "executorch-1.5.1/3b60683923245cf472b7323426920e15623ba361",
+              "totalMs": 31432.973,
+              "visionMs": 1844.8691
+            },
+            "text": "这是一张宁静的湖景照片，一条长长的木制栈",
+            "type": "complete"
+          }
+        },
+        {
+          "case": "red",
+          "result": {
+            "metrics": {
+              "backend": "resident",
+              "coldTtftMs": 34129.6379,
+              "decodeTokensPerSecond": 4.900769224737515,
+              "finishReason": "eos",
+              "generatedTokenIds": [
+                101698,
+                248046
+              ],
+              "generatedTokens": 2,
+              "historyTurnsUsed": 0,
+              "inputTokens": 136,
+              "modelFingerprint": "099de7a076afa3b38c9d0a6520d51e87676de1dfad90c7fa2aa6120d49f2740c",
+              "modelId": "Qwen/Qwen3.5-0.8B",
+              "prefillMs": 30303.7568,
+              "runtime": "executorch-1.5.1/3b60683923245cf472b7323426920e15623ba361",
+              "totalMs": 34333.3878,
+              "visionMs": 2623.1336
+            },
+            "text": "红色",
+            "type": "complete"
+          }
+        },
+        {
+          "case": "blue",
+          "result": {
+            "metrics": {
+              "backend": "resident",
+              "coldTtftMs": 21280.5939,
+              "decodeTokensPerSecond": 5.3838409398032745,
+              "finishReason": "eos",
+              "generatedTokenIds": [
+                104145,
+                248046
+              ],
+              "generatedTokens": 2,
+              "historyTurnsUsed": 0,
+              "inputTokens": 136,
+              "modelFingerprint": "099de7a076afa3b38c9d0a6520d51e87676de1dfad90c7fa2aa6120d49f2740c",
+              "modelId": "Qwen/Qwen3.5-0.8B",
+              "prefillMs": 19064.433699999998,
+              "runtime": "executorch-1.5.1/3b60683923245cf472b7323426920e15623ba361",
+              "totalMs": 21466.0596,
+              "visionMs": 1662.1215
+            },
+            "text": "蓝色",
+            "type": "complete"
+          }
+        },
+        {
+          "backend": "resident",
+          "cancelAndRestart": true,
+          "cases": 4,
+          "passed": true,
+          "preprocessing": true
+        }
+      ]
+    },
+    "hybrid": {
+      "run_id": "20261001T060652101464Z-reference-795842",
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20261001T060652101464Z-reference-795842\\run.json",
+      "status": "succeeded",
+      "code_version": {
+        "commit": "cfb128b5ffac261fe6f1682bf3086fa232833f59",
+        "dirty": true
+      },
+      "parameters": {
+        "stage": "mobile-rust",
+        "backend": "hybrid"
+      },
+      "policy": {
+        "cpu_threads": 6,
+        "reserve_memory_gib": 3.0,
+        "max_start_cpu_percent": 75.0,
+        "block_heavy_while_training": false,
+        "allow_gpu": false,
+        "gpu_memory_limit_gib": 5.5,
+        "gpu_reserve_gib": 1.0,
+        "estimated_memory_gib": {
+          "prepare": 0.5,
+          "preprocess": 1.5,
+          "reference": 5.0,
+          "reference-int8": 11.0,
+          "reference-nf4": 9.5,
+          "export": 28.0,
+          "export-vision": 7.5,
+          "export-text": 7.0,
+          "infer-native": 9.5
+        },
+        "timeout_seconds": {
+          "prepare": 180,
+          "preprocess": 120,
+          "reference": 900,
+          "reference-int8": 900,
+          "reference-nf4": 900,
+          "export": 3600,
+          "export-vision": 900,
+          "export-text": 600,
+          "infer-native": 1800
+        }
+      },
+      "preflight": {
+        "available_memory_gib": 16.15456771850586,
+        "cpu_percent": 31.7,
+        "training_status": "unknown",
+        "training_pid": null,
+        "training_global_step": null,
+        "observation_error": "URLError",
+        "gpu_available_memory_gib": 6.84765625,
+        "gpu_total_memory_gib": 8.0,
+        "gpu_name": "NVIDIA GeForce RTX 3070"
+      },
+      "decision": {
+        "allowed": true,
+        "reasons": [],
+        "required_available_gib": 8.0
+      },
+      "peak_worker_rss_mib": 1795.78515625,
+      "peak_job_committed_mib": 1244.66796875,
+      "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+      "elapsed_seconds": 109.42199999978766,
+      "containment": {
+        "type": "windows_job_object",
+        "kill_on_close": true,
+        "process_tree_commit_limit_bytes": 14124609536
+      },
+      "worker_exit_code": 0,
+      "native_results": [
+        {
+          "case": "math",
+          "result": {
+            "metrics": {
+              "backend": "hybrid",
+              "coldTtftMs": 6322.9391000000005,
+              "decodeTokensPerSecond": 1.0964955563421084,
+              "finishReason": "eos",
+              "generatedTokenIds": [
+                20,
+                248046
+              ],
+              "generatedTokens": 2,
+              "historyTurnsUsed": 0,
+              "inputTokens": 34,
+              "modelFingerprint": "099de7a076afa3b38c9d0a6520d51e87676de1dfad90c7fa2aa6120d49f2740c",
+              "modelId": "Qwen/Qwen3.5-0.8B",
+              "prefillMs": 5849.1366,
+              "runtime": "executorch-1.5.1/3b60683923245cf472b7323426920e15623ba361",
+              "totalMs": 7234.6624,
+              "visionMs": 9.999999999999999e-05
+            },
+            "text": "5",
+            "type": "complete"
+          }
+        },
+        {
+          "case": "pier",
+          "result": {
+            "metrics": {
+              "backend": "hybrid",
+              "coldTtftMs": 22539.927,
+              "decodeTokensPerSecond": 1.052210936228977,
+              "finishReason": "length",
+              "generatedTokenIds": [
+                104749,
+                96543,
+                97022,
+                101108,
+                96887,
+                96467,
+                100574,
+                3709,
+                100049,
+                117201,
+                141147,
+                101304
+              ],
+              "generatedTokens": 12,
+              "historyTurnsUsed": 0,
+              "inputTokens": 139,
+              "modelFingerprint": "099de7a076afa3b38c9d0a6520d51e87676de1dfad90c7fa2aa6120d49f2740c",
+              "modelId": "Qwen/Qwen3.5-0.8B",
+              "prefillMs": 20412.053499999998,
+              "runtime": "executorch-1.5.1/3b60683923245cf472b7323426920e15623ba361",
+              "totalMs": 32993.8243,
+              "visionMs": 1642.9076
+            },
+            "text": "这是一张宁静的湖景照片，一条长长的木制栈",
+            "type": "complete"
+          }
+        },
+        {
+          "case": "red",
+          "result": {
+            "metrics": {
+              "backend": "hybrid",
+              "coldTtftMs": 23591.9094,
+              "decodeTokensPerSecond": 1.096189415392319,
+              "finishReason": "eos",
+              "generatedTokenIds": [
+                101698,
+                248046
+              ],
+              "generatedTokens": 2,
+              "historyTurnsUsed": 0,
+              "inputTokens": 136,
+              "modelFingerprint": "099de7a076afa3b38c9d0a6520d51e87676de1dfad90c7fa2aa6120d49f2740c",
+              "modelId": "Qwen/Qwen3.5-0.8B",
+              "prefillMs": 21179.964900000003,
+              "runtime": "executorch-1.5.1/3b60683923245cf472b7323426920e15623ba361",
+              "totalMs": 24503.882999999998,
+              "visionMs": 1822.3541
+            },
+            "text": "红色",
+            "type": "complete"
+          }
+        },
+        {
+          "case": "blue",
+          "result": {
+            "metrics": {
+              "backend": "hybrid",
+              "coldTtftMs": 29145.230600000003,
+              "decodeTokensPerSecond": 0.9239182857102732,
+              "finishReason": "eos",
+              "generatedTokenIds": [
+                104145,
+                248046
+              ],
+              "generatedTokens": 2,
+              "historyTurnsUsed": 0,
+              "inputTokens": 136,
+              "modelFingerprint": "099de7a076afa3b38c9d0a6520d51e87676de1dfad90c7fa2aa6120d49f2740c",
+              "modelId": "Qwen/Qwen3.5-0.8B",
+              "prefillMs": 26659.6622,
+              "runtime": "executorch-1.5.1/3b60683923245cf472b7323426920e15623ba361",
+              "totalMs": 30227.2585,
+              "visionMs": 1945.8839
+            },
+            "text": "蓝色",
+            "type": "complete"
+          }
+        },
+        {
+          "backend": "hybrid",
+          "cancelAndRestart": true,
+          "cases": 4,
+          "passed": true,
+          "preprocessing": true
+        }
+      ]
+    },
+    "compact": {
+      "run_id": "20261001T060405292082Z-reference-63344c",
+      "report_path": "E:\\Projects\\llava-mobile\\runs\\20261001T060405292082Z-reference-63344c\\run.json",
+      "status": "succeeded",
+      "code_version": {
+        "commit": "cfb128b5ffac261fe6f1682bf3086fa232833f59",
+        "dirty": true
+      },
+      "parameters": {
+        "stage": "mobile-rust",
+        "backend": "compact"
+      },
+      "policy": {
+        "cpu_threads": 6,
+        "reserve_memory_gib": 3.0,
+        "max_start_cpu_percent": 75.0,
+        "block_heavy_while_training": false,
+        "allow_gpu": false,
+        "gpu_memory_limit_gib": 5.5,
+        "gpu_reserve_gib": 1.0,
+        "estimated_memory_gib": {
+          "prepare": 0.5,
+          "preprocess": 1.5,
+          "reference": 5.0,
+          "reference-int8": 11.0,
+          "reference-nf4": 9.5,
+          "export": 28.0,
+          "export-vision": 7.5,
+          "export-text": 7.0,
+          "infer-native": 9.5
+        },
+        "timeout_seconds": {
+          "prepare": 180,
+          "preprocess": 120,
+          "reference": 900,
+          "reference-int8": 900,
+          "reference-nf4": 900,
+          "export": 3600,
+          "export-vision": 900,
+          "export-text": 600,
+          "infer-native": 1800
+        }
+      },
+      "preflight": {
+        "available_memory_gib": 16.539794921875,
+        "cpu_percent": 5.8,
+        "training_status": "unknown",
+        "training_pid": null,
+        "training_global_step": null,
+        "observation_error": "URLError",
+        "gpu_available_memory_gib": 6.845703125,
+        "gpu_total_memory_gib": 8.0,
+        "gpu_name": "NVIDIA GeForce RTX 3070"
+      },
+      "decision": {
+        "allowed": true,
+        "reasons": [],
+        "required_available_gib": 8.0
+      },
+      "peak_worker_rss_mib": 832.02734375,
+      "peak_job_committed_mib": 561.59765625,
+      "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+      "elapsed_seconds": 110.31200000015087,
+      "containment": {
+        "type": "windows_job_object",
+        "kill_on_close": true,
+        "process_tree_commit_limit_bytes": 14538244096
+      },
+      "worker_exit_code": 0,
+      "native_results": [
+        {
+          "case": "math",
+          "result": {
+            "metrics": {
+              "backend": "compact",
+              "coldTtftMs": 6241.085499999999,
+              "decodeTokensPerSecond": 0.6140490869612019,
+              "finishReason": "eos",
+              "generatedTokenIds": [
+                20,
+                248046
+              ],
+              "generatedTokens": 2,
+              "historyTurnsUsed": 0,
+              "inputTokens": 34,
+              "modelFingerprint": "099de7a076afa3b38c9d0a6520d51e87676de1dfad90c7fa2aa6120d49f2740c",
+              "modelId": "Qwen/Qwen3.5-0.8B",
+              "prefillMs": 5766.9657,
+              "runtime": "executorch-1.5.1/3b60683923245cf472b7323426920e15623ba361",
+              "totalMs": 7869.3445,
+              "visionMs": 0.0
+            },
+            "text": "5",
+            "type": "complete"
+          }
+        },
+        {
+          "case": "pier",
+          "result": {
+            "metrics": {
+              "backend": "compact",
+              "coldTtftMs": 20825.107,
+              "decodeTokensPerSecond": 0.6247417189945598,
+              "finishReason": "length",
+              "generatedTokenIds": [
+                104749,
+                96543,
+                97022,
+                101108,
+                96887,
+                96467,
+                100574,
+                3709,
+                100049,
+                117201,
+                141147,
+                101304
+              ],
+              "generatedTokens": 12,
+              "historyTurnsUsed": 0,
+              "inputTokens": 139,
+              "modelFingerprint": "099de7a076afa3b38c9d0a6520d51e87676de1dfad90c7fa2aa6120d49f2740c",
+              "modelId": "Qwen/Qwen3.5-0.8B",
+              "prefillMs": 18795.3917,
+              "runtime": "executorch-1.5.1/3b60683923245cf472b7323426920e15623ba361",
+              "totalMs": 38432.1129,
+              "visionMs": 1567.7954
+            },
+            "text": "这是一张宁静的湖景照片，一条长长的木制栈",
+            "type": "complete"
+          }
+        },
+        {
+          "case": "red",
+          "result": {
+            "metrics": {
+              "backend": "compact",
+              "coldTtftMs": 19660.3828,
+              "decodeTokensPerSecond": 0.5771034772504366,
+              "finishReason": "eos",
+              "generatedTokenIds": [
+                101698,
+                248046
+              ],
+              "generatedTokens": 2,
+              "historyTurnsUsed": 0,
+              "inputTokens": 136,
+              "modelFingerprint": "099de7a076afa3b38c9d0a6520d51e87676de1dfad90c7fa2aa6120d49f2740c",
+              "modelId": "Qwen/Qwen3.5-0.8B",
+              "prefillMs": 17648.2503,
+              "runtime": "executorch-1.5.1/3b60683923245cf472b7323426920e15623ba361",
+              "totalMs": 21392.9008,
+              "visionMs": 1536.5736000000002
+            },
+            "text": "红色",
+            "type": "complete"
+          }
+        },
+        {
+          "case": "blue",
+          "result": {
+            "metrics": {
+              "backend": "compact",
+              "coldTtftMs": 25498.3192,
+              "decodeTokensPerSecond": 0.5161778660143692,
+              "finishReason": "eos",
+              "generatedTokenIds": [
+                104145,
+                248046
+              ],
+              "generatedTokens": 2,
+              "historyTurnsUsed": 0,
+              "inputTokens": 136,
+              "modelFingerprint": "099de7a076afa3b38c9d0a6520d51e87676de1dfad90c7fa2aa6120d49f2740c",
+              "modelId": "Qwen/Qwen3.5-0.8B",
+              "prefillMs": 23302.2549,
+              "runtime": "executorch-1.5.1/3b60683923245cf472b7323426920e15623ba361",
+              "totalMs": 27435.349599999998,
+              "visionMs": 1685.8054
+            },
+            "text": "蓝色",
+            "type": "complete"
+          }
+        },
+        {
+          "backend": "compact",
+          "cancelAndRestart": true,
+          "cases": 4,
+          "passed": true,
+          "preprocessing": true
+        }
+      ]
+    }
+  },
+  "llavaRustCompact": {
+    "run_id": "20261001T061234369974Z-reference-87e09c",
+    "report_path": "E:\\Projects\\llava-mobile\\runs\\20261001T061234369974Z-reference-87e09c\\run.json",
+    "status": "succeeded",
+    "code_version": {
+      "commit": "cfb128b5ffac261fe6f1682bf3086fa232833f59",
+      "dirty": true
+    },
+    "parameters": {
+      "stage": "mobile-rust",
+      "backend": "compact",
+      "model": "llava"
+    },
+    "policy": {
+      "cpu_threads": 6,
+      "reserve_memory_gib": 3.0,
+      "max_start_cpu_percent": 75.0,
+      "block_heavy_while_training": false,
+      "allow_gpu": false,
+      "gpu_memory_limit_gib": 5.5,
+      "gpu_reserve_gib": 1.0,
+      "estimated_memory_gib": {
+        "prepare": 0.5,
+        "preprocess": 1.5,
+        "reference": 5.0,
+        "reference-int8": 11.0,
+        "reference-nf4": 9.5,
+        "export": 28.0,
+        "export-vision": 7.5,
+        "export-text": 7.0,
+        "infer-native": 9.5
+      },
+      "timeout_seconds": {
+        "prepare": 180,
+        "preprocess": 120,
+        "reference": 900,
+        "reference-int8": 900,
+        "reference-nf4": 900,
+        "export": 3600,
+        "export-vision": 900,
+        "export-text": 600,
+        "infer-native": 1800
+      }
+    },
+    "preflight": {
+      "available_memory_gib": 15.918872833251953,
+      "cpu_percent": 31.2,
+      "training_status": "unknown",
+      "training_pid": null,
+      "training_global_step": null,
+      "observation_error": "URLError",
+      "gpu_available_memory_gib": 6.8486328125,
+      "gpu_total_memory_gib": 8.0,
+      "gpu_name": "NVIDIA GeForce RTX 3070"
+    },
+    "decision": {
+      "allowed": true,
+      "reasons": [],
+      "required_available_gib": 8.0
+    },
+    "peak_worker_rss_mib": 1408.63671875,
+    "peak_job_committed_mib": 1320.515625,
+    "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+    "elapsed_seconds": 178.9220000000205,
+    "containment": {
+      "type": "windows_job_object",
+      "kill_on_close": true,
+      "process_tree_commit_limit_bytes": 13871534080
+    },
+    "worker_exit_code": 0,
+    "native_results": [
+      {
+        "backend": "compact",
+        "model": "llava",
+        "passed": true,
+        "result": {
+          "metrics": {
+            "backend": "compact",
+            "coldTtftMs": 108246.0997,
+            "decodeTokensPerSecond": 0.0741017144526862,
+            "finishReason": "length",
+            "generatedTokenIds": [
+              319,
+              9307,
+              975,
+              23261,
+              263,
+              19437
+            ],
+            "generatedTokens": 6,
+            "historyTurnsUsed": 0,
+            "inputTokens": 626,
+            "modelFingerprint": "e4626fba5dca31d623953d6068aa5e07033a3f319c2b56a99e8a40377758b5c1",
+            "modelId": "llava-hf/llava-1.5-7b-hf",
+            "prefillMs": 98228.78199999999,
+            "runtime": "executorch-1.5.1/3b60683923245cf472b7323426920e15623ba361",
+            "totalMs": 175720.88489999998,
+            "visionMs": 9928.7298
+          },
+          "text": "A pier overlooking a lake",
+          "type": "complete"
+        }
+      }
+    ]
+  },
+  "export": {
+    "run_id": "20261001T054855956357Z-export-ff70ff",
+    "report_path": "E:\\Projects\\llava-mobile\\runs\\20261001T054855956357Z-export-ff70ff\\run.json",
+    "status": "succeeded",
+    "code_version": {
+      "commit": "cfb128b5ffac261fe6f1682bf3086fa232833f59",
+      "dirty": true
+    },
+    "parameters": {
+      "model_id": "Qwen/Qwen3.5-0.8B",
+      "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+      "stage": "mobile-export",
+      "training_policy_reason": "User confirmed prior training finished; old dashboard offline. Override limited to this experiment, CPU only.",
+      "context_length": 512,
+      "reference_run": "E:\\Projects\\llava-mobile\\runs\\20261001T032736902492Z-reference-af25f1",
+      "vision_export_run": "E:\\Projects\\llava-mobile\\runs\\20261001T033631287573Z-export-a47914",
+      "layer_reference_run": "E:\\Projects\\llava-mobile\\runs\\20261001T033838277892Z-reference-74f5fd"
+    },
+    "policy": {
+      "cpu_threads": 6,
+      "reserve_memory_gib": 3.0,
+      "max_start_cpu_percent": 75.0,
+      "block_heavy_while_training": false,
+      "allow_gpu": false,
+      "gpu_memory_limit_gib": 5.5,
+      "gpu_reserve_gib": 1.0,
+      "estimated_memory_gib": {
+        "prepare": 0.5,
+        "preprocess": 1.5,
+        "reference": 6.0,
+        "reference-int8": 11.0,
+        "reference-nf4": 9.5,
+        "export": 9.0,
+        "export-vision": 7.5,
+        "export-text": 7.0,
+        "infer-native": 9.5
+      },
+      "timeout_seconds": {
+        "prepare": 180,
+        "preprocess": 120,
+        "reference": 900,
+        "reference-int8": 900,
+        "reference-nf4": 900,
+        "export": 3600,
+        "export-vision": 900,
+        "export-text": 600,
+        "infer-native": 1800
+      }
+    },
+    "preflight": {
+      "available_memory_gib": 16.114063262939453,
+      "cpu_percent": 8.3,
+      "training_status": "unknown",
+      "training_pid": null,
+      "training_global_step": null,
+      "observation_error": "URLError",
+      "gpu_available_memory_gib": 6.8447265625,
+      "gpu_total_memory_gib": 8.0,
+      "gpu_name": "NVIDIA GeForce RTX 3070"
+    },
+    "decision": {
+      "allowed": true,
+      "reasons": [],
+      "required_available_gib": 12.0
+    },
+    "peak_worker_rss_mib": 4654.4765625,
+    "peak_job_committed_mib": 11618.625,
+    "memory_metric": "sampled sum of RSS for the owned process tree; shared pages may be counted more than once",
+    "elapsed_seconds": 226.2970000000205,
+    "containment": {
+      "type": "windows_job_object",
+      "kill_on_close": true,
+      "process_tree_commit_limit_bytes": 14081118208
+    },
+    "worker_exit_code": 0
+  },
+  "checks": {
+    "frontendUnit": 9,
+    "browserE2E": 29,
+    "kotlinImportTransactionTests": 6,
+    "tauriRustUnit": 3,
+    "coreRustUnit": 5,
+    "llavaHfPromptGolden": 4,
+    "llavaPillowImageGolden": 8,
+    "llavaTinyNativeModes": [
+      "resident",
+      "compact",
+      "hybrid"
+    ],
+    "qwenNativeModes": [
+      "resident",
+      "compact",
+      "hybrid"
+    ],
+    "cancelAndRestart": true,
+    "qwenTokenizerPixelsAndMrope": true,
+    "releaseApkSignatureAndAlignment": true,
+    "zipCrcAndSha256": true,
+    "androidDevice": false,
+    "pythonStateLayoutTests": 9
+  },
+  "limits": [
+    "Windows x86-64 host runtime, no Android device.",
+    "RSS sums the owned process tree; not Android WebView memory.",
+    "Concurrent build load and uncontrolled OS page cache; timings not formal performance rankings.",
+    "Four Qwen prompts; three stop at first EOS, image-pier limited to 12 generated tokens.",
+    "LLaVA real-weight Rust compact test uses one image and six generated tokens.",
+    "No GPU/NPU backend; three CPU memory residency strategies.",
+    "No MTP, video, thinking or new low-bit Qwen quantization."
+  ],
+  "sourceSha256": {
+    "native/llava_engine/engine.cpp": "8a9bad395522ceafb74eb5dfc7cc33c4c880e9fca4368f5dac683ccc77ff12d3",
+    "crates/mobile-core/src/engine.rs": "9df251ae36b3c5ef9597f1bd9b250be1b1536df3c095d54cec7326528401b6d0",
+    "crates/mobile-core/src/qwen.rs": "3919861fb84c96d153e4d9e83adefaefdb4be9c14c016e762835dd231f042bb7",
+    "crates/mobile-core/src/image_input.rs": "31a2ab73d4c6c63c66f505cb288dc3b0d90d347056d11af66bed7c9ad2228c62",
+    "crates/mobile-core/src/lib.rs": "3255596b64487656b106513dd4ac7486a591300764fd5039ee62ae09c5f8746f",
+    "apps/chat/src-tauri/src/mobile.rs": "8109d99122a74f9f9ad409576486f2b41b5d1e482831e12e550d877689e58c18",
+    "apps/chat/src-tauri/src/inference.rs": "d8c468b15629ae5a520e5ea4d496afee653800087dd8e6397b44970301e8197c",
+    "apps/chat/src-tauri/gen/android/app/src/main/java/dev/llava/localchat/qa/ModelPlugin.kt": "fec46963e96f0568afd7fe2728f3390036fda69e9e417d1d419b1392cf79cec7",
+    "scripts/export_qwen_mobile.py": "30141df4d990da8a24b06732e127dda9b0579b663dd30032b718ea144478d999",
+    "scripts/qwen_mobile_validation.py": "6d66ee07e90914f883864c89a356ae7732f8811ef7cd20bb8122779e02fa332d",
+    "scripts/validate_mobile_rust.py": "892b8c29470accaf8ea261201eb854cacf96059f18a4ec41bfb55a99ef8d3efd",
+    "scripts/prepare_mobile_backends.py": "9f4d391ea08b85dd1ac99117acc01393a6ceff4a18a2f504f0ce94c61a7cf01d",
+    "scripts/package_mobile_qwen.py": "8f8688ab48442a8e3caabdaecdd52d82e6a46b44738446b2d2ec67da4e13df7a"
+  },
+  "logs": [
+    ".dev/mobile-core-tests.log",
+    ".dev/tauri-modes-tests.log",
+    ".dev/android-model-tests-0.5.log",
+    ".dev/mobile-dist-prepare.log",
+    ".dev/qwen-package.log"
+  ],
+  "exportResume": {
+    "run_id": "20261001T062224818811Z-export-526d54",
+    "status": "succeeded",
+    "report_path": "E:\\Projects\\llava-mobile\\runs\\20261001T062224818811Z-export-526d54\\run.json",
+    "elapsed_seconds": 22.093000000109896,
+    "peak_worker_rss_mib": 872.609375,
+    "peak_job_committed_mib": 3835.3515625,
+    "purpose": "Verify immutable BF16 weights and vision reuse; all 24 layer receipts reused without rewriting model files."
+  }
+}
